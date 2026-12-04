@@ -1,0 +1,6 @@
+scenario,component,seed,validation_loss,baseline_loss,best_iteration,grouped_count_weighted
+lecture_theatre,availability,11,0.06124517970591812,0.1830042954747762,102,True
+lecture_theatre,availability,22,0.06122103335201242,0.1830042954747762,125,True
+lecture_theatre,availability,33,0.06091077966130017,0.1830042954747762,131,True
+lecture_theatre,availability,44,0.06065062529024217,0.1830042954747762,99,True
+lecture_theatre,availability,55,0.06354574179993085,0.1830042954747762,159,True

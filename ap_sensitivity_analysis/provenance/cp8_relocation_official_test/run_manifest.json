@@ -1,0 +1,46 @@
+{
+  "additional_candidate_evaluated": false,
+  "candidate_or_AP_reselection_performed": false,
+  "checkpoint": "8_official_test",
+  "command": "experiments/run_cp8_relocation_official_test_evaluation.py",
+  "completed_utc": "2026-08-17T10:24:48.638432+00:00",
+  "elapsed_seconds": 0.13481210003374144,
+  "frozen_population_redefined_after_error_inspection": false,
+  "implementation_sha256": {
+    "experiments/run_cp8_relocation_official_test_evaluation.py": "b8487aded400611ea18b68b7310aef326b13f263b335cba79f99594c44612155",
+    "planning/relocation_official_test.py": "c071e834ea91df37df77145af272329d9b67831840e321ee4ec5109cb7c7194a"
+  },
+  "model_training_tuning_recalibration_or_seed_selection": false,
+  "output_rows": {
+    "test_comparisons_multiseed.csv": 18,
+    "test_comparisons_per_seed.csv": 90,
+    "test_metrics_by_condition_per_seed.csv": 66,
+    "test_metrics_model_multiseed.csv": 12,
+    "test_positioning_failures.csv": 0
+  },
+  "output_sha256": {
+    "test_comparisons_multiseed.csv": "bda26b725922603e80c32ad2184ccdf2f0543438d81207cfca0595424fe0aae1",
+    "test_comparisons_per_seed.csv": "329bcac0d66f24d394f37d011bf83f4587723a5a52ba2dd8fc51da71201a58ba",
+    "test_metrics_by_condition_per_seed.csv": "bc19546f8ad058ea9502fa20c530d2c13e9acc784eca957cfae634bf73e9b4d7",
+    "test_metrics_model_multiseed.csv": "c09d049f6534c6d33b3f358168c41e11bff51272bd75bf67a6eccd06d50d7b13",
+    "test_positioning_failures.csv": "87cf32b978f05e953665c83515ea21ed3208e58329c89648dd840d92b0dfcf86"
+  },
+  "population_freeze_manifest_sha256": "f64a1ce5787540f4538efc838342e3aab781fc0b43c775784a896b3948cb018c",
+  "population_input_sha256": {
+    "frozen_test_comparison_population.csv": "e9b9e9ee3ff051558f1606d1bdc8a44fbc81e6c9b9c09044f211bf67c8189038",
+    "frozen_test_observed_link_domains.csv": "dab87e67efaf363ea11bdcee600f557dc9368c9f1e9faa3127ed3425a60ac3fe",
+    "test_positioning_estimates_without_errors.csv": "3cf7e86f7654634524c798f02bcd5563bf5337f9b5ac5b5e904e8f4e81c7a3b1",
+    "test_synthesis_validity_audit.csv": "26bf3f69e45811f5267fdb15fcdbe71360ce21ae636601333c68775f7f560294"
+  },
+  "positioning_or_link_domain_changed": false,
+  "robustness_procedure_modified": false,
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.0"
+  },
+  "stage": "final_one_time_official_test_evaluation",
+  "started_utc": "2026-08-17T10:24:48.492213+00:00",
+  "status": "complete"
+}

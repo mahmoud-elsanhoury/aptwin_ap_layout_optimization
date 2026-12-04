@@ -1,0 +1,74 @@
+{
+  "experiment": "E003",
+  "document_role": "Scientific reference index; hashes identify the corresponding exact experiment source files.",
+  "specification_date": "2026-09-07",
+  "reference_files": [
+    {
+      "path": "e003_initial_protocol.md",
+      "sha256": "e4765afcdf2be6a65ea3e39ba29d01bde0189e70522ac4a0c109730c63cbe8c8"
+    },
+    {
+      "path": "scientific_plan.md",
+      "sha256": "247e5cb452ddb52ce877b74db41795ffc2d1495b488d5dcdd2d3436f88cdcc42"
+    },
+    {
+      "path": "data_split_policy.md",
+      "sha256": "d6f31119307273f7ad0a2db527ed47a04505bcfd41d0f42786591250c7ec0b9f"
+    },
+    {
+      "path": "model_and_availability_policy.md",
+      "sha256": "1af5ee4330a614890fcf73ce2dfd8e03031d9a5e54c9ae93e58f42df336efcd9"
+    },
+    {
+      "path": "uncertainty_plan.md",
+      "sha256": "5cefdb3e9bdd71742f7e27b5eb9529058e0f0cb8d1f23bea28d731b2fe5055ae"
+    },
+    {
+      "path": "experiment_registry.csv",
+      "sha256": "01596ec5b91b2dfb329c1994859dc39fe842ca5797cac93f65e8d712a6cd91de"
+    },
+    {
+      "path": "baseline_registry.csv",
+      "sha256": "72aec8294124f5b6911832c4f66ed77788dd03d381de1fd9531b0dc6e51bf688"
+    },
+    {
+      "path": "metrics_registry.csv",
+      "sha256": "b509829dac3abd56236cda4abe0415c04a33763d482d9b991a1fe9d6fb820b35"
+    }
+  ],
+  "supporting_references": [
+    {
+      "path": "provenance/companion_model_compatibility.md",
+      "sha256": "e82db37dc4b3c228f0555497960e57dc4a744d99868dc816ee9fad34db7b93e9"
+    },
+    {
+      "path": "provenance/companion_feature_compatibility.md",
+      "sha256": "a4eb286dc72ada1f8a00723214acf118551d2a4540244880df8c868b433857c4"
+    },
+    {
+      "path": "provenance/companion_radio_model_sources.json",
+      "sha256": "8cc5b0854615c35ed452ef9a0709ebd2272dd574fa54c7c7139c2b229b00cb00"
+    },
+    {
+      "path": "provenance/PAPER1_XGB_WALL_CONTEXT_REFERENCE.json",
+      "sha256": "b3969f553241e91bf4a274dbe925425cba144b442709b574411cfc6e9308db90"
+    },
+    {
+      "path": "provenance/test_data_access_deviation.md",
+      "sha256": "8b0824904f88348d73ba31fea0ce42cafa0b09a5944455a928f86f08a5c539d5"
+    }
+  ],
+  "model_construction": {
+    "family": "Shared XGBoost wall-context RSS/RTT models",
+    "feature_count": 19,
+    "availability": "Environment-specific four-state joint availability ensemble",
+    "direct_reuse_possible": false,
+    "reason": "Shared fitted model unavailable; raw LOS annotations cannot be computed at virtual AP coordinates.",
+    "additional_model_families_retrained": false
+  },
+  "compute_protocol": {
+    "initial": "Four GH200 GPUs in one allocation",
+    "executed_search": "Fixed-request CPU optimization; see the executed configuration and experiment guide."
+  },
+  "evaluation_note": "Companion test summaries are descriptive references only. The test-data access deviation and its unresolved review are documented in provenance/test_data_access_deviation.md."
+}

@@ -1,0 +1,2 @@
+# Preserve exact distribution bytes on Windows and other Git checkouts.
+* -text

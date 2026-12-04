@@ -1,0 +1,20 @@
+{
+  "artifacts": {
+    "all_candidate_layouts": {
+      "path": "e003_evaluation/final_candidate_layouts_all_runs.csv",
+      "sha256": "d618d4a4a87ebd253a00a0ef4b2306d9ac3748d6dab11621d02821b4d14d5912"
+    },
+    "protocol": {
+      "path": "e003_evaluation/final_test_protocol.json",
+      "sha256": "b6468553a8ec9839381d9153451a1c4a68bb9f87adcdef738b76fb721b255fc8"
+    },
+    "selected_layouts": {
+      "path": "e003_evaluation/final_selected_layouts.csv",
+      "sha256": "4bf4c8f04511c61bcc6ffc9a6faf676bd1656b8854173e2129ad6edc4d0773ca"
+    }
+  },
+  "protected_final_test_data_read_by_this_section": false,
+  "source_evaluation_manifest": "e003_evaluation/evaluation_manifest.json",
+  "source_evaluation_manifest_sha256": "710a375b5806049e045971418cece69795c1b5f3582cbd62d491b7eef2162ff3",
+  "status": "READY_FOR_FINAL_TEST"
+}

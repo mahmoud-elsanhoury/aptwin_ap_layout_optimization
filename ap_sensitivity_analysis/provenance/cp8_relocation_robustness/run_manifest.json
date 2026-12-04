@@ -1,0 +1,42 @@
+{
+  "AP_or_candidate_reselection_performed": false,
+  "adaptive_extension_or_stopping_performed": false,
+  "checkpoint": "8_robustness",
+  "command": "experiments/run_cp8_relocation_robustness.py",
+  "completed_utc": "2026-08-17T09:11:25.816203+00:00",
+  "config_sha256": "779324353ed56d44d4e2d5d52027f0098a1bea9c6b4f8a44ed4fb5864b4f1551",
+  "elapsed_seconds": 201.40973899996607,
+  "fixed_repetitions_per_scenario_and_seed": 9604,
+  "implementation_sha256": {
+    "experiments/run_cp8_relocation_robustness.py": "18f281f242c2060d211bd052d33d4363d391f9f2c7907999e1a0935f04bc5e5c",
+    "planning/relocation_robustness.py": "06a997f71ffe6a3082361ba495f91c55ed0ae4143cd2e87627ce2b52deafc68f"
+  },
+  "input_freeze_manifest_sha256": "9c11c53257f3dc561f604c04619c1033bda4ba71aeb6ee74b7af99f1de575cf5",
+  "models_trained_tuned_or_selected": 0,
+  "n_scenario_seed_cells": 25,
+  "n_total_fixed_repetitions": 240100,
+  "official_test_artifacts_accessed": false,
+  "output_rows": {
+    "fast_path_exact_equivalence.csv": 25,
+    "robustness_failures_by_rp.csv": 600,
+    "robustness_multiseed_summary.csv": 5,
+    "robustness_per_seed_summary.csv": 25,
+    "robustness_repetitions.csv": 240100
+  },
+  "output_sha256": {
+    "fast_path_exact_equivalence.csv": "8544eeb4c502d3a93911d3761e81edd126d22c4affd99113696d61e26eec4f95",
+    "robustness_failures_by_rp.csv": "eba3af2b6abfcc3a777755a713b52f45fc54764263ce95e13caa1b023db4b22d",
+    "robustness_multiseed_summary.csv": "1ba42390580ab00c0d97d3ca0aaf64f569f0ccc26e4e518e685f33d2957fe70c",
+    "robustness_per_seed_summary.csv": "463db4a6e01b0485066162d3c6dfef7067ef6a064f2daf1b37a2377e689cf86c",
+    "robustness_repetitions.csv": "580264e97539b36473ca761632cc80954732012689417072c63dd889744a803e"
+  },
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.0"
+  },
+  "stage": "robustness_of_frozen_validation_selected_relocations",
+  "started_utc": "2026-08-17T09:08:04.401460+00:00",
+  "status": "complete"
+}

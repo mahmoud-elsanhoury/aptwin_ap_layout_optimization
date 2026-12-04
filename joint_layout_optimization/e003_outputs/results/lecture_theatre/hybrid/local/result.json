@@ -1,0 +1,43 @@
+{
+  "best_layouts": [
+    [
+      11,
+      47,
+      62,
+      68,
+      92
+    ]
+  ],
+  "best_score": 0.21801468841834779,
+  "budget_mode": "cpu_fixed_work_v1",
+  "certified": true,
+  "committed_request_lines": 2641,
+  "committed_trace_lines": 2641,
+  "cumulative_active_seconds": 67.94839757494628,
+  "current_layout": [
+    11,
+    47,
+    62,
+    68,
+    92
+  ],
+  "current_score": 0.21801468841834779,
+  "evaluated": 2641,
+  "inflight": false,
+  "inflight_started_utc": "2026-10-02T21:14:02.801198+00:00",
+  "method": "local",
+  "neighbour_index": 440,
+  "next_request": 2641,
+  "scan_best_layouts": [
+    [
+      11,
+      47,
+      62,
+      68,
+      92
+    ]
+  ],
+  "scan_best_score": 0.21801468841834779,
+  "status": "COMPLETE",
+  "stop_reason": "certified_local_optimum"
+}

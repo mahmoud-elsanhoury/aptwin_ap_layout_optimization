@@ -1,0 +1,25 @@
+{
+  "schema": "E003_PAPER1_XGB_WALL_CONTEXT_PUBLISHED_REFERENCE_V1",
+  "source_path": "ap_sensitivity_analysis/docs/AP_Twin_Paper.pdf",
+  "source_sha256": "46b8cfd0fb526c282c291f6582d041a9183eca6b9f6fd4df0039a692c4ba17f5",
+  "model": "XGB-WallContext",
+  "aggregation": "scenario_macro_mean_and_sample_standard_deviation_across_five_fixed_seeds",
+  "evaluation_population": "official Paper 1 test RPs across six environments",
+  "values": [
+    {"level": "geometry", "modality": "RSS", "metric": "RMSE", "mean": 3.594, "std": 0.013, "unit": "dB"},
+    {"level": "geometry", "modality": "RSS", "metric": "MAE", "mean": 2.844, "std": 0.017, "unit": "dB"},
+    {"level": "geometry", "modality": "RSS", "metric": "P95_absolute_error", "mean": 6.761, "std": 0.053, "unit": "dB"},
+    {"level": "geometry", "modality": "RTT", "metric": "RMSE", "mean": 0.928, "std": 0.002, "unit": "m"},
+    {"level": "geometry", "modality": "RTT", "metric": "MAE", "mean": 0.652, "std": 0.003, "unit": "m"},
+    {"level": "geometry", "modality": "RTT", "metric": "P95_absolute_error", "mean": 1.673, "std": 0.023, "unit": "m"},
+    {"level": "row", "modality": "RSS", "metric": "RMSE", "mean": 4.119, "std": 0.011, "unit": "dB"},
+    {"level": "row", "modality": "RSS", "metric": "MAE", "mean": 3.279, "std": 0.012, "unit": "dB"},
+    {"level": "row", "modality": "RSS", "metric": "P95_absolute_error", "mean": 8.016, "std": 0.034, "unit": "dB"},
+    {"level": "row", "modality": "RTT", "metric": "RMSE", "mean": 1.094, "std": 0.002, "unit": "m"},
+    {"level": "row", "modality": "RTT", "metric": "MAE", "mean": 0.721, "std": 0.003, "unit": "m"},
+    {"level": "row", "modality": "RTT", "metric": "P95_absolute_error", "mean": 1.955, "std": 0.010, "unit": "m"}
+  ],
+  "pre_final_rule": "display published values; do not compute current values on official test samples",
+  "post_freeze_rule": "compute exact comparison only after authorized protected access; diagnostic only; no adaptation",
+  "pass_tolerance": null
+}

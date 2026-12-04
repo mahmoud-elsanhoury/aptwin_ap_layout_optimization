@@ -1,0 +1,19 @@
+scenario,scenario_display,branch,individual_spearman_rho,individual_spearman_status,individual_top_measured,individual_top_twin,individual_top_agreement,individual_top_status,individual_failure_APs_measured,individual_failure_APs_twin,individual_APs_used,individual_APs_total,pair_spearman_rho,pair_spearman_status,pair_top_measured,pair_top_twin,pair_top_agreement,pair_top_status,pair_failure_pairs_measured,pair_failure_pairs_twin,pairs_ranked,pairs_total
+apartment,Apartment,RSS,0.7999999999999999,defined,2,2,True,defined,0,0,4,4,1.0,defined,2+4,2+4,True,defined,0,0,6,6
+apartment,Apartment,RTT,0.7999999999999999,defined,3,3,True,defined,4,3,4,4,,undefined_insufficient_fewer_than_two_eligible_pairs,nan,nan,,undefined_insufficient_fewer_than_two_eligible_pairs,6,6,0,6
+apartment,Apartment,HYBRID,0.7999999999999999,defined,3,3,True,defined,0,0,4,4,1.0,defined,2+4,2+4,True,defined,0,0,6,6
+building,Building,RSS,0.967032967032967,defined,8,8,True,defined,0,0,13,13,0.988467228973558,defined,8+9,8+9,True,defined,0,0,78,78
+building,Building,RTT,0.7857142857142857,defined,13,13,True,defined,0,0,13,13,0.947797112180674,defined,11+13,11+13,True,defined,5,5,73,78
+building,Building,HYBRID,0.8791208791208791,defined,13,13,True,defined,0,0,13,13,0.9559175002212976,defined,1+2,1+2,True,defined,0,0,78,78
+corridor,Corridor,RSS,1.0,defined,5,5,True,defined,0,0,4,4,0.7714285714285715,defined,2+5,2+4,False,defined,0,0,6,6
+corridor,Corridor,RTT,0.7999999999999999,defined,5,5,True,defined,0,0,4,4,,undefined_insufficient_fewer_than_two_eligible_pairs,nan,nan,,undefined_insufficient_fewer_than_two_eligible_pairs,6,6,0,6
+corridor,Corridor,HYBRID,0.7999999999999999,defined,5,5,True,defined,0,0,4,4,0.7714285714285715,defined,2+5,2+4,False,defined,0,0,6,6
+lecture_theatre,Lecture Theatre,RSS,0.3999999999999999,defined,4,4,True,defined,0,0,5,5,0.6969696969696969,defined,3+4,3+4,True,defined,0,0,10,10
+lecture_theatre,Lecture Theatre,RTT,0.7999999999999999,defined,2,5,False,defined,0,0,5,5,0.9166666666666666,defined,3+4,1+5,False,defined,1,1,9,10
+lecture_theatre,Lecture Theatre,HYBRID,0.8999999999999998,defined,2,5,False,defined,0,0,5,5,0.9151515151515152,defined,3+4,1+5,False,defined,0,0,10,10
+office,Office,RSS,,undefined_constant_sensitivity,,,,undefined,0,0,3,3,,undefined_constant_sensitivity,1+6;1+7;6+7,1+6;1+7;6+7,True,defined,0,0,3,3
+office,Office,RTT,,undefined_fewer_than_two_finite_aps,,,,undefined,3,3,0,3,,undefined_insufficient_fewer_than_two_eligible_pairs,nan,nan,,undefined_insufficient_fewer_than_two_eligible_pairs,3,3,0,3
+office,Office,HYBRID,,undefined_constant_sensitivity,,,,undefined,0,0,3,3,,undefined_constant_sensitivity,1+6;1+7;6+7,1+6;1+7;6+7,True,defined,0,0,3,3
+office2,Office2,RSS,0.7,defined,5,5,True,defined,0,0,5,5,0.9272727272727272,defined,1+5,1+5,True,defined,0,0,10,10
+office2,Office2,RTT,0.7,defined,3,3,True,defined,0,0,5,5,,undefined_insufficient_fewer_than_two_eligible_pairs,nan,nan,,undefined_insufficient_fewer_than_two_eligible_pairs,10,9,0,10
+office2,Office2,HYBRID,0.7,defined,3,3,True,defined,0,0,5,5,0.6848484848484848,defined,1+3,1+3,True,defined,0,0,10,10

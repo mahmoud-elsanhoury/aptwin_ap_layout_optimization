@@ -1,0 +1,90 @@
+{
+  "final_test_caches": [
+    {
+      "cache": "e003_final_test/cache/apartment/final_test_prediction_cache.npz",
+      "cache_sha256": "75d391669b9fa11e93c80b2656f01e24e2bb31a23971ecbbdb90795fd4d0a6ff",
+      "manifest": "e003_final_test/cache/apartment/FINAL_TEST_CACHE_MANIFEST.json",
+      "manifest_sha256": "be56c1dc210865d2ac120f2a3f47048cca6e2cc5d660097a3f03728b5b53cabe",
+      "scenario": "apartment"
+    },
+    {
+      "cache": "e003_final_test/cache/building/final_test_prediction_cache.npz",
+      "cache_sha256": "b12757058eabfb2d394eb49f19a4e636198cb910ba7e7f12df4761212cfed18a",
+      "manifest": "e003_final_test/cache/building/FINAL_TEST_CACHE_MANIFEST.json",
+      "manifest_sha256": "dcbdc4d3d5821df642de75ad97447c4e64ebb823abc285a2d4697a2a922f3d56",
+      "scenario": "building"
+    },
+    {
+      "cache": "e003_final_test/cache/corridor/final_test_prediction_cache.npz",
+      "cache_sha256": "8f8b6068c754a1621e12950ad410d1d84388e759c268b232415f547f24f0a70c",
+      "manifest": "e003_final_test/cache/corridor/FINAL_TEST_CACHE_MANIFEST.json",
+      "manifest_sha256": "2b9b25b22ccb3f69f3ec0772e66ac0f6a9d8260801782eba21c61018bc350d97",
+      "scenario": "corridor"
+    },
+    {
+      "cache": "e003_final_test/cache/lecture_theatre/final_test_prediction_cache.npz",
+      "cache_sha256": "829a5333c355bc8b9641ee91bc1a96982eb9369403e701c44ff7a9b315b8817d",
+      "manifest": "e003_final_test/cache/lecture_theatre/FINAL_TEST_CACHE_MANIFEST.json",
+      "manifest_sha256": "34216f3a43c3d27354517c407fbd4b4154f5c48a052e5336e517735b5350ff5d",
+      "scenario": "lecture_theatre"
+    },
+    {
+      "cache": "e003_final_test/cache/office/final_test_prediction_cache.npz",
+      "cache_sha256": "d5b525f1d9404596e9c1e75a86434a7899e0de3ba523f30af967b49f336c480e",
+      "manifest": "e003_final_test/cache/office/FINAL_TEST_CACHE_MANIFEST.json",
+      "manifest_sha256": "73b27dc2713798f9cdfad9012bda004f28cb9c228245b3c1c2fd5e5749b886fc",
+      "scenario": "office"
+    },
+    {
+      "cache": "e003_final_test/cache/office2/final_test_prediction_cache.npz",
+      "cache_sha256": "50ea46269c53a67866879d80f8e8e5574c2bdeda4d9d9fc56fd9df84393847e4",
+      "manifest": "e003_final_test/cache/office2/FINAL_TEST_CACHE_MANIFEST.json",
+      "manifest_sha256": "8fe338d5391cf6ed736ad6c65d059dd37b2d1f79d6dd84148dc46e2abb47d364",
+      "scenario": "office2"
+    }
+  ],
+  "frozen_final_evaluation_rule": {
+    "layout_selection_happened_before_test_access": true,
+    "layout_source": "final_selected_layouts.csv",
+    "query": "official test",
+    "reference_method": "Original",
+    "rerun_layout_search": false,
+    "retrain_models": false,
+    "retune_positioning": false,
+    "rss_reference": "training+validation frozen reference arrays"
+  },
+  "handoff": "e003_evaluation/final_test_handoff.json",
+  "handoff_sha256": "54bdcef78d2a244f966f764994db4e95daf96949adc95bcb53eba91598f62efa",
+  "protocol": "e003_evaluation/final_test_protocol.json",
+  "protocol_sha256": "b6468553a8ec9839381d9153451a1c4a68bb9f87adcdef738b76fb721b255fc8",
+  "result_files": [
+    {
+      "path": "e003_final_test/results/selected_layout_test_results.csv",
+      "sha256": "fe0655696c12ad74301c26b7b90320dbdfabf3bd9a534cc6c9d0e96b383af31f"
+    },
+    {
+      "path": "e003_final_test/results/measured_reference_test_results.csv",
+      "sha256": "40ee4fa396ca5c902b8d879b22adf02d2ca6eeb7e099176ba2545670ac096ed5"
+    },
+    {
+      "path": "e003_final_test/results/final_test_comparison.csv",
+      "sha256": "ddfbeeeea9949ad224c2da4cb629af0b98cc926d58fb4889e780970a02618203"
+    },
+    {
+      "path": "e003_final_test/results/improvement_from_reference.csv",
+      "sha256": "ced6ed7049006fd481adce597bc9d3f63daf0000761c8ca90afb7ed7df76e03b"
+    }
+  ],
+  "role": "E003 final test evaluation",
+  "selected_layouts": "e003_evaluation/final_selected_layouts.csv",
+  "selected_layouts_sha256": "4bf4c8f04511c61bcc6ffc9a6faf676bd1656b8854173e2129ad6edc4d0773ca",
+  "source_e003_notebook": "E003_RL_ROIHU_SELF_CONTAINED_EXECUTED.ipynb",
+  "source_e003_notebook_sha256": "92b794add27b3f1457d34d0b0a84bf63760111511e5d53a45531f35a1c975108",
+  "source_evaluation_manifest": "e003_evaluation/evaluation_manifest.json",
+  "source_evaluation_manifest_sha256": "710a375b5806049e045971418cece69795c1b5f3582cbd62d491b7eef2162ff3",
+  "status": "COMPLETE",
+  "test_access_record": "e003_final_test/TEST_ACCESS_RECORD_IMPORT_ONLY.json",
+  "test_access_record_sha256": "caa5b7028c9dc775b3934c9b2939362a0282d3d45a79ab42a21f99fbc8d86e3f",
+  "test_access_started": "e003_final_test/TEST_ACCESS_STARTED.json",
+  "test_access_started_sha256": "9ddfe3af8ce138a72de5e721ff8a222483cd85ef4a78524ba2c608b1c7d56377"
+}

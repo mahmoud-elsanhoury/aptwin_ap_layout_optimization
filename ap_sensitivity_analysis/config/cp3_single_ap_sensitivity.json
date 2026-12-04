@@ -1,0 +1,28 @@
+{
+  "checkpoint": 3,
+  "scope": "official_test_single_existing_ap_removal_sensitivity",
+  "frozen_cp1_config": "outputs/cp1/frozen_positioning_config.json",
+  "frozen_cp1_config_sha256": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+  "frozen_cp2_config": "config/cp2_positioning_fidelity.json",
+  "frozen_cp2_config_sha256": "e66cb1a53d8276c29b0a4eea18101ec58fa020e85ef9d234a1ffb8f3ed032766",
+  "frozen_cp2_data_module_sha256": "f471ef2a9e03abd36614277d04f7734e65a032646f99d6612a9d92207976e250",
+  "frozen_cp2_positioning_runner_sha256": "892b245083086acf39edd1a6f8cd808afe65911d122107af6553a1013fb87e89",
+  "frozen_cp2_baseline_estimates_sha256": "053f2451473f2b299a3e63a406eb76b1f8ce694143b136834b25468c1de230f8",
+  "branches": [
+    "RSS",
+    "RTT",
+    "HYBRID"
+  ],
+  "sources": [
+    "measured",
+    "twin"
+  ],
+  "ablation": "remove one scenario-scoped existing AP from positioning inputs only",
+  "primary_sensitivity": "paired-population RMSE_without_AP minus RMSE_all_AP",
+  "paired_population": "RPs where both the all-AP and AP-removed estimates succeed, independently for each source, scenario, branch, and removed AP",
+  "failure_handling": "report newly failed RPs separately; never assign artificial errors",
+  "rank_direction": "descending delta_RMSE; average rank for exact ties",
+  "rank_agreement": "Spearman correlation within each scenario and branch over APs with finite measured and twin delta_RMSE",
+  "selection_retraining_or_calibration": false,
+  "link_domain": "saved existing observed links only; AP-Twin link visibility is not predicted"
+}

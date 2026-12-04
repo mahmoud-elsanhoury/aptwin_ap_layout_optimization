@@ -1,0 +1,49 @@
+{
+  "best_layout": [
+    0,
+    35,
+    79,
+    132,
+    178,
+    207,
+    218,
+    227,
+    292,
+    348,
+    401,
+    485,
+    494
+  ],
+  "best_layouts": [
+    [
+      0,
+      35,
+      79,
+      132,
+      178,
+      207,
+      218,
+      227,
+      292,
+      348,
+      401,
+      485,
+      494
+    ]
+  ],
+  "best_score": 1.2563275131118508,
+  "budget_mode": "cpu_fixed_work_v1",
+  "checkpoint": "ppo_update_000046.zip",
+  "checkpoint_sha256": "439da2634a3b3fac3d961c51af50e2cb01f0caeb735f284cd21afbbe252e2a1e",
+  "committed_request_lines": 101449,
+  "completed_updates": 46,
+  "cumulative_active_seconds": 29253.491903134855,
+  "domain_exhausted": false,
+  "final_oracle_requests": 101449,
+  "inflight": false,
+  "n_steps_per_update": 2048,
+  "seed": 55,
+  "status": "COMPLETE",
+  "stop_reason": "fixed_oracle_request_budget",
+  "target_oracle_requests": 100000
+}

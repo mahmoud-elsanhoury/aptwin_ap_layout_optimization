@@ -1,0 +1,28 @@
+{
+  "contract_sha256": "e4765afcdf2be6a65ea3e39ba29d01bde0189e70522ac4a0c109730c63cbe8c8",
+  "data_bundle_sha256": "ddb7deeb63aa3c063dc1adc8b1287aff7e6afe8b164215bfdbca87da747f5fc3",
+  "design_manifest_sha256": "6937cdf3cb992484dd82ebf83dcd0796c2821641e132322077f41dd0adc512c2",
+  "modalities": [
+    "RSS",
+    "RTT",
+    "hybrid"
+  ],
+  "notebook_sha256": "c4758544a524cb8e78ff0ebd7f169cbd93fdb2c99353004d5c296a5bd1c4fdad",
+  "protected_values_accessed": false,
+  "scenarios": [
+    "apartment",
+    "building",
+    "corridor",
+    "lecture_theatre",
+    "office",
+    "office2"
+  ],
+  "schema": "E003_SELF_CONTAINED_NOTEBOOK_CAMPAIGN_V1",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ]
+}

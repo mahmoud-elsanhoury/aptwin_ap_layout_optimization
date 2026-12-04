@@ -1,0 +1,51 @@
+{
+  "handoff_sha256": "54bdcef78d2a244f966f764994db4e95daf96949adc95bcb53eba91598f62efa",
+  "protocol_sha256": "b6468553a8ec9839381d9153451a1c4a68bb9f87adcdef738b76fb721b255fc8",
+  "selected_layouts_sha256": "4bf4c8f04511c61bcc6ffc9a6faf676bd1656b8854173e2129ad6edc4d0773ca",
+  "status": "TEST_DATA_LOADED_AND_VERIFIED",
+  "test_access_started_sha256": "9ddfe3af8ce138a72de5e721ff8a222483cd85ef4a78524ba2c608b1c7d56377",
+  "test_files": [
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_apartment_test.csv",
+      "rows": 3480,
+      "scenario": "apartment",
+      "sha256": "ade355c12d3c4abed8446c75bd5f67e41cd393a8cb318d74b5ff87b0a4dcaec2",
+      "unique_test_rps": 29
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_building_test.csv",
+      "rows": 19080,
+      "scenario": "building",
+      "sha256": "d81a27966a2b63b445904b0e10bb4f7bd0ee9f3283bd134c515de23488761af2",
+      "unique_test_rps": 159
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_corridor_test.csv",
+      "rows": 1740,
+      "scenario": "corridor",
+      "sha256": "820e2324a18e3c696115567d8bb6c6d076af5ab03e76f4b168bec6f95d90110a",
+      "unique_test_rps": 29
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_lecture_theatre_test.csv",
+      "rows": 1920,
+      "scenario": "lecture_theatre",
+      "sha256": "b20f63a2ded58657da5f01fd752a37001ba011498299d226115acb38a1d09d71",
+      "unique_test_rps": 32
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_office_test.csv",
+      "rows": 1080,
+      "scenario": "office",
+      "sha256": "6f21472c25d53b7e13470197aa35dade47d1cedb932dea6ec9a0cb56b23a0eef",
+      "unique_test_rps": 9
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_office2_test.csv",
+      "rows": 1620,
+      "scenario": "office2",
+      "sha256": "39a44ca41f0f07cc6c5510bd9bbb45b92bdd575441dc9a8ea54337b5c97d0957",
+      "unique_test_rps": 27
+    }
+  ]
+}

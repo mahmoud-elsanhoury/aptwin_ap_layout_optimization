@@ -1,0 +1,77 @@
+{
+  "checkpoint": 1,
+  "created_utc": "2026-08-13T19:16:59.571962+00:00",
+  "command": "python experiments/run_cp1_positioning_selection.py",
+  "python": "3.12.0",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "scipy": "1.17.1",
+  "experiment_config": "config\\cp1_positioning.json",
+  "experiment_config_sha256": "613548ff96d604e77e7ed30ed0f9ce66e2e83ec08c3f3cf78bbfe21b6f99bb52",
+  "inputs": [
+    {
+      "path": "data\\first_batch\\database_building_train.csv",
+      "sha256": "6db4850991f904fbae01941a87f8f99e0526ff03b0b2251cb3af93f7927a02d2"
+    },
+    {
+      "path": "data\\first_batch\\database_office_train.csv",
+      "sha256": "27e1bf4eb1fb99a5655ebc7689df39d3514c223c8b0d12192db3e895685aed61"
+    },
+    {
+      "path": "data\\first_batch\\database_apartment_train.csv",
+      "sha256": "7319414fbb6aea66c27d06df6638c0eaceca7eabe84591103444140da644d63a"
+    },
+    {
+      "path": "data\\second_batch\\database_lecture_theatre_train.csv",
+      "sha256": "872d3fdae5d28ac4ddfbcee5588184939eaba57cd66f3e60b5d14df8d12d80f4"
+    },
+    {
+      "path": "data\\second_batch\\database_corridor_train.csv",
+      "sha256": "230f45cbef8858978a50655aa67d015a0b53c0991d04929e0428101bd2a4f195"
+    },
+    {
+      "path": "data\\second_batch\\database_office2_train.csv",
+      "sha256": "d18a4ce754da0d56493ccb20dc479f7f71e9d801ac3dc548455cbb462e3498d5"
+    },
+    {
+      "path": "output_csvs\\processed_features\\geometry_train.csv",
+      "sha256": "6507dd912f4dc5d010d100c7419303ec4653d4368c09a213d44d3a2236872889"
+    },
+    {
+      "path": "output_csvs\\processed_features\\geometry_val.csv",
+      "sha256": "065a7b339d8afa045e1b4b7b17ffd5484bd6ae8cc6f55d43c60bc12644f73f83"
+    }
+  ],
+  "implementation_files": [
+    {
+      "path": "positioning\\data_preparation.py",
+      "sha256": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b"
+    },
+    {
+      "path": "positioning\\rss_knn.py",
+      "sha256": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3"
+    },
+    {
+      "path": "positioning\\rtt_multilateration.py",
+      "sha256": "3ebcb2cb59c2c941a7209e99129cf323b94f60d1d7fa431b41157567f560b186"
+    },
+    {
+      "path": "positioning\\hybrid_fusion.py",
+      "sha256": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1"
+    },
+    {
+      "path": "positioning\\metrics.py",
+      "sha256": "7a3103c53ed7c88bcfa219cc1ea26fd192930ac4d9d5966c97a03b8573496654"
+    },
+    {
+      "path": "experiments\\run_cp1_positioning_selection.py",
+      "sha256": "ab8f64499ede51a30267fafedbd24b07398920ac57e5ef5aeb199124322277b5"
+    },
+    {
+      "path": "tests\\test_cp1_positioning.py",
+      "sha256": "75475841bb072f9006ba6fe35b6222285b687385295991ff3a0bcf426c078002"
+    }
+  ],
+  "official_test_data_accessed": false,
+  "ap_twin_predictions_accessed": false
+}

@@ -1,0 +1,14 @@
+scenario,AP_id_raw,AP_x_grid,AP_y_grid,scale_m_per_grid_unit,AP_x_m,AP_y_m,authoritative_source_key,authoritative_source_path
+apartment,2,6.9,3.0,0.48,3.312,1.44,S0018,../ap_locations/Floor+office+apartment_AP_coords.txt
+apartment,3,7.0,11.0,0.48,3.36,5.28,S0018,../ap_locations/Floor+office+apartment_AP_coords.txt
+apartment,4,17.8,12.3,0.48,8.544,5.904,S0018,../ap_locations/Floor+office+apartment_AP_coords.txt
+apartment,5,13.4,6.0,0.48,6.432,2.88,S0018,../ap_locations/Floor+office+apartment_AP_coords.txt
+corridor,2,2.0,7.5,0.6,1.2,4.5,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+corridor,3,17.0,6.8,0.6,10.2,4.08,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+corridor,4,38.0,9.0,0.6,22.8,5.4,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+corridor,5,48.0,5.0,0.6,28.8,3.0,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+lecture_theatre,1,3.0,9.0,0.6,1.8,5.4,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+lecture_theatre,2,10.0,9.0,0.6,6.0,5.4,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+lecture_theatre,3,18.8,9.0,0.6,11.28,5.4,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+lecture_theatre,4,3.0,21.0,0.6,1.8,12.6,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt
+lecture_theatre,5,19.0,21.0,0.6,11.4,12.6,S0019,../ap_locations/lecture theatre+office+corridor_AP_position.txt

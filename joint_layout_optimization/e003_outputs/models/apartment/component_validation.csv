@@ -1,0 +1,6 @@
+scenario,component,seed,validation_loss,baseline_loss,best_iteration,grouped_count_weighted
+apartment,availability,11,0.15944567390780898,0.16717191895635838,16,True
+apartment,availability,22,0.1466357819947333,0.16717191895635838,32,True
+apartment,availability,33,0.15241316738777114,0.16717191895635838,27,True
+apartment,availability,44,0.1450980332087175,0.16717191895635838,24,True
+apartment,availability,55,0.14760815664526766,0.16717191895635838,17,True

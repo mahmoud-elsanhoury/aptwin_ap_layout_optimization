@@ -1,0 +1,6 @@
+scenario,component,seed,validation_loss,baseline_loss,best_iteration,grouped_count_weighted
+corridor,availability,11,0.12592644678633141,0.1303062476522815,7,True
+corridor,availability,22,0.13071893176555277,0.1303062476522815,0,True
+corridor,availability,33,0.1292137715253306,0.1303062476522815,9,True
+corridor,availability,44,0.13062912515907799,0.1303062476522815,0,True
+corridor,availability,55,0.13048587395970354,0.1303062476522815,0,True

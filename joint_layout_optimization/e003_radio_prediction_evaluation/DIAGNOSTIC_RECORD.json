@@ -1,0 +1,108 @@
+{
+  "ap_layout": "Original AP coordinates",
+  "comparison": "predicted RSS/RTT versus measured official-test RSS/RTT",
+  "final_positioning_test_record": {
+    "path": "e003_final_test/FINAL_TEST_RECORD.json",
+    "sha256": "7ee15c46d49b2eaf18d47f31c8ea5ccb99945129015be8b2bf2b87d97ca5f428"
+  },
+  "handoff": {
+    "path": "e003_evaluation/final_test_handoff.json",
+    "sha256": "54bdcef78d2a244f966f764994db4e95daf96949adc95bcb53eba91598f62efa"
+  },
+  "layout_search_performed": false,
+  "metrics": [
+    "RMSE",
+    "MAE",
+    "P95_absolute_error"
+  ],
+  "model_manifests": [
+    {
+      "path": "e003_outputs/models/apartment/MODEL_MANIFEST.json",
+      "scenario": "apartment",
+      "sha256": "9202b43c8ca8cd02576282c702ac05316056ab858ad824d8a8482a0c7eb7cd15"
+    },
+    {
+      "path": "e003_outputs/models/building/MODEL_MANIFEST.json",
+      "scenario": "building",
+      "sha256": "2bdff211ccf534cfb9ffb26c84e23c1118931f14225d7bedd546ccf6983b5269"
+    },
+    {
+      "path": "e003_outputs/models/corridor/MODEL_MANIFEST.json",
+      "scenario": "corridor",
+      "sha256": "c32371d68ed5422376e1e7ec54f7708104b2f4f017a060e5b815d1519dbb648a"
+    },
+    {
+      "path": "e003_outputs/models/lecture_theatre/MODEL_MANIFEST.json",
+      "scenario": "lecture_theatre",
+      "sha256": "907362b168d1fbf695aebd34756a2663fae622bc89f5f314b990b9ad9bddd59b"
+    },
+    {
+      "path": "e003_outputs/models/office/MODEL_MANIFEST.json",
+      "scenario": "office",
+      "sha256": "ded88943a60b03e146d78a684b0b8f0e4bd74bb315789547c6b9bf37dc1c37a3"
+    },
+    {
+      "path": "e003_outputs/models/office2/MODEL_MANIFEST.json",
+      "scenario": "office2",
+      "sha256": "95a1e8b593a4a34b10379e0d287760d97a34cd0de54db7028cd14b3faa5cde96"
+    }
+  ],
+  "optimization_performed": false,
+  "outputs": [
+    {
+      "path": "e003_final_test_diagnostic/original_ap_test_predictions.csv",
+      "sha256": "08c90cb96afb6bdcdbdf056c351214046c8a5fb2bd451aaa44b4e7efd0562090"
+    },
+    {
+      "path": "e003_final_test_diagnostic/test_magnitude_metrics_by_environment_seed.csv",
+      "sha256": "1025ad1eb02d091e58acc086448b172046f9556dbfb9ea3ee96f98932132eafe"
+    },
+    {
+      "path": "e003_final_test_diagnostic/test_magnitude_metrics_ensemble.csv",
+      "sha256": "bb31fdd08775331d85ffca916c617205896bf0fecd54c9ba7023bf25950dcc9d"
+    },
+    {
+      "path": "e003_final_test_diagnostic/test_magnitude_metrics_pooled.csv",
+      "sha256": "59d84d3b3f32cbf5332aba2bc8ac74f2de3deab75f6ab5df5a5736fbb378c32e"
+    }
+  ],
+  "protocol": {
+    "path": "e003_evaluation/final_test_protocol.json",
+    "sha256": "b6468553a8ec9839381d9153451a1c4a68bb9f87adcdef738b76fb721b255fc8"
+  },
+  "role": "AP-Twin final test magnitude diagnostic at Original AP coordinates",
+  "status": "COMPLETE",
+  "test_files": [
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_apartment_test.csv",
+      "scenario": "apartment",
+      "sha256": "ade355c12d3c4abed8446c75bd5f67e41cd393a8cb318d74b5ff87b0a4dcaec2"
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_building_test.csv",
+      "scenario": "building",
+      "sha256": "d81a27966a2b63b445904b0e10bb4f7bd0ee9f3283bd134c515de23488761af2"
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_corridor_test.csv",
+      "scenario": "corridor",
+      "sha256": "820e2324a18e3c696115567d8bb6c6d076af5ab03e76f4b168bec6f95d90110a"
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_lecture_theatre_test.csv",
+      "scenario": "lecture_theatre",
+      "sha256": "b20f63a2ded58657da5f01fd752a37001ba011498299d226115acb38a1d09d71"
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_office_test.csv",
+      "scenario": "office",
+      "sha256": "6f21472c25d53b7e13470197aa35dade47d1cedb932dea6ec9a0cb56b23a0eef"
+    },
+    {
+      "path": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_office2_test.csv",
+      "scenario": "office2",
+      "sha256": "39a44ca41f0f07cc6c5510bd9bbb45b92bdd575441dc9a8ea54337b5c97d0957"
+    }
+  ],
+  "training_performed": false
+}

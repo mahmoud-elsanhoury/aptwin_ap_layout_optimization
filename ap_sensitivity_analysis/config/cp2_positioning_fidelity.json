@@ -1,0 +1,22 @@
+{
+  "checkpoint": 2,
+  "scope": "official_test_positioning_fidelity",
+  "frozen_cp1_config": "outputs/cp1/frozen_positioning_config.json",
+  "frozen_cp1_config_sha256": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+  "measured_reference_map": "outputs/cp1/rss_geometry_train.csv",
+  "twin_prediction_artifact": "output_csvs/predictions/xgb_wall_context_seed22_geometry_test_predictions.csv",
+  "twin_artifact_contract": {
+    "family": "XGBoost",
+    "model": "XGB_WALL_CONTEXT",
+    "level": "geometry",
+    "seed": 22
+  },
+  "branches": [
+    "RSS",
+    "RTT",
+    "HYBRID"
+  ],
+  "link_domain": "AP-Twin is evaluated only on existing observed links present in the saved prediction file; link visibility is not predicted",
+  "validity": "measured and twin values are filtered independently under the frozen CP0/CP1 rules",
+  "selection_or_calibration": false
+}

@@ -1,0 +1,5 @@
+Question,Cases meeting condition,Cases compared
+PPO mean improved Original,16,17
+PPO mean lower than Random at same count,7,17
+Local lower than PPO mean,7,17
+At least one PPO run reached Exact RMSE,2,2

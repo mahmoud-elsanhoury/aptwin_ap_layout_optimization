@@ -1,0 +1,7 @@
+scenario,scenario_display,n_APs,scale_m_per_grid_unit,n_validation_query_RPs,n_official_test_query_RPs,n_virtual_candidates,relocation_decision
+apartment,Apartment,4,0.48,16,29,81,validation_selected_virtual_relocation
+building,Building,13,0.6,72,159,483,validation_selected_virtual_relocation
+corridor,Corridor,4,0.6,10,29,85,validation_selected_virtual_relocation
+lecture_theatre,Lecture Theatre,5,0.6,6,32,88,validation_selected_virtual_relocation
+office,Office,3,0.455,7,9,28,no_validation_selected_relocation
+office2,Office2,5,0.6,16,27,81,validation_selected_virtual_relocation

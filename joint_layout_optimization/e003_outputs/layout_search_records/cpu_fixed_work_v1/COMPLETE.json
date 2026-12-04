@@ -1,0 +1,9 @@
+{
+  "amendment_config_sha256": "f469ab41e4e2e7812a06178ba43836005d92cb10b5d1f322814c62cf7cccfcf7",
+  "amendment_id": "cpu_fixed_work_v1",
+  "exact_full_enumeration_layout_limit": 100000,
+  "oracle_request_budget_per_seed": 100000,
+  "protected_values_accessed": false,
+  "runner_sha256": "e7f727ca2589bc911931ce1e09f6151a0d9f4621ac1bf4369905d388c273822c",
+  "status": "COMPLETE"
+}

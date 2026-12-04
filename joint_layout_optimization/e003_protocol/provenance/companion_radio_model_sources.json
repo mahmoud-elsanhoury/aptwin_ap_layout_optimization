@@ -1,0 +1,109 @@
+{
+  "schema": "E003_AP_TWIN_UPSTREAM_ARTIFACT_MANIFEST_V2",
+  "created_at": "2026-09-07T10:38:44+03:00",
+  "upstream_root": "/path/to/aptwin_wifi_rss_rtt",
+  "reuse_decision": "FALLBACK_XGBOOST_RECONSTRUCTION_REQUIRED",
+  "shared_production_checkpoint_found": false,
+  "non_ap_specific_serialized_objects": [
+    {
+      "path": "models/pretraining_setup/x_scaler.joblib",
+      "bytes": 783,
+      "sha256": "09c37537f39f17dc19f54f5b6046c4d2dc6deb1bd3e398797d534e9b41cc42e5",
+      "role": "pretraining scaler; not used by XGBoost and not a production model"
+    },
+    {
+      "path": "models/pretraining_setup/y_scaler.joblib",
+      "bytes": 631,
+      "sha256": "b99b39a5e5c560cf44c7ee7e4782e57086df1032ce8599d451d659bfd275b204",
+      "role": "pretraining scaler; not used by XGBoost and not a production model"
+    }
+  ],
+  "pinned_authoritative_artifacts": [
+    {
+      "path": "training/train_xgboost.py",
+      "bytes": 15008,
+      "sha256": "3d7bcac38846506386fc512bf23be92946af9d040d417ec27052064a2cbdb3c5",
+      "role": "original XGBoost family recipe and serialization"
+    },
+    {
+      "path": "training/common_training.py",
+      "bytes": 23026,
+      "sha256": "d562289009605c711c96812e9a0481fc36a246d779652c47195032e918a468a4",
+      "role": "original feature order, seeds, metrics, scenario-macro and representative-seed rules"
+    },
+    {
+      "path": "data/build_dataset.py",
+      "bytes": 28204,
+      "sha256": "c63392bd6ace17be98f150f4ae0aae7916fe31a87b8147e2e40c0723451a35ca",
+      "role": "original split and invalid-target construction"
+    },
+    {
+      "path": "output_csvs/pipeline_checkpoints/train_xgboost.json",
+      "bytes": 371,
+      "sha256": "5f11d5b26a1fcfcae6327ad587af2def3acef8e5d6df3690afb0cf0c9d2f827a",
+      "role": "training completion record; does not contain a booster"
+    },
+    {
+      "path": "results/tables/xgboost_multiseed_validation_metrics.csv",
+      "bytes": 11637,
+      "sha256": "c5589c0b921c6bece5b9ff9ee2b4515937cd146ddd4346ac64c08b68d9e7fadb",
+      "role": "companion validation reference"
+    },
+    {
+      "path": "results/tables/xgboost_multiseed_test_summary_mean_std.csv",
+      "bytes": 4274,
+      "sha256": "664c3793e0a456a2576db7c1418217d8ee2decffdebdedee13174a1557355217",
+      "role": "companion test summary; descriptive reference only"
+    },
+    {
+      "path": "ap_sensitivity_analysis/docs/AP_Twin_Paper.pdf",
+      "bytes": 1720096,
+      "sha256": "46b8cfd0fb526c282c291f6582d041a9183eca6b9f6fd4df0039a692c4ba17f5",
+      "role": "Companion study methodology and published metrics"
+    },
+    {
+      "path": "ap_sensitivity_analysis/config/cp8a_relocation_compatible_model_validation.json",
+      "bytes": 5525,
+      "sha256": "1eb48420020fe39e356ad805d59472f6ef24609916a42a98580ebf2d77af1b3a",
+      "role": "relocation-compatible 19-feature magnitude interface"
+    },
+    {
+      "path": "ap_sensitivity_analysis/positioning/relocation_compatible_validation.py",
+      "bytes": 16134,
+      "sha256": "f0dba1fbe20d5c6cc085bd06776881fff5553ae73c3bc16157dde340173fafb0",
+      "role": "code-level proof that raw LOS fields are removed and the remaining 19 arbitrary-coordinate features are geometrically generated"
+    },
+    {
+      "path": "ap_sensitivity_analysis/config/cp10_floorplan_link_availability.json",
+      "bytes": 5524,
+      "sha256": "4c71cb021a83cc4d3c6df5a648ea4d69acfd2afaea1fb24e0fb233554475de20",
+      "role": "floorplan-aware availability evidence and feature ladder"
+    },
+    {
+      "path": "ap_sensitivity_analysis/config/cp11_link_aware_relocation.json",
+      "bytes": 8170,
+      "sha256": "c2736ef249fa7fdac0c4cb6aed1131cc928d151b874ecc5e508a65103c059073",
+      "role": "joint-state availability and arbitrary-coordinate semantics"
+    },
+    {
+      "path": "ap_sensitivity_analysis/experiments/run_cp10_floorplan_link_availability.py",
+      "bytes": 34823,
+      "sha256": "4d9cda8d98c3f990b292a5a960b952504867495547b9a78a8ab760114197390d",
+      "role": "validated availability fitting implementation"
+    },
+    {
+      "path": "ap_sensitivity_analysis/experiments/run_cp11_link_aware_relocation.py",
+      "bytes": 81693,
+      "sha256": "56c1ebdfed93d190b14b43c4442f44b133b2cdeb0234531f4f4d0a81670c92b8",
+      "role": "joint availability, conditional magnitude, and virtual-coordinate implementation"
+    }
+  ],
+  "official_test_sample_values_accessed_during_initial_inventory": false,
+  "subsequent_protected_access_deviation": {
+    "path": "PRE_GATE2_PROTECTED_ACCESS_DEVIATION.md",
+    "event": "A read-only source search displayed several raw test-file header/sample lines.",
+    "scientific_use": "NONE (as reported)",
+    "resolution": "Separate resolution record not located."
+  },
+  "document_role": "Scientific reference index; source digests identify the exact inputs used in the experiments."
+}

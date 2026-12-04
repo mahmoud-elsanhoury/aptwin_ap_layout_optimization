@@ -1,0 +1,36 @@
+\begin{table*}[t]
+\centering
+\caption{Evidence for the selected virtual relocations. Validation, held-out test, and later modeled stress results are reported separately. Negative RMSE change favors relocation.}
+\label{tab:relocation_credibility}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\textit{(a) Validation decision and held-out test results}\par\smallskip
+\begin{tabular}{llcccc}
+\toprule
+Scenario & AP: origin $\rightarrow$ virtual (m) & Val. R-O & Test O-M & Test R-M & Test R-O \\
+\midrule
+Apartment & AP5: (6.43,2.88) $\rightarrow$ (1.92,3.36) & -0.277 $\pm$ 0.034 & -0.223 $\pm$ 0.011 & -0.482 $\pm$ 0.023 & -0.259 $\pm$ 0.024 \\
+Building & AP6: (43.68,11.40) $\rightarrow$ (25.20,7.20) & -0.609 $\pm$ 0.006 & -0.226 $\pm$ 0.008 & -0.213 $\pm$ 0.065 & 0.014 $\pm$ 0.063 \\
+Corridor & AP4: (22.80,5.40) $\rightarrow$ (24.60,0.00) & -2.120 $\pm$ 0.013 & -0.646 $\pm$ 0.309 & -1.238 $\pm$ 0.021 & -0.592 $\pm$ 0.305 \\
+Lecture Theatre & AP1: (1.80,5.40) $\rightarrow$ (7.80,2.40) & -0.280 $\pm$ 0.012 & -0.035 $\pm$ 0.010 & -0.137 $\pm$ 0.003 & -0.103 $\pm$ 0.010 \\
+Office & Unavailable (AP-selection tie) & -- & -- & -- & -- \\
+Office2 & AP5: (15.00,3.00) $\rightarrow$ (12.00,1.80) & -0.248 $\pm$ 0.004 & -0.238 $\pm$ 0.003 & 0.322 $\pm$ 0.003 & 0.559 $\pm$ 0.004 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\textit{(b) Modeled stress results and failures}\par\smallskip
+\begin{tabular}{lccccc}
+\toprule
+Scenario & Residual event vs. M & Link R-O & Link event vs. O & Test failures R/O & Link failures O/R \\
+\midrule
+Apartment & 0.984 $\pm$ 0.005 & -0.276 $\pm$ 0.022 & 0.999991 $\pm$ 0.000032 & 0/0 & None \\
+Building & 0.998 $\pm$ 0.001 & -0.611 $\pm$ 0.006 & 0.999628 $\pm$ 0.000204 & 0/0 & None \\
+Corridor & 0.300 $\pm$ 0.026 & -1.889 $\pm$ 0.033 & 1.000000 $\pm$ 0.000000 & 0/0 & None \\
+Lecture Theatre & 0.761 $\pm$ 0.014 & -0.259 $\pm$ 0.010 & 0.999979 $\pm$ 0.000048 & 0/0 & None \\
+Office & -- & -- & -- & -- & -- \\
+Office2 & 0.621 $\pm$ 0.030 & -0.236 $\pm$ 0.004 & 0.999349 $\pm$ 0.000362 & 0/0 & None \\
+\bottomrule
+\end{tabular}
+\vspace{1mm}
+\begin{minipage}{0.98\textwidth}\scriptsize M: measured original; O: twin-origin; R: relocation. The residual event requires success for every RP and improvement relative to M. The link event requires success for every RP under O and R and improvement relative to O. No link availability simulation produced a positioning failure for O or R. Frequencies are model conditional and are not physical trials.\end{minipage}
+\end{table*}

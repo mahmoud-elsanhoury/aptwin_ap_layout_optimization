@@ -1,0 +1,206 @@
+{
+  "checkpoint": "8_validation_selection",
+  "experiment": "validation_side_model_consistent_single_AP_relocation_selection",
+  "scientific_status": "approved_fixed_protocol",
+  "scope": {
+    "allowed_splits": [
+      "train",
+      "validation"
+    ],
+    "official_test_access_allowed": false,
+    "saved_official_test_prediction_access_allowed": false,
+    "model_training_allowed": false,
+    "robustness_or_uncertainty_allowed": false,
+    "candidate_subsampling_allowed": false
+  },
+  "AP_selection": [
+    {
+      "scenario": "apartment",
+      "status": "selected_unique_measured_validation_minimum",
+      "AP_id_raw": 5,
+      "original_AP_x_grid": 13.4,
+      "original_AP_y_grid": 6.0,
+      "measured_validation_contribution_m": -0.0242395981158516
+    },
+    {
+      "scenario": "building",
+      "status": "selected_unique_measured_validation_minimum",
+      "AP_id_raw": 6,
+      "original_AP_x_grid": 72.8,
+      "original_AP_y_grid": 19.0,
+      "measured_validation_contribution_m": -0.1080301667430236
+    },
+    {
+      "scenario": "corridor",
+      "status": "selected_unique_measured_validation_minimum",
+      "AP_id_raw": 4,
+      "original_AP_x_grid": 38.0,
+      "original_AP_y_grid": 9.0,
+      "measured_validation_contribution_m": -0.0982487592146306
+    },
+    {
+      "scenario": "lecture_theatre",
+      "status": "selected_unique_measured_validation_minimum",
+      "AP_id_raw": 1,
+      "original_AP_x_grid": 3.0,
+      "original_AP_y_grid": 9.0,
+      "measured_validation_contribution_m": -0.2174060158210776
+    },
+    {
+      "scenario": "office",
+      "status": "unavailable_exact_measured_validation_tie",
+      "tied_AP_ids": [
+        1,
+        6,
+        7
+      ],
+      "measured_validation_contribution_m": 0.4066941972831795
+    },
+    {
+      "scenario": "office2",
+      "status": "selected_unique_measured_validation_minimum",
+      "AP_id_raw": 5,
+      "original_AP_x_grid": 25.0,
+      "original_AP_y_grid": 5.0,
+      "measured_validation_contribution_m": -0.0629236674445905
+    }
+  ],
+  "models": {
+    "source": "outputs/cp8a",
+    "representation": "relocation_compatible_wall_context_geometry",
+    "features": [
+      "RX_x",
+      "RX_y",
+      "AP_x",
+      "AP_y",
+      "dx",
+      "dy",
+      "distance",
+      "wall_cross_count_total",
+      "wall_cross_count_internal",
+      "wall_cross_count_external",
+      "obstructed_path",
+      "AP_dist_nearest_wall",
+      "AP_dist_nearest_external_wall",
+      "AP_dist_nearest_internal_wall",
+      "RP_dist_nearest_wall",
+      "RP_dist_nearest_external_wall",
+      "RP_dist_nearest_internal_wall",
+      "AP_near_wall_1m",
+      "RP_near_wall_1m"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "modalities": [
+      "RSS",
+      "RTT"
+    ],
+    "seed_treatment": "retain_all_repetitions_and_report_mean_plus_sample_standard_deviation"
+  },
+  "candidate_domain": {
+    "rule": "unique_union_of_measured_training_and_validation_RP_grid_coordinates",
+    "interpretation": "floorplan_supported_virtual_2D_locations_not_physical_mounting_locations",
+    "exclude_or_filter_candidates": false,
+    "expected_support": {
+      "apartment": {
+        "count": 81,
+        "x_min": 0.0,
+        "x_max": 18.0,
+        "y_min": -1.0,
+        "y_max": 11.0
+      },
+      "building": {
+        "count": 483,
+        "x_min": 0.0,
+        "x_max": 125.0,
+        "y_min": 0.0,
+        "y_max": 16.0
+      },
+      "corridor": {
+        "count": 85,
+        "x_min": 0.0,
+        "x_max": 56.0,
+        "y_min": 0.0,
+        "y_max": 1.0
+      },
+      "lecture_theatre": {
+        "count": 88,
+        "x_min": 0.0,
+        "x_max": 18.0,
+        "y_min": 0.0,
+        "y_max": 23.0
+      },
+      "office": {
+        "count": 28,
+        "x_min": -2.0,
+        "x_max": 4.0,
+        "y_min": -2.0,
+        "y_max": 4.0
+      },
+      "office2": {
+        "count": 81,
+        "x_min": 0.0,
+        "x_max": 27.0,
+        "y_min": 0.0,
+        "y_max": 7.0
+      }
+    }
+  },
+  "link_domain": {
+    "rule": "selected_AP_observed_structural_links_only",
+    "reference_RSS": "measured_training_RSS_link_identities",
+    "validation_query_RSS": "measured_validation_RSS_link_identities",
+    "validation_query_RTT": "measured_validation_RTT_link_identities",
+    "visibility_inference": false
+  },
+  "controls": {
+    "measured_status_quo": "all_APs_measured",
+    "twin_origin": "unchanged_APs_measured_and_selected_AP_synthesized_at_its_actual_coordinate",
+    "candidate_selection_reference": "twin_origin",
+    "measured_status_quo_used_for_candidate_ranking": false
+  },
+  "comparison_population": {
+    "freeze_rule": "validation_RPs_successful_for_measured_status_quo_and_twin_origin_for_every_fixed_seed",
+    "candidate_outcomes_may_shrink_population": false,
+    "failure_penalty": "none"
+  },
+  "positioning": {
+    "configuration_path": "outputs/cp1/frozen_positioning_config.json",
+    "branch": "HYBRID",
+    "primary_metric": "positioning_RMSE_m",
+    "candidate_seed_RMSE_rule": "defined_only_when_every_frozen_population_RP_succeeds",
+    "candidate_multiseed_RMSE_rule": "mean_and_sample_standard_deviation_only_when_all_five_seed_RMSEs_are_defined"
+  },
+  "selection": {
+    "criterion": "minimum_multiseed_mean_hybrid_positioning_RMSE_m",
+    "reference": "twin_origin_multiseed_mean_hybrid_positioning_RMSE_m",
+    "required": "unique_exact_minimum_with_defined_RMSE_strictly_lower_than_twin_origin",
+    "tie_breaker": "none",
+    "threshold": "none",
+    "secondary_criterion": "none"
+  },
+  "protected_sha256": {
+    "checkpoint_reports/CP_8_single_ap_relocation.md": "84e0ea9fb837ef58d21ec5f8933a41a76f1cf2aca788bac3f06c488d4719d623",
+    "checkpoint_reports/CP_8A_relocation_compatible_model_validation.md": "f8379f1012cbd0e52050b86fec0377897249c7355f6d85fc05412a207b3f85b0",
+    "outputs/cp7/fixed_population_contribution_multiseed.csv": "8260eb7f2b77439af6ede5eddd186ccdb2c3cf698d3228d78cfb95c9a59f55f3",
+    "outputs/cp8a/run_manifest.json": "d182a193316fb6bde434b3f121d24d3d93e6b9e32b1e1ef7d8a7ebbfd55389fb",
+    "outputs/cp8a/training_runs.csv": "d475b5ac99c3d840133d2aabb9afaf57027e143790ccd35a3f7b933bd58dc14b",
+    "outputs/cp8a/positioning_order_bugfix_audit.json": "23c9582cbc32f65008cc50e095cf460dd92be5285ab02327baa14707af2f02eb",
+    "outputs/cp1/frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "positioning/data_preparation.py": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b",
+    "positioning/rss_knn.py": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3",
+    "positioning/rtt_multilateration.py": "3ebcb2cb59c2c941a7209e99129cf323b94f60d1d7fa431b41157567f560b186",
+    "positioning/hybrid_fusion.py": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1",
+    "positioning/metrics.py": "7a3103c53ed7c88bcfa219cc1ea26fd192930ac4d9d5966c97a03b8573496654",
+    "positioning/unseen_ap_validation.py": "be7b93d0e7e6f0aa33d8da0b8f8f21af7c281fd879ee00a399e5458b6f02e0c3",
+    "positioning/heldout_map_synthesis.py": "b594b2bd65937038ba4ae47f4675b59d28af95e874648ab477d6d2f05477170a",
+    "positioning/relocation_compatible_validation.py": "f0dba1fbe20d5c6cc085bd06776881fff5553ae73c3bc16157dde340173fafb0",
+    "reference_vector_floorplans.json": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184"
+  },
+  "output_directory": "outputs/cp8_relocation_validation_selection"
+}

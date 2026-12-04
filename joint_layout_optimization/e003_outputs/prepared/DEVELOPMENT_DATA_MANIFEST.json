@@ -1,0 +1,199 @@
+{
+  "domains": [
+    {
+      "C": 85,
+      "M": 4,
+      "n_layouts": "2024785",
+      "origin_layout": [
+        28,
+        34,
+        64,
+        80
+      ],
+      "scenario": "apartment"
+    },
+    {
+      "C": 496,
+      "M": 13,
+      "n_layouts": "15069682904344860163735440",
+      "origin_layout": [
+        0,
+        43,
+        83,
+        132,
+        165,
+        227,
+        278,
+        302,
+        351,
+        372,
+        445,
+        494,
+        495
+      ],
+      "scenario": "building"
+    },
+    {
+      "C": 89,
+      "M": 4,
+      "n_layouts": "2441626",
+      "origin_layout": [
+        4,
+        27,
+        60,
+        76
+      ],
+      "scenario": "corridor"
+    },
+    {
+      "C": 93,
+      "M": 5,
+      "n_layouts": "51971283",
+      "origin_layout": [
+        12,
+        13,
+        44,
+        91,
+        92
+      ],
+      "scenario": "lecture_theatre"
+    },
+    {
+      "C": 31,
+      "M": 3,
+      "n_layouts": "4495",
+      "origin_layout": [
+        11,
+        16,
+        30
+      ],
+      "scenario": "office"
+    },
+    {
+      "C": 86,
+      "M": 5,
+      "n_layouts": "34826302",
+      "origin_layout": [
+        8,
+        39,
+        48,
+        59,
+        76
+      ],
+      "scenario": "office2"
+    }
+  ],
+  "feature_reproduction_max_abs_difference": {
+    "train": {
+      "AP_dist_nearest_external_wall": 8.881784197001252e-16,
+      "AP_dist_nearest_internal_wall": 2.220446049250313e-16,
+      "AP_dist_nearest_wall": 5.551115123125783e-17,
+      "AP_near_wall_1m": 0.0,
+      "AP_x": 0.0,
+      "AP_y": 0.0,
+      "RP_dist_nearest_external_wall": 8.881784197001252e-16,
+      "RP_dist_nearest_internal_wall": 8.881784197001252e-16,
+      "RP_dist_nearest_wall": 4.440892098500626e-16,
+      "RP_near_wall_1m": 0.0,
+      "RX_x": 0.0,
+      "RX_y": 0.0,
+      "distance": 1.4210854715202004e-14,
+      "dx": 7.105427357601002e-15,
+      "dy": 8.881784197001252e-16,
+      "obstructed_path": 0.0,
+      "wall_cross_count_external": 0.0,
+      "wall_cross_count_internal": 0.0,
+      "wall_cross_count_total": 0.0
+    },
+    "val": {
+      "AP_dist_nearest_external_wall": 8.881784197001252e-16,
+      "AP_dist_nearest_internal_wall": 2.220446049250313e-16,
+      "AP_dist_nearest_wall": 5.551115123125783e-17,
+      "AP_near_wall_1m": 0.0,
+      "AP_x": 0.0,
+      "AP_y": 0.0,
+      "RP_dist_nearest_external_wall": 0.0,
+      "RP_dist_nearest_internal_wall": 4.440892098500626e-16,
+      "RP_dist_nearest_wall": 4.440892098500626e-16,
+      "RP_near_wall_1m": 0.0,
+      "RX_x": 0.0,
+      "RX_y": 0.0,
+      "distance": 1.0658141036401503e-14,
+      "dx": 7.105427357601002e-15,
+      "dy": 8.881784197001252e-16,
+      "obstructed_path": 0.0,
+      "wall_cross_count_external": 0.0,
+      "wall_cross_count_internal": 0.0,
+      "wall_cross_count_total": 0.0
+    }
+  },
+  "inputs": [
+    {
+      "bytes": 242,
+      "path": "ap_locations/Floor+office+apartment_AP_coords.txt",
+      "sha256": "795394fdf955f60dd818fcaf171af3cb4e9c26fc10478dcb66003a660cf4098a"
+    },
+    {
+      "bytes": 153,
+      "path": "ap_locations/lecture theatre+office+corridor_AP_position.txt",
+      "sha256": "80145de8d6f0d4734206c41e99cee4a9c33c75b4cea95217de2de1fb0da518ea"
+    },
+    {
+      "bytes": 692489,
+      "path": "data/first_batch/database_apartment_train.csv",
+      "sha256": "7319414fbb6aea66c27d06df6638c0eaceca7eabe84591103444140da644d63a"
+    },
+    {
+      "bytes": 12357930,
+      "path": "data/first_batch/database_building_train.csv",
+      "sha256": "6db4850991f904fbae01941a87f8f99e0526ff03b0b2251cb3af93f7927a02d2"
+    },
+    {
+      "bytes": 192884,
+      "path": "data/first_batch/database_office_train.csv",
+      "sha256": "27e1bf4eb1fb99a5655ebc7689df39d3514c223c8b0d12192db3e895685aed61"
+    },
+    {
+      "bytes": 415253,
+      "path": "data/second_batch/database_corridor_train.csv",
+      "sha256": "230f45cbef8858978a50655aa67d015a0b53c0991d04929e0428101bd2a4f195"
+    },
+    {
+      "bytes": 454910,
+      "path": "data/second_batch/database_lecture_theatre_train.csv",
+      "sha256": "872d3fdae5d28ac4ddfbcee5588184939eaba57cd66f3e60b5d14df8d12d80f4"
+    },
+    {
+      "bytes": 394595,
+      "path": "data/second_batch/database_office2_train.csv",
+      "sha256": "d18a4ce754da0d56493ccb20dc479f7f71e9d801ac3dc548455cbb462e3498d5"
+    },
+    {
+      "bytes": 41782,
+      "path": "floorplan_images/corrected/vector_floorplans_with_internal_walls.json",
+      "sha256": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184"
+    },
+    {
+      "bytes": 776495,
+      "path": "output_csvs/processed_features/geometry_train.csv",
+      "sha256": "6507dd912f4dc5d010d100c7419303ec4653d4368c09a213d44d3a2236872889"
+    },
+    {
+      "bytes": 1002257,
+      "path": "output_csvs/processed_features/geometry_train_wall_context.csv",
+      "sha256": "817adc768a28433c33cfe1258e9c3a31e9cc3c4b341c7be1d0939a720fb1a386"
+    },
+    {
+      "bytes": 137106,
+      "path": "output_csvs/processed_features/geometry_val.csv",
+      "sha256": "065a7b339d8afa045e1b4b7b17ffd5484bd6ae8cc6f55d43c60bc12644f73f83"
+    },
+    {
+      "bytes": 177345,
+      "path": "output_csvs/processed_features/geometry_val_wall_context.csv",
+      "sha256": "731632530c4c208958410a5f63cdf2abc47d370b9e7c05d8fd54be7d4d47c166"
+    }
+  ],
+  "protected_values_accessed": false,
+  "status": "DEVELOPMENT_ROLES_PREPARED"
+}

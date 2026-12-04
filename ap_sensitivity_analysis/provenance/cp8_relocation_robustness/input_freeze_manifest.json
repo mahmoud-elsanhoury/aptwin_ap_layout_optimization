@@ -1,0 +1,78 @@
+{
+  "checkpoint": "8_robustness",
+  "completed_utc": "2026-08-17T09:05:41.987911+00:00",
+  "config_sha256": "779324353ed56d44d4e2d5d52027f0098a1bea9c6b4f8a44ed4fb5864b4f1551",
+  "elapsed_seconds": 20.895665999967605,
+  "fixed_repetitions_per_scenario_and_seed": 9604,
+  "frozen_files_sha256": {
+    "frozen_query_paired_residual_pool.csv": "69dc8ac4c226955fb3bd09e2001da90680cde72cfcc062bc1350fcf511ab7d31",
+    "frozen_reference_rss_residual_pool.csv": "3d44b525c5ded9d29b57575c1b2d765580a4cfc3f679f596ec5cf3f92a80d4c7",
+    "frozen_relocated_predictions.csv": "1f1f4b48b8401a74415c302609dad7f167d9957926f0fd5f870c3cfaa4ca58ce",
+    "unperturbed_reconstruction_audit.csv": "7d21f6099c68558f52187607b41410db6e73ce5d79ac0c281e4555a6077253bb"
+  },
+  "models_trained_or_tuned": 0,
+  "n_scenario_seed_cells": 25,
+  "n_total_fixed_repetitions": 240100,
+  "official_test_artifacts_accessed": false,
+  "protected_sha256": {
+    "checkpoint_reports/CP_8A_relocation_compatible_model_validation.md": "f8379f1012cbd0e52050b86fec0377897249c7355f6d85fc05412a207b3f85b0",
+    "checkpoint_reports/CP_8_relocation_validation_selection.md": "a464c3ab0c65c534ab07e33c292411e37fdc8ea0049abc85e88ffb9a22174c2e",
+    "outputs/cp1/frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "outputs/cp8_relocation_validation_selection/candidate_metrics_per_seed.csv": "aad8ee32ab7b9ba8ac09afbc55922bef14c352fd99abb75a54a4029950a49eae",
+    "outputs/cp8_relocation_validation_selection/control_metrics_summary.csv": "b6d610756df6ef91e6caf22033cb7f1c2bfa915f45394c7ec1ef4a36971a1a1c",
+    "outputs/cp8_relocation_validation_selection/frozen_comparison_population.csv": "d1b00e61ebe0a5e52d5d1adc9a38df9b92bcc6c0bfb708eff6a2e73de8601b77",
+    "outputs/cp8_relocation_validation_selection/frozen_model_inventory.csv": "d6aceb7d000bf91044503e4543269aae0fb25eb418b80c2b518000e184ceaf1f",
+    "outputs/cp8_relocation_validation_selection/frozen_observed_link_domains.csv": "e2fa2a638611ba465587c22b6de7c27697090c8d4a85722dbe298bcc4114fee8",
+    "outputs/cp8_relocation_validation_selection/frozen_validation_decisions.json": "b935ace4d797f034007374d4c2a921be13036671a14bf3f105ea381d5beffe07",
+    "outputs/cp8_relocation_validation_selection/run_manifest.json": "89dfce22946576ff20599c305e77d742c1d9a080ee0f2d40494dc96bd7c876ea",
+    "outputs/cp8a/heldout_validation_residuals.csv": "bc730cab56ba1f43e0a14666b5162d6d8e4c80966c3405f4117bbcf5151a463d",
+    "outputs/cp8a/run_manifest.json": "d182a193316fb6bde434b3f121d24d3d93e6b9e32b1e1ef7d8a7ebbfd55389fb",
+    "outputs/cp8a/synthesized_observed_links.csv": "40861e518b9aff66dbd9f9b0fe033e8860b71872c02eeef2514f606302b2ab34",
+    "outputs/cp8a/training_runs.csv": "d475b5ac99c3d840133d2aabb9afaf57027e143790ccd35a3f7b933bd58dc14b",
+    "planning/relocation_validation_selection.py": "64d763e5b91911571c8b36fd35343764c1c0fc914a1dec58ae7d25f3285bcc97",
+    "positioning/data_preparation.py": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b",
+    "positioning/heldout_map_synthesis.py": "b594b2bd65937038ba4ae47f4675b59d28af95e874648ab477d6d2f05477170a",
+    "positioning/hybrid_fusion.py": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1",
+    "positioning/relocation_compatible_validation.py": "f0dba1fbe20d5c6cc085bd06776881fff5553ae73c3bc16157dde340173fafb0",
+    "positioning/rss_knn.py": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3",
+    "positioning/rtt_multilateration.py": "3ebcb2cb59c2c941a7209e99129cf323b94f60d1d7fa431b41157567f560b186",
+    "positioning/unseen_ap_validation.py": "be7b93d0e7e6f0aa33d8da0b8f8f21af7c281fd879ee00a399e5458b6f02e0c3",
+    "reference_vector_floorplans.json": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184"
+  },
+  "random_draws_performed": false,
+  "random_number_configuration": {
+    "base_entropy_first_128_sha256_bits_big_endian": 265054650398103545882818145119140113605,
+    "bit_generator": "PCG64DXSM",
+    "cell_seed_sequence_spawn_key": [
+      "scenario_index",
+      "model_seed_index"
+    ],
+    "execution_order_independent": true,
+    "independent_cell_substreams": {
+      "paired_query_RSS_RTT": 1,
+      "reference_RSS": 0
+    },
+    "library": "numpy",
+    "model_seed_order": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "protocol_label": "AP-Twin|CP8|relocation_robustness|v1",
+    "protocol_label_sha256": "c767ab37232be4497b3bce9b5138ecc58683f3cb19ea1ee7d9122809a09eef37",
+    "sampling": "empirical_residual_resampling_with_replacement",
+    "scenario_order": [
+      "apartment",
+      "building",
+      "corridor",
+      "lecture_theatre",
+      "office2"
+    ]
+  },
+  "residual_sign": "measured_minus_predicted",
+  "robustness_outcomes_computed": false,
+  "stage": "pre_outcome_input_freeze",
+  "status": "frozen_ready_for_fixed_robustness_execution"
+}

@@ -1,0 +1,30 @@
+{
+  "checkpoint": "10",
+  "elapsed_minutes": 194.05842584371567,
+  "fixed_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "n_model_runs": 1360,
+  "n_probability_rows": 49182,
+  "n_scenario_scoped_APs": 34,
+  "official_test_accessed": false,
+  "positioning_performed": false,
+  "run_signature": "6899d423ea937894d9e4bba5e9c870c6525cb79778593f1975ae13aae7cc17d2",
+  "saved_AP_Twin_predictions_accessed": false,
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.1",
+    "torch": "2.11.0+cpu",
+    "torch_device": "cpu",
+    "xgboost": "3.2.0"
+  },
+  "status": "complete"
+}

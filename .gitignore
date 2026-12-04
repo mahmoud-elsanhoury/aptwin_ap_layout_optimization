@@ -1,0 +1,37 @@
+# Python and Jupyter temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv*/
+.env
+
+# Local development files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# HPC execution logs
+*.out
+*.err
+*.request
+
+# External reproducibility archives
+E003_DEVELOPMENT_ARTIFACTS.tar.gz
+E003_OFFICIAL_TEST_ARTIFACTS.tar.gz
+E003_FINAL_RESULTS_20261003.tar.gz
+*.partial
+
+# Generated prediction caches
+aptwinRL/e003_outputs/cache/
+aptwinRL/e003_final_test/cache/
+
+# Large optimization execution traces
+oracle_requests.jsonl
+trace.jsonl
+
+# Separately distributed measurement files
+aptwinRL/NOT_IN_DEVELOPMENT_RUNPACK/
+
+# Historical development copies
+Archived/

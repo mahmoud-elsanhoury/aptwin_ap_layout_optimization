@@ -1,0 +1,6 @@
+scenario,component,seed,validation_loss,baseline_loss,best_iteration,grouped_count_weighted
+office,availability,11,0.014857227811174064,0.19174679606737532,310,True
+office,availability,22,0.011364472807006528,0.19174679606737532,420,True
+office,availability,33,0.015773097754068023,0.19174679606737532,285,True
+office,availability,44,0.022717155287373957,0.19174679606737532,167,True
+office,availability,55,0.010840911537363329,0.19174679606737532,363,True

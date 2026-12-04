@@ -1,0 +1,117 @@
+{
+  "final_evaluation_rule": {
+    "layout_selection_happened_before_test_access": true,
+    "layout_source": "final_selected_layouts.csv",
+    "query": "official test",
+    "reference_method": "Original",
+    "rerun_layout_search": false,
+    "retrain_models": false,
+    "retune_positioning": false,
+    "rss_reference": "training+validation frozen reference arrays"
+  },
+  "settings": {
+    "ALPHA_RSS": 0.033663064739976226,
+    "ALPHA_RTT": 0.9663369352600237,
+    "ENDPOINT_EPS": 1e-06,
+    "FEATURES": [
+      "RX_x",
+      "RX_y",
+      "AP_x",
+      "AP_y",
+      "dx",
+      "dy",
+      "distance",
+      "wall_cross_count_total",
+      "wall_cross_count_internal",
+      "wall_cross_count_external",
+      "obstructed_path",
+      "AP_dist_nearest_wall",
+      "AP_dist_nearest_external_wall",
+      "AP_dist_nearest_internal_wall",
+      "RP_dist_nearest_wall",
+      "RP_dist_nearest_external_wall",
+      "RP_dist_nearest_internal_wall",
+      "AP_near_wall_1m",
+      "RP_near_wall_1m"
+    ],
+    "FEATURES_RELOCATION_COMPATIBLE": [
+      "RX_x",
+      "RX_y",
+      "AP_x",
+      "AP_y",
+      "dx",
+      "dy",
+      "distance",
+      "wall_cross_count_total",
+      "wall_cross_count_internal",
+      "wall_cross_count_external",
+      "obstructed_path",
+      "AP_dist_nearest_wall",
+      "AP_dist_nearest_external_wall",
+      "AP_dist_nearest_internal_wall",
+      "RP_dist_nearest_wall",
+      "RP_dist_nearest_external_wall",
+      "RP_dist_nearest_internal_wall",
+      "AP_near_wall_1m",
+      "RP_near_wall_1m"
+    ],
+    "FEATURE_INPUT_COLUMNS": [
+      "scenario",
+      "RX_x",
+      "RX_y",
+      "AP_x",
+      "AP_y"
+    ],
+    "K_RSS": 21,
+    "MODALITIES": [
+      "RSS",
+      "RTT",
+      "hybrid"
+    ],
+    "NEAR_WALL_RADIUS_GRID_UNITS": 1.0,
+    "NO_WALL_DISTANCE": 999.0,
+    "RSS_SENTINEL_DBM": -200.0,
+    "RTT_MAX_M": 100.0,
+    "RTT_SENTINEL_MM": 100000.0,
+    "SCALES_M": {
+      "apartment": 0.48,
+      "building": 0.6,
+      "corridor": 0.6,
+      "lecture_theatre": 0.6,
+      "office": 0.455,
+      "office2": 0.6
+    },
+    "SCENARIOS": [
+      "apartment",
+      "building",
+      "corridor",
+      "lecture_theatre",
+      "office",
+      "office2"
+    ],
+    "SEEDS": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "STATE_COUNT_COLUMNS": {
+      "0": "n_neither",
+      "1": "n_RSS_only",
+      "2": "n_RTT_only",
+      "3": "n_both"
+    }
+  },
+  "source_notebook": "E003_RL_ROIHU_SELF_CONTAINED_EXECUTED.ipynb",
+  "source_notebook_sha256": "92b794add27b3f1457d34d0b0a84bf63760111511e5d53a45531f35a1c975108",
+  "status": "FROZEN_FOR_FINAL_TEST",
+  "test_relative_paths": [
+    "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_apartment_test.csv",
+    "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_building_test.csv",
+    "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_office_test.csv",
+    "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_corridor_test.csv",
+    "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_lecture_theatre_test.csv",
+    "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_office2_test.csv"
+  ]
+}

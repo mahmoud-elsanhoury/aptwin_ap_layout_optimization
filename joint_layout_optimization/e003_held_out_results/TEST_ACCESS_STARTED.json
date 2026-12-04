@@ -1,0 +1,14 @@
+{
+  "handoff_sha256": "54bdcef78d2a244f966f764994db4e95daf96949adc95bcb53eba91598f62efa",
+  "protocol_sha256": "b6468553a8ec9839381d9153451a1c4a68bb9f87adcdef738b76fb721b255fc8",
+  "selected_layouts_sha256": "4bf4c8f04511c61bcc6ffc9a6faf676bd1656b8854173e2129ad6edc4d0773ca",
+  "status": "TEST_ACCESS_STARTING",
+  "test_paths": {
+    "apartment": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_apartment_test.csv",
+    "building": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_building_test.csv",
+    "corridor": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_corridor_test.csv",
+    "lecture_theatre": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_lecture_theatre_test.csv",
+    "office": "NOT_IN_DEVELOPMENT_RUNPACK/data/first_batch/database_office_test.csv",
+    "office2": "NOT_IN_DEVELOPMENT_RUNPACK/data/second_batch/database_office2_test.csv"
+  }
+}

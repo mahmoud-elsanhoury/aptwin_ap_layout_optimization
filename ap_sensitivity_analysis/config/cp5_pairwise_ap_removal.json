@@ -1,0 +1,36 @@
+{
+  "checkpoint": 5,
+  "scope": "fixed_retrospective_pairwise_existing_ap_removal_fidelity",
+  "frozen_cp1_config_sha256": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+  "frozen_cp2_config_sha256": "e66cb1a53d8276c29b0a4eea18101ec58fa020e85ef9d234a1ffb8f3ed032766",
+  "frozen_cp2_data_module_sha256": "f471ef2a9e03abd36614277d04f7734e65a032646f99d6612a9d92207976e250",
+  "frozen_cp2_positioning_runner_sha256": "892b245083086acf39edd1a6f8cd808afe65911d122107af6553a1013fb87e89",
+  "frozen_cp2_baseline_estimates_sha256": "053f2451473f2b299a3e63a406eb76b1f8ce694143b136834b25468c1de230f8",
+  "frozen_cp3_config_sha256": "e9ec12b8df849d7c4706d80df3d07ea83a992ee4f4d85a701b4d6fd0c986d572",
+  "frozen_cp3_sensitivity_module_sha256": "e898ebdb987d34acdbb7ff7a57c210189e788e397824621ec6ff0b334abf0264",
+  "frozen_cp3_runner_sha256": "1e8098322e5d31fd7b2b3c5bb13647328dec399dcae1ea7a5305beef8cfa45ee",
+  "wall_context_prediction": "output_csvs/predictions/xgb_wall_context_seed22_geometry_test_predictions.csv",
+  "wall_context_prediction_sha256": "b892fe522bf5d94ca3f1cc4c86fde15dd56cada4c13f3a99eee666487f25b4f8",
+  "sources": [
+    "measured",
+    "twin"
+  ],
+  "branches": [
+    "RSS",
+    "RTT",
+    "HYBRID"
+  ],
+  "pair_inventory": "every unordered pair of existing scenario-scoped APs",
+  "sensitivity": "CP3 paired-success RMSE_without_pair minus paired-success RMSE_all_AP",
+  "failure_handling": "record newly failed RPs separately; never assign artificial error or penalty",
+  "ranking_population": "pairs with zero newly failed RPs in both measured and twin data",
+  "ranking_population_validation": "every ranked pair must use all official-test RPs in its scenario for both sources",
+  "ranking_metrics": [
+    "Spearman correlation of measured and twin delta_RMSE",
+    "exact agreement of the highest-impact AP-pair set"
+  ],
+  "tie_handling": "preserve exact highest-impact pair ties as complete sets",
+  "undefined_handling": "fewer than two eligible pairs, constant sensitivity, or absent finite values remain undefined as applicable",
+  "selection_retraining_or_calibration": false,
+  "link_domain": "saved existing observed links only; AP-Twin link visibility is not predicted"
+}

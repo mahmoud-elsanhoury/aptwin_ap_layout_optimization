@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    {
+      "path": "e003_final_test_diagnostic/test_magnitude_metrics_by_environment_seed.csv",
+      "sha256": "1025ad1eb02d091e58acc086448b172046f9556dbfb9ea3ee96f98932132eafe"
+    },
+    {
+      "path": "e003_work/data_bundle/frozen/provenance/PAPER1_XGB_WALL_CONTEXT_REFERENCE.json",
+      "sha256": "b3969f553241e91bf4a274dbe925425cba144b442709b574411cfc6e9308db90"
+    },
+    {
+      "path": "e003_evaluation/final_test_protocol.json",
+      "sha256": "b6468553a8ec9839381d9153451a1c4a68bb9f87adcdef738b76fb721b255fc8"
+    }
+  ],
+  "optimization_performed": false,
+  "outputs": [
+    {
+      "path": "e003_journal_bridge/reconstructed_test_macro_by_seed.csv",
+      "sha256": "03d532224aa0b099c19c70ec55bcde7ebcec3a9941d9c85346d6c2bbc7ccc41d"
+    },
+    {
+      "path": "e003_journal_bridge/reconstructed_test_mean_sd_across_seeds.csv",
+      "sha256": "7d605622a19363b26c0b1ebc469e471bced6d6f68bce6c21e361924ec138b714"
+    },
+    {
+      "path": "e003_journal_bridge/paper1_vs_reconstructed_test_summary.csv",
+      "sha256": "4f32b20f08cefc3255d3d7ab8479b582e75b0b43223d4122c7a0e41ac7480110"
+    }
+  ],
+  "paper1_model": "XGB-WallContext 21-feature",
+  "purpose": "Paper 1 vs reconstructed 19-feature AP-Twin final-test comparison",
+  "reconstructed_model": "XGB-WallContext relocation-compatible 19-feature",
+  "reporting_rule": "per-environment metric -> equal six-environment macro per seed -> mean and sample SD across five fixed seeds",
+  "status": "COMPLETE",
+  "training_performed": false
+}

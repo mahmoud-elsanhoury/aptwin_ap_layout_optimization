@@ -1,0 +1,23 @@
+{
+  "amendment_id": "cpu_fixed_work_v1",
+  "data_bundle_sha256": "ddb7deeb63aa3c063dc1adc8b1287aff7e6afe8b164215bfdbca87da747f5fc3",
+  "exact_full_enumeration_layout_limit": 100000,
+  "local_search_stopping_rule": "certified_local_optimum",
+  "oracle_request_budget_per_seed": 100000,
+  "ppo_budget_definition": "stop after the first complete PPO update whose committed scorer-request count reaches/exceeds the budget",
+  "ppo_device": "cpu",
+  "ppo_n_steps_per_update": 2048,
+  "protected_values_accessed": false,
+  "random_budget_definition": "one layout-score request per sampled layout, including origin",
+  "schema": "E003_CPU_FIXED_WORK_AMENDMENT_V1",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "source_notebook": "E003_RL_ROIHU_SELF_CONTAINED.ipynb",
+  "source_notebook_sha256": "c4758544a524cb8e78ff0ebd7f169cbd93fdb2c99353004d5c296a5bd1c4fdad",
+  "time_based_scientific_cap": false
+}

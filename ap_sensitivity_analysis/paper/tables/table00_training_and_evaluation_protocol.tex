@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Model training and propagation scale in the decision study. Counts denote fixed computational runs or simulations, not independent physical experiments.}
+\label{tab:training_protocol}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{1.7cm}c>{\raggedright\arraybackslash}p{2.8cm}>{\raggedright\arraybackslash}p{3.4cm}}
+\toprule
+Stage & Model or input & Held-out unit & Seeds & Fits or simulations & Data used \\
+\midrule
+Existing-link analysis & Wall-context XGBoost & None & 22 & No new fit & Saved test-set link predictions \\
+Held-out AP prediction & 21-feature XGBoost, RSS/RTT & 1 of 34 APs & 5 & 340 fits & Training + early-stopping validation \\
+Prediction at a new AP coordinate & 19-feature XGBoost, RSS/RTT & 1 of 34 APs & 5 & 340 fits & Training + early-stopping validation \\
+Link availability ladder & 3 XGBoost inputs + CNN/LAMS & 1 of 34 APs & 5 & 1,360 fits & Training/validation only \\
+Joint state + magnitudes & 1 classifier + 2 XGBoost regressors & 1 of 34 APs & 5 & 510 fits & Training/validation only \\
+Link propagation & Availability $\times$ RSS $\times$ RTT & Selected AP & $5^3$ & 125 combinations per scenario; 9,604 draws each & Validation stress analysis \\
+\bottomrule
+\end{tabular}
+\end{table*}

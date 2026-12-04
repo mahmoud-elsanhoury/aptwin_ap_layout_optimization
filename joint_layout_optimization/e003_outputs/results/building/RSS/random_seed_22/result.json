@@ -1,0 +1,35 @@
+{
+  "best_layouts": [
+    [
+      23,
+      33,
+      76,
+      82,
+      94,
+      106,
+      108,
+      120,
+      130,
+      427,
+      437,
+      459,
+      474
+    ]
+  ],
+  "best_score": 8.579690462678368,
+  "budget_mode": "cpu_fixed_work_v1",
+  "committed_request_lines": 100000,
+  "committed_trace_lines": 100000,
+  "cumulative_active_seconds": 21171.84999272367,
+  "domain_exhausted": false,
+  "evaluated": 100000,
+  "inflight": false,
+  "inflight_started_utc": "2026-10-02T15:19:51.264773+00:00",
+  "method": "random",
+  "next_index": 100000,
+  "requested_oracle_request_budget": 100000,
+  "seed": 22,
+  "status": "COMPLETE",
+  "stop_reason": "fixed_layout_budget",
+  "target_layout_evaluations": 100000
+}

@@ -1,0 +1,32 @@
+{
+  "best_layouts": [
+    [
+      0,
+      43,
+      83,
+      132,
+      165,
+      227,
+      302,
+      351,
+      372,
+      379,
+      445,
+      494,
+      495
+    ]
+  ],
+  "best_score": 22.75792129917428,
+  "committed_request_lines": 6280,
+  "committed_trace_lines": 6280,
+  "cumulative_active_seconds": 1337.178493323736,
+  "evaluated": 6280,
+  "inflight": false,
+  "inflight_started_utc": "2026-09-26T18:38:05.775693+00:00",
+  "mean_seconds_per_request": 0.21292651167575413,
+  "method": "one_swap",
+  "next_index": 6280,
+  "origin_score": 30.830854836953907,
+  "status": "COMPLETE",
+  "stop_reason": "domain_exhausted"
+}

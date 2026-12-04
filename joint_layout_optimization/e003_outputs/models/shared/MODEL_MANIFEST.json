@@ -1,0 +1,124 @@
+{
+  "components": {
+    "RSS": [
+      {
+        "path": "rss_seed_11.ubj",
+        "sha256": "70c59c228e854b47a62eefbbca0479e284a17c58e6935997840b9210548a0d35"
+      },
+      {
+        "path": "rss_seed_22.ubj",
+        "sha256": "64619d5c392e485a4a8fe07e3aaeae38bb00c41938f34d6eb45d5b9608134f39"
+      },
+      {
+        "path": "rss_seed_33.ubj",
+        "sha256": "3a734789e94cf64c4b0c2a036d2c468ac9d5fcc1e317675300e5e6a5de3327ea"
+      },
+      {
+        "path": "rss_seed_44.ubj",
+        "sha256": "464f4354940617985adb07e2666fb46621f9bb47b22c68ab2459d1d488176988"
+      },
+      {
+        "path": "rss_seed_55.ubj",
+        "sha256": "34baf131ec9b7e3fd3e3e801593d12af652d8e5d38c2788c9ceda9a3499ae5ab"
+      }
+    ],
+    "RTT": [
+      {
+        "path": "rtt_seed_11.ubj",
+        "sha256": "d4b9bb9c3648ec956e734e65cb9da396e6e370ac5f837062a6651c900479d000"
+      },
+      {
+        "path": "rtt_seed_22.ubj",
+        "sha256": "39c0ec57447907a774e890132507b9134c53effa0bde4566e5f7ddb35ae40125"
+      },
+      {
+        "path": "rtt_seed_33.ubj",
+        "sha256": "9d3854c1ca29f0e8f78a591cf1ddd7fe725d2c7fccad28639ca7c6c68a06a951"
+      },
+      {
+        "path": "rtt_seed_44.ubj",
+        "sha256": "a55ea529c1f865df63ef80561544815c6ac34309c09ddb596cc5a6ff5e159c31"
+      },
+      {
+        "path": "rtt_seed_55.ubj",
+        "sha256": "d1c4b41d992259bdc8a7ad1630bd2e44e030fa5a3dbef0742b4a7560c4103b8e"
+      }
+    ]
+  },
+  "development_manifest_sha256": "f42a150ac2007a329d3786eba97e703104c79e62f2b220427a6c7239f75c315b",
+  "development_reproduction": {
+    "path": "paper1_development_reproduction.csv",
+    "sha256": "4541f5519167519f89e352e6d4c3043ebfda6130c0a8a80bc00a169247bb57f3",
+    "use": "descriptive_only_no_numerical_acceptance_tolerance"
+  },
+  "direct_reuse": "UNAVAILABLE",
+  "feature_order": [
+    "RX_x",
+    "RX_y",
+    "AP_x",
+    "AP_y",
+    "dx",
+    "dy",
+    "distance",
+    "wall_cross_count_total",
+    "wall_cross_count_internal",
+    "wall_cross_count_external",
+    "obstructed_path",
+    "AP_dist_nearest_wall",
+    "AP_dist_nearest_external_wall",
+    "AP_dist_nearest_internal_wall",
+    "RP_dist_nearest_wall",
+    "RP_dist_nearest_external_wall",
+    "RP_dist_nearest_internal_wall",
+    "AP_near_wall_1m",
+    "RP_near_wall_1m"
+  ],
+  "feature_schema_sha256": "b55ddfe639a5602093b47f7db342d397787951359483614e873afa3b41a5b5d2",
+  "historical_winning_family": "XGB_WALL_CONTEXT",
+  "model_family": "XGB_WALL_CONTEXT_RELOCATION_COMPATIBLE",
+  "preprocessing": "none",
+  "scenario_component_status": {
+    "apartment": {
+      "RSS": "AVAILABLE",
+      "RTT": "AVAILABLE"
+    },
+    "building": {
+      "RSS": "AVAILABLE",
+      "RTT": "AVAILABLE"
+    },
+    "corridor": {
+      "RSS": "AVAILABLE",
+      "RTT": "AVAILABLE"
+    },
+    "lecture_theatre": {
+      "RSS": "AVAILABLE",
+      "RTT": "AVAILABLE"
+    },
+    "office": {
+      "RSS": "AVAILABLE",
+      "RTT": "AVAILABLE"
+    },
+    "office2": {
+      "RSS": "AVAILABLE",
+      "RTT": "AVAILABLE"
+    }
+  },
+  "scope": "shared_six_environment",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "training_configuration": {
+    "colsample_bytree": 0.9,
+    "early_stopping_rounds": 30,
+    "learning_rate": 0.03,
+    "max_depth": 6,
+    "n_estimators": 700,
+    "n_jobs": -1,
+    "subsample": 0.9
+  },
+  "xgboost_version": "3.4.1"
+}

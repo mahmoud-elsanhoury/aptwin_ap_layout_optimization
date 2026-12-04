@@ -1,0 +1,18 @@
+Environment,Positioning method,PPO runs,Distinct PPO best layouts,AP positions shared by all PPO runs,APs in layout
+apartment,RSS,5,2,1,4
+apartment,RTT,5,3,0,4
+apartment,hybrid,5,3,0,4
+building,RSS,5,5,1,13
+building,RTT,5,5,2,13
+building,hybrid,5,5,0,13
+corridor,RSS,5,4,1,4
+corridor,RTT,5,5,0,4
+corridor,hybrid,5,5,0,4
+lecture_theatre,RSS,5,4,0,5
+lecture_theatre,RTT,5,5,1,5
+lecture_theatre,hybrid,5,5,1,5
+office,RSS,5,2,0,3
+office,hybrid,5,3,0,3
+office2,RSS,5,4,1,5
+office2,RTT,5,3,1,5
+office2,hybrid,5,5,1,5

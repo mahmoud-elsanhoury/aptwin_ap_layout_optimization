@@ -1,0 +1,60 @@
+{
+  "checkpoint": 1,
+  "scope": "measured_training_and_validation_only",
+  "analysis_level": "geometry",
+  "scenario_scales_m_per_grid_unit": {
+    "building": 0.6,
+    "office": 0.455,
+    "apartment": 0.48,
+    "lecture_theatre": 0.6,
+    "corridor": 0.6,
+    "office2": 0.6
+  },
+  "validity": {
+    "rss_sentinel_dbm": -200.0,
+    "rss_rule": "finite and greater than -200 dBm",
+    "rtt_sentinel_mm": 100000.0,
+    "rtt_sentinel_rule": "finite and less than 100000 mm",
+    "rtt_solver_rule": "geometry mean in metres must be strictly positive"
+  },
+  "rss": {
+    "methods": [
+      "knn",
+      "weighted_knn"
+    ],
+    "k_candidate_rule": "all integers from 1 through the minimum number of measured training RPs across scenarios",
+    "distance": "RMSE over APs common to query and reference fingerprints",
+    "missing_values": "no imputation",
+    "weighted_rule": "inverse RSS-RMSE distance; if any selected neighbour has zero distance, average only zero-distance neighbours"
+  },
+  "rtt": {
+    "methods": [
+      "nonlinear_least_squares",
+      "huber_nonlinear_least_squares"
+    ],
+    "residual": "Euclidean AP-to-estimate distance in metres minus measured RTT range in metres",
+    "initial_position": "centroid of APs with physically valid ranges",
+    "solver": "scipy.optimize.least_squares",
+    "solver_method": "trf",
+    "bounds": "unbounded",
+    "huber_scale": "1.4826 times the MAD of measured training-side RTT-minus-geometric-distance residuals",
+    "identifiability": "physically valid AP coordinates affinely span 2-D, followed by a finite successful solver result with full-column-rank final Jacobian using NumPy default numerical rank tolerance"
+  },
+  "hybrid": {
+    "formula": "alpha * p_RSS + (1 - alpha) * p_RTT",
+    "alpha_bounds": [
+      0.0,
+      1.0
+    ],
+    "optimizer": "bounded scalar minimization of validation scenario-macro RMSE, with both endpoints checked",
+    "optimizer_xatol": 1e-09,
+    "fallback": "use the sole available estimate; fail if neither estimate exists"
+  },
+  "selection_metric": "validation scenario-macro positioning RMSE",
+  "reported_metrics": [
+    "RMSE_m",
+    "median_error_m",
+    "P95_error_m",
+    "failed_estimate_rate"
+  ]
+}

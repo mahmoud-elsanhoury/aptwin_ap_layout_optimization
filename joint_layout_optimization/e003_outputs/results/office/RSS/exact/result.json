@@ -1,0 +1,48 @@
+{
+  "best_layouts": [
+    [
+      0,
+      14,
+      15
+    ],
+    [
+      6,
+      7,
+      28
+    ],
+    [
+      6,
+      12,
+      28
+    ],
+    [
+      7,
+      11,
+      29
+    ],
+    [
+      7,
+      12,
+      28
+    ],
+    [
+      7,
+      12,
+      29
+    ]
+  ],
+  "best_score": 1.2311929625818656,
+  "budget_mode": "cpu_fixed_work_v1",
+  "certified": true,
+  "committed_request_lines": 4495,
+  "committed_trace_lines": 4495,
+  "cumulative_active_seconds": 97.291802488151,
+  "domain_size": 4495,
+  "evaluated": 4495,
+  "inflight": false,
+  "inflight_started_utc": "2026-10-02T21:26:54.092797+00:00",
+  "method": "exact",
+  "next_index": 4495,
+  "status": "COMPLETE",
+  "stop_reason": "domain_exhausted"
+}

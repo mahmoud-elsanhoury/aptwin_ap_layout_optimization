@@ -1,0 +1,103 @@
+{
+  "checkpoint": 6,
+  "experiment": "scenario_scoped_unseen_ap_validation",
+  "scientific_status": "approved_fixed_protocol",
+  "scope": {
+    "allowed_splits": [
+      "train",
+      "validation"
+    ],
+    "official_test_access_allowed": false,
+    "saved_prediction_access_allowed": false
+  },
+  "training": {
+    "source_population": "original_joint_valid_wall_context_rows",
+    "fit_level": "AP_RP_geometry",
+    "aggregation_before_fit": true,
+    "aggregation_before_early_stopping": true,
+    "geometry_target_aggregation": "arithmetic_mean_over_joint_valid_repeated_rows",
+    "holdout_scope": "scenario_and_AP_id_raw",
+    "holdout_intervention": "remove_all_heldout_AP_links_from_fit_and_early_stopping_only",
+    "features": [
+      "RX_x",
+      "RX_y",
+      "AP_x",
+      "AP_y",
+      "dx",
+      "dy",
+      "distance",
+      "LOS_flag",
+      "LOS_known",
+      "wall_cross_count_total",
+      "wall_cross_count_internal",
+      "wall_cross_count_external",
+      "obstructed_path",
+      "AP_dist_nearest_wall",
+      "AP_dist_nearest_external_wall",
+      "AP_dist_nearest_internal_wall",
+      "RP_dist_nearest_wall",
+      "RP_dist_nearest_external_wall",
+      "RP_dist_nearest_internal_wall",
+      "AP_near_wall_1m",
+      "RP_near_wall_1m"
+    ],
+    "targets": {
+      "RSS": "RSS_dBm",
+      "RTT": "RTT_m"
+    },
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "seed_role": "fixed_repetitions_not_tuning",
+    "sample_weighting": "none_original_unweighted_xgb_wall_context",
+    "xgb_parameters": {
+      "n_estimators": 700,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "objective": "reg:squarederror",
+      "n_jobs": -1,
+      "eval_metric": "rmse",
+      "early_stopping_rounds": 30
+    }
+  },
+  "measurement_fidelity": {
+    "evaluation_level": "heldout_AP_validation_AP_RP_geometry",
+    "prediction_rule": "evaluate_all_finite_predictions_against_valid_measured_targets",
+    "nonphysical_finite_prediction_handling": "retain_for_measurement_RMSE",
+    "repair": "none"
+  },
+  "positioning": {
+    "config_path": "outputs/cp1/frozen_positioning_config.json",
+    "conditions": [
+      "A_removed",
+      "B_measured",
+      "C_twin"
+    ],
+    "comparison_population": "triple_intersection_of_successful_RPs",
+    "failure_penalty": "none",
+    "RSS_twin_validity": "finite_and_greater_than_minus_200_dBm",
+    "RTT_twin_sentinel_validity": "finite_and_less_than_100_m",
+    "RTT_solver_validity": "strictly_positive_metres"
+  },
+  "protected_sha256": {
+    "reference_training/train_xgboost.py": "3d7bcac38846506386fc512bf23be92946af9d040d417ec27052064a2cbdb3c5",
+    "reference_training/common_training.py": "d562289009605c711c96812e9a0481fc36a246d779652c47195032e918a468a4",
+    "reference_row_train_wall_context.csv": "46ef9a8cbab9750b5b4ffa7297826865e127e2d70572abd5cfa8287d81abe562",
+    "reference_row_val_wall_context.csv": "4cd34bced6f8ba262a1a7e500f6a84252fb476be3965d1e6aa4d9c670264fc52",
+    "reference_geometry_train_wall_context.csv": "817adc768a28433c33cfe1258e9c3a31e9cc3c4b341c7be1d0939a720fb1a386",
+    "reference_geometry_val_wall_context.csv": "731632530c4c208958410a5f63cdf2abc47d370b9e7c05d8fd54be7d4d47c166",
+    "outputs/cp1/frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "positioning/data_preparation.py": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b",
+    "positioning/rss_knn.py": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3",
+    "positioning/rtt_multilateration.py": "3ebcb2cb59c2c941a7209e99129cf323b94f60d1d7fa431b41157567f560b186",
+    "positioning/hybrid_fusion.py": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1",
+    "positioning/metrics.py": "7a3103c53ed7c88bcfa219cc1ea26fd192930ac4d9d5966c97a03b8573496654"
+  },
+  "output_directory": "outputs/cp6"
+}

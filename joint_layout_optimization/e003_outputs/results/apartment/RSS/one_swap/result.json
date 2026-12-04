@@ -1,0 +1,23 @@
+{
+  "best_layouts": [
+    [
+      12,
+      28,
+      34,
+      80
+    ]
+  ],
+  "best_score": 0.9862731335069165,
+  "committed_request_lines": 325,
+  "committed_trace_lines": 325,
+  "cumulative_active_seconds": 5.42676489870064,
+  "evaluated": 325,
+  "inflight": false,
+  "inflight_started_utc": "2026-09-26T18:13:21.022845+00:00",
+  "mean_seconds_per_request": 0.01669773814984812,
+  "method": "one_swap",
+  "next_index": 325,
+  "origin_score": 1.2569220585320675,
+  "status": "COMPLETE",
+  "stop_reason": "domain_exhausted"
+}

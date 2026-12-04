@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\caption{Measured and twin AP removal results on the held-out test set. Failure columns give the number of removals that caused failures for measured and twin inputs; undefined rank statistics remain unavailable.}
+\label{tab:decision_fidelity}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llccccccc}
+\toprule
+Scenario & Method & AP $\rho$ & AP top & AP fail M/T & Pair $\rho$ & Pair top & Ranked pairs & Pair fail M/T \\
+\midrule
+Apartment & RSS & 0.80 & Yes & 0/0 & 1.00 & Yes & 6/6 & 0/0 \\
+Apartment & RTT & 0.80 & Yes & 4/3 & -- & -- & 0/6 & 6/6 \\
+Apartment & HYBRID & 0.80 & Yes & 0/0 & 1.00 & Yes & 6/6 & 0/0 \\
+Building & RSS & 0.97 & Yes & 0/0 & 0.99 & Yes & 78/78 & 0/0 \\
+Building & RTT & 0.79 & Yes & 0/0 & 0.95 & Yes & 73/78 & 5/5 \\
+Building & HYBRID & 0.88 & Yes & 0/0 & 0.96 & Yes & 78/78 & 0/0 \\
+Corridor & RSS & 1.00 & Yes & 0/0 & 0.77 & No & 6/6 & 0/0 \\
+Corridor & RTT & 0.80 & Yes & 0/0 & -- & -- & 0/6 & 6/6 \\
+Corridor & HYBRID & 0.80 & Yes & 0/0 & 0.77 & No & 6/6 & 0/0 \\
+Lecture Theatre & RSS & 0.40 & Yes & 0/0 & 0.70 & Yes & 10/10 & 0/0 \\
+Lecture Theatre & RTT & 0.80 & No & 0/0 & 0.92 & No & 9/10 & 1/1 \\
+Lecture Theatre & HYBRID & 0.90 & No & 0/0 & 0.92 & No & 10/10 & 0/0 \\
+Office & RSS & -- & -- & 0/0 & -- & Yes & 3/3 & 0/0 \\
+Office & RTT & -- & -- & 3/3 & -- & -- & 0/3 & 3/3 \\
+Office & HYBRID & -- & -- & 0/0 & -- & Yes & 3/3 & 0/0 \\
+Office2 & RSS & 0.70 & Yes & 0/0 & 0.93 & Yes & 10/10 & 0/0 \\
+Office2 & RTT & 0.70 & Yes & 0/0 & -- & -- & 0/10 & 10/9 \\
+Office2 & HYBRID & 0.70 & Yes & 0/0 & 0.68 & Yes & 10/10 & 0/0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

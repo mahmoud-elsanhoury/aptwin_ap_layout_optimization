@@ -1,0 +1,182 @@
+{
+  "checkpoint": "8_official_test",
+  "experiment": "one_time_official_test_of_frozen_validation_selected_relocations",
+  "scientific_status": "approved_complete_freeze",
+  "scope": {
+    "official_test_access_allowed_only_after_pretest_freeze": true,
+    "saved_legacy_AP_Twin_test_predictions_allowed": false,
+    "training_tuning_recalibration_or_reselection_allowed": false,
+    "candidate_evaluation_allowed": false,
+    "robustness_modification_allowed": false
+  },
+  "frozen_relocations": [
+    {
+      "scenario": "apartment",
+      "selected_AP_id": 5,
+      "candidate_id": "apartment_C0015",
+      "original_x_grid": 13.4,
+      "original_y_grid": 6.0,
+      "relocated_x_grid": 4.0,
+      "relocated_y_grid": 7.0,
+      "relocated_x_m": 1.92,
+      "relocated_y_m": 3.36
+    },
+    {
+      "scenario": "building",
+      "selected_AP_id": 6,
+      "candidate_id": "building_C0160",
+      "original_x_grid": 72.8,
+      "original_y_grid": 19.0,
+      "relocated_x_grid": 42.0,
+      "relocated_y_grid": 12.0,
+      "relocated_x_m": 25.2,
+      "relocated_y_m": 7.2
+    },
+    {
+      "scenario": "corridor",
+      "selected_AP_id": 4,
+      "candidate_id": "corridor_C0062",
+      "original_x_grid": 38.0,
+      "original_y_grid": 9.0,
+      "relocated_x_grid": 41.0,
+      "relocated_y_grid": 0.0,
+      "relocated_x_m": 24.6,
+      "relocated_y_m": 0.0
+    },
+    {
+      "scenario": "lecture_theatre",
+      "selected_AP_id": 1,
+      "candidate_id": "lecture_theatre_C0071",
+      "original_x_grid": 3.0,
+      "original_y_grid": 9.0,
+      "relocated_x_grid": 13.0,
+      "relocated_y_grid": 4.0,
+      "relocated_x_m": 7.8,
+      "relocated_y_m": 2.4
+    },
+    {
+      "scenario": "office2",
+      "selected_AP_id": 5,
+      "candidate_id": "office2_C0059",
+      "original_x_grid": 25.0,
+      "original_y_grid": 5.0,
+      "relocated_x_grid": 20.0,
+      "relocated_y_grid": 3.0,
+      "relocated_x_m": 12.0,
+      "relocated_y_m": 1.8
+    }
+  ],
+  "models": {
+    "source": "outputs/cp8a",
+    "representation": "relocation_compatible_wall_context_geometry",
+    "features": [
+      "RX_x",
+      "RX_y",
+      "AP_x",
+      "AP_y",
+      "dx",
+      "dy",
+      "distance",
+      "wall_cross_count_total",
+      "wall_cross_count_internal",
+      "wall_cross_count_external",
+      "obstructed_path",
+      "AP_dist_nearest_wall",
+      "AP_dist_nearest_external_wall",
+      "AP_dist_nearest_internal_wall",
+      "RP_dist_nearest_wall",
+      "RP_dist_nearest_external_wall",
+      "RP_dist_nearest_internal_wall",
+      "AP_near_wall_1m",
+      "RP_near_wall_1m"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "seed_treatment": "retain_every_seed_then_report_mean_and_sample_standard_deviation"
+  },
+  "conditions": {
+    "measured_original": "measured_original_layout",
+    "twin_origin": "unchanged_APs_measured_selected_AP_synthesized_at_original_coordinate",
+    "frozen_relocation": "unchanged_APs_measured_selected_AP_synthesized_at_frozen_relocated_coordinate"
+  },
+  "RSS_reference_map": {
+    "measured_source": "outputs/cp1/rss_geometry_train.csv",
+    "selected_AP_twin_source": "same_frozen_CP8A_model_and_observed_training_reference_links",
+    "unobserved_links_created": false
+  },
+  "test_link_domain": {
+    "rule": "selected_AP_original_observed_official_test_structural_links_separately_for_RSS_and_RTT",
+    "visibility_inference": false,
+    "previously_unobserved_links_created": false
+  },
+  "positioning": {
+    "configuration": "outputs/cp1/frozen_positioning_config.json",
+    "branch": "HYBRID",
+    "RSS_method": "unweighted_common_AP_KNN_k21",
+    "RTT_method": "linear_loss_nonlinear_least_squares",
+    "alpha_RSS": 0.033663064739976226,
+    "failure_penalty_or_imputation": "none"
+  },
+  "comparison_population": {
+    "rule": "per_scenario_test_RPs_successful_for_measured_original_and_twin_origin_every_seed_and_frozen_relocation_every_seed",
+    "freeze_before_positioning_error_inspection": true,
+    "may_shrink_after_outcomes": false
+  },
+  "metrics": {
+    "direct_comparison_population": "frozen_common_test_RPs",
+    "reported": [
+      "RMSE_m",
+      "median_error_m",
+      "P95_error_m",
+      "failure_count",
+      "failure_rate"
+    ],
+    "changes": [
+      "frozen_relocation_minus_measured_original",
+      "frozen_relocation_minus_twin_origin",
+      "twin_origin_minus_measured_original"
+    ],
+    "scenario_macro": "arithmetic_mean_of_defined_scenario_metrics_equal_environment_weight",
+    "threshold_or_secondary_criterion": "none"
+  },
+  "protected_sha256": {
+    "config/cp8_relocation_validation_selection.json": "b77f0ae06c8bc657bb5027b218da583206733881c094a718e649b7681f9469d6",
+    "outputs/cp8_relocation_validation_selection/frozen_validation_decisions.json": "b935ace4d797f034007374d4c2a921be13036671a14bf3f105ea381d5beffe07",
+    "outputs/cp8_relocation_validation_selection/frozen_model_inventory.csv": "d6aceb7d000bf91044503e4543269aae0fb25eb418b80c2b518000e184ceaf1f",
+    "outputs/cp8_relocation_validation_selection/frozen_observed_link_domains.csv": "e2fa2a638611ba465587c22b6de7c27697090c8d4a85722dbe298bcc4114fee8",
+    "outputs/cp8_relocation_validation_selection/run_manifest.json": "89dfce22946576ff20599c305e77d742c1d9a080ee0f2d40494dc96bd7c876ea",
+    "config/cp8a_relocation_compatible_model_validation.json": "1eb48420020fe39e356ad805d59472f6ef24609916a42a98580ebf2d77af1b3a",
+    "outputs/cp8a/training_runs.csv": "d475b5ac99c3d840133d2aabb9afaf57027e143790ccd35a3f7b933bd58dc14b",
+    "outputs/cp8a/run_manifest.json": "d182a193316fb6bde434b3f121d24d3d93e6b9e32b1e1ef7d8a7ebbfd55389fb",
+    "checkpoint_reports/CP_8A_relocation_compatible_model_validation.md": "f8379f1012cbd0e52050b86fec0377897249c7355f6d85fc05412a207b3f85b0",
+    "positioning/relocation_compatible_validation.py": "f0dba1fbe20d5c6cc085bd06776881fff5553ae73c3bc16157dde340173fafb0",
+    "positioning/heldout_map_synthesis.py": "b594b2bd65937038ba4ae47f4675b59d28af95e874648ab477d6d2f05477170a",
+    "planning/relocation_validation_selection.py": "64d763e5b91911571c8b36fd35343764c1c0fc914a1dec58ae7d25f3285bcc97",
+    "experiments/run_cp8_relocation_validation_selection.py": "d405127bdc9a1796dc6dbdf53fd06a88de26dd66c682c1912c8dcdc3f122c053",
+    "outputs/cp1/frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "outputs/cp1/rss_geometry_train.csv": "a9dae3e19cf309c2441a3e10335baa84f50a8f65e76595206e1c172679d321b0",
+    "positioning/data_preparation.py": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b",
+    "positioning/cp2_data.py": "f471ef2a9e03abd36614277d04f7734e65a032646f99d6612a9d92207976e250",
+    "positioning/rss_knn.py": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3",
+    "positioning/rtt_multilateration.py": "3ebcb2cb59c2c941a7209e99129cf323b94f60d1d7fa431b41157567f560b186",
+    "positioning/hybrid_fusion.py": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1",
+    "positioning/metrics.py": "7a3103c53ed7c88bcfa219cc1ea26fd192930ac4d9d5966c97a03b8573496654",
+    "positioning/unseen_ap_validation.py": "be7b93d0e7e6f0aa33d8da0b8f8f21af7c281fd879ee00a399e5458b6f02e0c3",
+    "config/cp8_relocation_robustness.json": "779324353ed56d44d4e2d5d52027f0098a1bea9c6b4f8a44ed4fb5864b4f1551",
+    "outputs/cp8_relocation_robustness/input_freeze_manifest.json": "9c11c53257f3dc561f604c04619c1033bda4ba71aeb6ee74b7af99f1de575cf5",
+    "outputs/cp8_relocation_robustness/run_manifest.json": "c4149ed7cb4c8cf7ee8e3f15995b067bd0effb092c11fd7df8f0145f567e267b",
+    "outputs/cp8_relocation_robustness/robustness_per_seed_summary.csv": "463db4a6e01b0485066162d3c6dfef7067ef6a064f2daf1b37a2377e689cf86c",
+    "outputs/cp8_relocation_robustness/robustness_multiseed_summary.csv": "1ba42390580ab00c0d97d3ca0aaf64f569f0ccc26e4e518e685f33d2957fe70c",
+    "checkpoint_reports/CP_8_relocation_robustness.md": "4d875a8785c40b9a779865b70c6609ca436068029e9b04696fcd647289752595",
+    "planning/relocation_robustness.py": "06a997f71ffe6a3082361ba495f91c55ed0ae4143cd2e87627ce2b52deafc68f",
+    "experiments/freeze_cp8_relocation_robustness_protocol.py": "8d4174e0ba0df73a220d1ae345c36d72e978eef07c81b3eb71708ea67cc52578",
+    "experiments/run_cp8_relocation_robustness.py": "18f281f242c2060d211bd052d33d4363d391f9f2c7907999e1a0935f04bc5e5c",
+    "reference_vector_floorplans.json": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184"
+  },
+  "output_directory": "outputs/cp8_relocation_official_test"
+}

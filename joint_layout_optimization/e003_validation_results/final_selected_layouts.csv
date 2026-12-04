@@ -1,0 +1,88 @@
+Environment,Positioning method,Method,Selected seed,Development RMSE (m),Selected AP layout,Selection rule,Source file,Status
+apartment,RSS,Local,,0.9352943441527284,"[7, 12, 26, 80]",only completed development result for this method,results/apartment/RSS/local/result.json,COMPLETE
+apartment,RSS,One-swap,,0.9862731335069164,"[12, 28, 34, 80]",only completed development result for this method,results/apartment/RSS/one_swap/result.json,COMPLETE
+apartment,RSS,Original,,1.2569220585320675,"[28, 34, 64, 80]",only completed development result for this method,results/apartment/RSS/one_swap/result.json,REFERENCE
+apartment,RSS,PPO,11,0.9083917162788762,"[12, 28, 31, 50]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/apartment/RSS/ppo_seed_11/run_status.json,COMPLETE
+apartment,RSS,Random,11,0.9126950448523096,"[12, 24, 42, 80]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/apartment/RSS/random_seed_11/result.json,COMPLETE
+apartment,RTT,Local,,0.4082539175137992,"[60, 63, 64, 76]",only completed development result for this method,results/apartment/RTT/local/result.json,COMPLETE
+apartment,RTT,One-swap,,0.6227558581751186,"[28, 34, 60, 64]",only completed development result for this method,results/apartment/RTT/one_swap/result.json,COMPLETE
+apartment,RTT,Original,,0.7936588711276981,"[28, 34, 64, 80]",only completed development result for this method,results/apartment/RTT/one_swap/result.json,REFERENCE
+apartment,RTT,PPO,22,0.3983920433973189,"[34, 56, 63, 66]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/apartment/RTT/ppo_seed_22/run_status.json,COMPLETE
+apartment,RTT,Random,33,0.3943078629120407,"[44, 47, 56, 73]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/apartment/RTT/random_seed_33/result.json,COMPLETE
+apartment,hybrid,Local,,0.3979520138813616,"[60, 63, 64, 76]",only completed development result for this method,results/apartment/hybrid/local/result.json,COMPLETE
+apartment,hybrid,One-swap,,0.6002931372594029,"[28, 34, 60, 64]",only completed development result for this method,results/apartment/hybrid/one_swap/result.json,COMPLETE
+apartment,hybrid,Original,,0.7807324949183175,"[28, 34, 64, 80]",only completed development result for this method,results/apartment/hybrid/one_swap/result.json,REFERENCE
+apartment,hybrid,PPO,11,0.37706809240672,"[34, 56, 60, 73]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/apartment/hybrid/ppo_seed_11/run_status.json,COMPLETE
+apartment,hybrid,Random,55,0.3667129651575982,"[40, 56, 60, 72]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/apartment/hybrid/random_seed_55/result.json,COMPLETE
+building,RSS,Local,,11.858585683873464,"[92, 153, 160, 168, 178, 195, 200, 227, 351, 372, 379, 382, 390]",only completed development result for this method,results/building/RSS/local/result.json,COMPLETE
+building,RSS,One-swap,,22.75792129917428,"[0, 43, 83, 132, 165, 227, 302, 351, 372, 379, 445, 494, 495]",only completed development result for this method,results/building/RSS/one_swap/result.json,COMPLETE
+building,RSS,Original,,30.830854836953907,"[0, 43, 83, 132, 165, 227, 278, 302, 351, 372, 445, 494, 495]",only completed development result for this method,results/building/RSS/one_swap/result.json,REFERENCE
+building,RSS,PPO,44,7.236619523749973,"[25, 35, 45, 46, 51, 54, 302, 351, 405, 424, 482, 494, 495]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/building/RSS/ppo_seed_44/run_status.json,COMPLETE
+building,RSS,Random,11,8.521095604133576,"[3, 11, 15, 50, 55, 61, 69, 95, 118, 130, 414, 469, 479]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/building/RSS/random_seed_11/result.json,COMPLETE
+building,RTT,Local,,0.6236010185586081,"[0, 46, 69, 87, 132, 164, 227, 278, 290, 372, 432, 455, 491]",only completed development result for this method,results/building/RTT/local/result.json,COMPLETE
+building,RTT,One-swap,,1.4311780627915176,"[0, 43, 83, 95, 132, 165, 227, 278, 351, 372, 445, 494, 495]",only completed development result for this method,results/building/RTT/one_swap/result.json,COMPLETE
+building,RTT,Original,,1.8087724699669407,"[0, 43, 83, 132, 165, 227, 278, 302, 351, 372, 445, 494, 495]",only completed development result for this method,results/building/RTT/one_swap/result.json,REFERENCE
+building,RTT,PPO,44,0.974368989117482,"[0, 83, 85, 118, 158, 160, 232, 278, 372, 374, 443, 452, 494]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/building/RTT/ppo_seed_44/run_status.json,COMPLETE
+building,RTT,Random,44,0.8855862767855592,"[34, 37, 100, 168, 225, 276, 278, 347, 359, 388, 410, 456, 483]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/building/RTT/random_seed_44/result.json,COMPLETE
+building,hybrid,Local,,0.9448577283803254,"[46, 98, 132, 168, 227, 278, 284, 327, 389, 409, 442, 494, 495]",only completed development result for this method,results/building/hybrid/local/result.json,COMPLETE
+building,hybrid,One-swap,,1.6124613246392754,"[0, 43, 83, 132, 165, 227, 278, 284, 351, 372, 445, 494, 495]",only completed development result for this method,results/building/hybrid/one_swap/result.json,COMPLETE
+building,hybrid,Original,,1.9141046694058592,"[0, 43, 83, 132, 165, 227, 278, 302, 351, 372, 445, 494, 495]",only completed development result for this method,results/building/hybrid/one_swap/result.json,REFERENCE
+building,hybrid,PPO,33,1.2375712151305045,"[0, 63, 101, 160, 221, 227, 295, 300, 338, 351, 416, 445, 481]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/building/hybrid/ppo_seed_33/run_status.json,COMPLETE
+building,hybrid,Random,44,1.1611230816957951,"[37, 42, 106, 163, 179, 197, 295, 319, 324, 384, 390, 443, 460]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/building/hybrid/random_seed_44/result.json,COMPLETE
+corridor,RSS,Local,,1.9229441712421824,"[27, 39, 53, 84]",only completed development result for this method,results/corridor/RSS/local/result.json,COMPLETE
+corridor,RSS,One-swap,,1.977217174490967,"[4, 27, 39, 60]",only completed development result for this method,results/corridor/RSS/one_swap/result.json,COMPLETE
+corridor,RSS,Original,,2.112972565185003,"[4, 27, 60, 76]",only completed development result for this method,results/corridor/RSS/one_swap/result.json,REFERENCE
+corridor,RSS,PPO,22,1.922689442909996,"[4, 53, 72, 83]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/corridor/RSS/ppo_seed_22/run_status.json,COMPLETE
+corridor,RSS,Random,22,1.92147902217356,"[13, 31, 72, 83]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/corridor/RSS/random_seed_22/result.json,COMPLETE
+corridor,RTT,Local,,0.510896532913692,"[36, 54, 71, 72]",only completed development result for this method,results/corridor/RTT/local/result.json,COMPLETE
+corridor,RTT,One-swap,,2.094524651717705,"[27, 54, 60, 76]",only completed development result for this method,results/corridor/RTT/one_swap/result.json,COMPLETE
+corridor,RTT,Original,,3.762002453538809,"[4, 27, 60, 76]",only completed development result for this method,results/corridor/RTT/one_swap/result.json,REFERENCE
+corridor,RTT,PPO,44,0.5945814760226943,"[33, 38, 49, 67]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/corridor/RTT/ppo_seed_44/run_status.json,COMPLETE
+corridor,RTT,Random,55,0.5286622013670897,"[24, 33, 50, 54]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/corridor/RTT/random_seed_55/result.json,COMPLETE
+corridor,hybrid,Local,,0.4911906870259692,"[36, 54, 71, 72]",only completed development result for this method,results/corridor/hybrid/local/result.json,COMPLETE
+corridor,hybrid,One-swap,,1.9940118033511225,"[27, 54, 60, 76]",only completed development result for this method,results/corridor/hybrid/one_swap/result.json,COMPLETE
+corridor,hybrid,Original,,3.6182737570534576,"[4, 27, 60, 76]",only completed development result for this method,results/corridor/hybrid/one_swap/result.json,REFERENCE
+corridor,hybrid,PPO,11,0.5081070314004236,"[33, 38, 50, 54]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/corridor/hybrid/ppo_seed_11/run_status.json,COMPLETE
+corridor,hybrid,Random,55,0.4486110938001624,"[24, 33, 50, 54]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/corridor/hybrid/random_seed_55/result.json,COMPLETE
+lecture_theatre,RSS,Local,,1.0890924887169098,"[12, 15, 24, 44, 91]",only completed development result for this method,results/lecture_theatre/RSS/local/result.json,COMPLETE
+lecture_theatre,RSS,One-swap,,1.1273954089685063,"[12, 13, 24, 44, 91]",only completed development result for this method,results/lecture_theatre/RSS/one_swap/result.json,COMPLETE
+lecture_theatre,RSS,Original,,1.2664697304836356,"[12, 13, 44, 91, 92]",only completed development result for this method,results/lecture_theatre/RSS/one_swap/result.json,REFERENCE
+lecture_theatre,RSS,PPO,11,1.017332780556371,"[14, 25, 37, 43, 46]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/lecture_theatre/RSS/ppo_seed_11/run_status.json,COMPLETE
+lecture_theatre,RSS,Random,11,1.010960343597379,"[14, 36, 38, 44, 46]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/lecture_theatre/RSS/random_seed_11/result.json,COMPLETE
+lecture_theatre,RTT,Local,,0.2306436066470396,"[11, 47, 62, 67, 92]",only completed development result for this method,results/lecture_theatre/RTT/local/result.json,COMPLETE
+lecture_theatre,RTT,One-swap,,0.3808047267413627,"[13, 44, 62, 91, 92]",only completed development result for this method,results/lecture_theatre/RTT/one_swap/result.json,COMPLETE
+lecture_theatre,RTT,Original,,0.6700875088463719,"[12, 13, 44, 91, 92]",only completed development result for this method,results/lecture_theatre/RTT/one_swap/result.json,REFERENCE
+lecture_theatre,RTT,PPO,55,0.2243833795907402,"[11, 48, 58, 72, 92]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/lecture_theatre/RTT/ppo_seed_55/run_status.json,COMPLETE
+lecture_theatre,RTT,Random,11,0.2075284119185266,"[10, 28, 68, 80, 92]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/lecture_theatre/RTT/random_seed_11/result.json,COMPLETE
+lecture_theatre,hybrid,Local,,0.2180146884183477,"[11, 47, 62, 68, 92]",only completed development result for this method,results/lecture_theatre/hybrid/local/result.json,COMPLETE
+lecture_theatre,hybrid,One-swap,,0.3735232269835034,"[13, 44, 62, 91, 92]",only completed development result for this method,results/lecture_theatre/hybrid/one_swap/result.json,COMPLETE
+lecture_theatre,hybrid,Original,,0.6284173797278207,"[12, 13, 44, 91, 92]",only completed development result for this method,results/lecture_theatre/hybrid/one_swap/result.json,REFERENCE
+lecture_theatre,hybrid,PPO,55,0.2211421260169696,"[9, 28, 68, 87, 92]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/lecture_theatre/hybrid/ppo_seed_55/run_status.json,COMPLETE
+lecture_theatre,hybrid,Random,11,0.1834081451457521,"[10, 28, 68, 80, 92]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/lecture_theatre/hybrid/random_seed_11/result.json,COMPLETE
+office,RSS,Exact,,1.2311929625818656,"[0, 14, 15]",only completed development result for this method,results/office/RSS/exact/result.json,COMPLETE
+office,RSS,Local,,1.2311929625818658,"[0, 11, 16]",only completed development result for this method,results/office/RSS/local/result.json,COMPLETE
+office,RSS,One-swap,,1.2311929625818658,"[0, 11, 16]",only completed development result for this method,results/office/RSS/one_swap/result.json,COMPLETE
+office,RSS,Original,,1.2311929625818658,"[11, 16, 30]",only completed development result for this method,results/office/RSS/one_swap/result.json,REFERENCE
+office,RSS,PPO,11,1.2311929625818656,"[6, 7, 28]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office/RSS/ppo_seed_11/run_status.json,COMPLETE
+office,RSS,Random,11,1.2311929625818656,"[0, 14, 15]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office/RSS/random_seed_11/result.json,COMPLETE
+office,hybrid,Exact,,0.4093425319313221,"[0, 6, 15]",only completed development result for this method,results/office/hybrid/exact/result.json,COMPLETE
+office,hybrid,Local,,0.4680334966923569,"[12, 13, 30]",only completed development result for this method,results/office/hybrid/local/result.json,COMPLETE
+office,hybrid,One-swap,,0.6020080575939744,"[11, 15, 30]",only completed development result for this method,results/office/hybrid/one_swap/result.json,COMPLETE
+office,hybrid,Original,,0.770731546089866,"[11, 16, 30]",only completed development result for this method,results/office/hybrid/one_swap/result.json,REFERENCE
+office,hybrid,PPO,11,0.4093425319313221,"[0, 6, 15]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office/hybrid/ppo_seed_11/run_status.json,COMPLETE
+office,hybrid,Random,11,0.4093425319313221,"[0, 6, 15]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office/hybrid/random_seed_11/result.json,COMPLETE
+office2,RSS,Local,,1.535082926697035,"[4, 33, 39, 59, 75]",only completed development result for this method,results/office2/RSS/local/result.json,COMPLETE
+office2,RSS,One-swap,,1.5754494013856906,"[8, 33, 39, 59, 76]",only completed development result for this method,results/office2/RSS/one_swap/result.json,COMPLETE
+office2,RSS,Original,,1.6587584489119367,"[8, 39, 48, 59, 76]",only completed development result for this method,results/office2/RSS/one_swap/result.json,REFERENCE
+office2,RSS,PPO,11,1.5119085114314212,"[19, 32, 39, 59, 83]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office2/RSS/ppo_seed_11/run_status.json,COMPLETE
+office2,RSS,Random,55,1.5276365632531042,"[16, 23, 40, 59, 78]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office2/RSS/random_seed_55/result.json,COMPLETE
+office2,RTT,Local,,0.1848594935447123,"[28, 39, 48, 60, 64]",only completed development result for this method,results/office2/RTT/local/result.json,COMPLETE
+office2,RTT,One-swap,,0.3167570505711835,"[8, 28, 39, 48, 59]",only completed development result for this method,results/office2/RTT/one_swap/result.json,COMPLETE
+office2,RTT,Original,,0.6111264207524869,"[8, 39, 48, 59, 76]",only completed development result for this method,results/office2/RTT/one_swap/result.json,REFERENCE
+office2,RTT,PPO,55,0.1831376192895781,"[40, 45, 48, 59, 73]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office2/RTT/ppo_seed_55/run_status.json,COMPLETE
+office2,RTT,Random,22,0.1893151807204196,"[31, 39, 52, 59, 67]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office2/RTT/random_seed_22/result.json,COMPLETE
+office2,hybrid,Local,,0.171375517251709,"[28, 39, 48, 54, 64]",only completed development result for this method,results/office2/hybrid/local/result.json,COMPLETE
+office2,hybrid,One-swap,,0.3100194349710674,"[8, 28, 39, 48, 59]",only completed development result for this method,results/office2/hybrid/one_swap/result.json,COMPLETE
+office2,hybrid,Original,,0.5829149308442128,"[8, 39, 48, 59, 76]",only completed development result for this method,results/office2/hybrid/one_swap/result.json,REFERENCE
+office2,hybrid,PPO,11,0.171375517251709,"[28, 39, 48, 54, 64]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office2/hybrid/ppo_seed_11/run_status.json,COMPLETE
+office2,hybrid,Random,33,0.1969715533141633,"[29, 45, 48, 64, 70]",lowest development RMSE among completed runs; ties resolved by lowest seed then layout text,results/office2/hybrid/random_seed_33/result.json,COMPLETE

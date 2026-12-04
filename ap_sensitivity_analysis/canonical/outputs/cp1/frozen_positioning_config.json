@@ -1,0 +1,64 @@
+{
+  "checkpoint": 1,
+  "status": "frozen_from_measured_validation",
+  "analysis_level": "geometry",
+  "coordinate_scales_m_per_grid_unit": {
+    "building": 0.6,
+    "office": 0.455,
+    "apartment": 0.48,
+    "lecture_theatre": 0.6,
+    "corridor": 0.6,
+    "office2": 0.6
+  },
+  "rss": {
+    "method": "knn",
+    "k": 21,
+    "candidate_k_min": 1,
+    "candidate_k_max": 21,
+    "validation_scenario_macro_RMSE_m": 6.9417146798828,
+    "validation_scenario_macro_median_error_m": 5.903531274172757,
+    "validation_scenario_macro_P95_error_m": 11.31157982345931,
+    "validation_n_failed": 0,
+    "validation_failure_rate_macro": 0.0,
+    "fingerprint_distance": "RMSE over common APs only",
+    "missing_RSS_imputation": false
+  },
+  "rtt": {
+    "method": "nonlinear_least_squares",
+    "loss": "linear",
+    "huber_f_scale_m": 1.3005697241297645,
+    "validation_scenario_macro_RMSE_m": 1.6721788452096913,
+    "validation_scenario_macro_median_error_m": 1.3150712979613433,
+    "validation_scenario_macro_P95_error_m": 2.5728186002863733,
+    "validation_n_failed": 1,
+    "validation_failure_rate_macro": 0.023809523809523808,
+    "range_validity": "finite geometry-level RTT mean strictly greater than zero metres",
+    "initial_position": "valid-AP centroid",
+    "solver_method": "scipy.optimize.least_squares(method='trf', unbounded)",
+    "feasibility": "valid AP coordinates affinely span 2-D; solver success; finite solution/cost; full-column-rank final Jacobian"
+  },
+  "hybrid": {
+    "alpha_RSS": 0.033663064739976226,
+    "alpha_RTT": 0.9663369352600237,
+    "validation_scenario_macro_RMSE_m": 1.6814187017434155,
+    "validation_scenario_macro_median_error_m": 1.3186106285957349,
+    "validation_scenario_macro_P95_error_m": 2.594950887674449,
+    "validation_n_failed": 0,
+    "validation_failure_rate_macro": 0.0,
+    "comparison_to_selected_RTT": {
+      "hybrid_RMSE_m_on_127_successful_RPs": 1.6814187017434155,
+      "RTT_RMSE_m_on_126_successful_RPs": 1.6721788452096913,
+      "hybrid_failed": 0,
+      "RTT_failed": 1,
+      "interpretation": "not directly rankable by RMSE because success populations differ"
+    },
+    "primary_downstream_decision": "approval_required_due_accuracy_failure_conflict",
+    "fallback_counts": {
+      "both_fused": 126,
+      "rss_only": 1
+    }
+  },
+  "selection_metric": "measured-validation scenario-macro positioning RMSE",
+  "official_test_data_accessed": false,
+  "ap_twin_predictions_accessed": false
+}

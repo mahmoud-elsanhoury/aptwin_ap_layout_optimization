@@ -1,0 +1,260 @@
+{
+  "authorized_input_sha256": {
+    "ap_locations\\Floor+office+apartment_AP_coords.txt": "795394fdf955f60dd818fcaf171af3cb4e9c26fc10478dcb66003a660cf4098a",
+    "ap_locations\\lecture theatre+office+corridor_AP_position.txt": "80145de8d6f0d4734206c41e99cee4a9c33c75b4cea95217de2de1fb0da518ea",
+    "data\\first_batch\\database_apartment_train.csv": "7319414fbb6aea66c27d06df6638c0eaceca7eabe84591103444140da644d63a",
+    "data\\first_batch\\database_building_train.csv": "6db4850991f904fbae01941a87f8f99e0526ff03b0b2251cb3af93f7927a02d2",
+    "data\\first_batch\\database_office_train.csv": "27e1bf4eb1fb99a5655ebc7689df39d3514c223c8b0d12192db3e895685aed61",
+    "data\\second_batch\\database_corridor_train.csv": "230f45cbef8858978a50655aa67d015a0b53c0991d04929e0428101bd2a4f195",
+    "data\\second_batch\\database_lecture_theatre_train.csv": "872d3fdae5d28ac4ddfbcee5588184939eaba57cd66f3e60b5d14df8d12d80f4",
+    "data\\second_batch\\database_office2_train.csv": "d18a4ce754da0d56493ccb20dc479f7f71e9d801ac3dc548455cbb462e3498d5",
+    "floorplan_images\\corrected\\vector_floorplans_with_internal_walls.json": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184",
+    "output_csvs\\processed_features\\dead_ap_report.csv": "9ac7b101326a01bdfadcb62da99f1e9b6241c9a28f0c6755a37721e8d111ec74",
+    "output_csvs\\processed_features\\row_train.csv": "08bde3b3ebaf0dcaf011ee13a97ae1b388119e969688a894cae7ed09bd1c5d05",
+    "output_csvs\\processed_features\\row_val.csv": "5176bccb259ad84c8eddf53b50c1bdcaddc5a879a666e71b855021436bebd64e"
+  },
+  "config": {
+    "checkpoint": "10",
+    "coordinate_sources": {
+      "batch1": "ap_locations/Floor+office+apartment_AP_coords.txt",
+      "batch2": "ap_locations/lecture theatre+office+corridor_AP_position.txt"
+    },
+    "evaluation": {
+      "image_comparison_rule": "secondary_model_family_reported_separately",
+      "primary_metric": "identity_macro_log_loss",
+      "probability_threshold": null,
+      "structured_comparison_order": [
+        "prevalence",
+        "geometry",
+        "geometry_path_obstruction",
+        "full_wall_context"
+      ],
+      "supporting_metrics": [
+        "identity_macro_brier_score",
+        "calibration_in_the_large_mean_prediction_minus_mean_observed"
+      ],
+      "validation_choice_rule": "unique_minimum_multi_seed_mean_scenario_macro_log_loss_exact_ties_preserved"
+    },
+    "experiment": "floorplan_aware_ap_rp_measurement_availability",
+    "floorplan_source": "floorplan_images/corrected/vector_floorplans_with_internal_walls.json",
+    "heldout_protocol": {
+      "evaluation": "heldout_AP_validation_identities_only",
+      "intervention": "remove_all_heldout_AP_identities_from_fit_learned_preprocessing_and_early_stopping",
+      "scope": "scenario_and_AP_id_raw",
+      "seed_role": "fixed_repetitions_not_tuning",
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ]
+    },
+    "image_representation": {
+      "RSS": {
+        "dropout": 0.0,
+        "max_epochs": 80,
+        "patience": 8,
+        "weight_decay": 0.0
+      },
+      "RTT": {
+        "dropout": 0.15,
+        "max_epochs": 100,
+        "patience": 12,
+        "weight_decay": 0.0001
+      },
+      "architecture": "existing_LAMSOnlyCNN",
+      "batch_size": 128,
+      "distance_preprocessing": "StandardScaler_fit_on_authorized_fitting_identities_only",
+      "early_stopping_metric": "trial_weighted_binomial_log_loss",
+      "image_size": 40,
+      "learning_rate": 0.001,
+      "loss": "BCEWithLogitsLoss_weighted_by_n_total_binomial_trials",
+      "raster_resolution_grid_units": 0.25,
+      "representation": "existing_true_LAMS_40x40_three_semantic_wall_channels_plus_distance",
+      "span_scale": 1.0,
+      "status": "included_as_secondary_different_model_family",
+      "wall_line_width_pixels": 2
+    },
+    "output_directory": "outputs/cp10",
+    "partition_sources": {
+      "dead_ap_audit": "output_csvs/processed_features/dead_ap_report.csv",
+      "train": "output_csvs/processed_features/row_train.csv",
+      "validation": "output_csvs/processed_features/row_val.csv"
+    },
+    "raw_sources": {
+      "apartment": "data/first_batch/database_apartment_train.csv",
+      "building": "data/first_batch/database_building_train.csv",
+      "corridor": "data/second_batch/database_corridor_train.csv",
+      "lecture_theatre": "data/second_batch/database_lecture_theatre_train.csv",
+      "office": "data/first_batch/database_office_train.csv",
+      "office2": "data/second_batch/database_office2_train.csv"
+    },
+    "representations": {
+      "full_wall_context": [
+        "RX_x",
+        "RX_y",
+        "AP_x",
+        "AP_y",
+        "dx",
+        "dy",
+        "distance",
+        "wall_cross_count_total",
+        "wall_cross_count_internal",
+        "wall_cross_count_external",
+        "obstructed_path",
+        "AP_dist_nearest_wall",
+        "AP_dist_nearest_external_wall",
+        "AP_dist_nearest_internal_wall",
+        "RP_dist_nearest_wall",
+        "RP_dist_nearest_external_wall",
+        "RP_dist_nearest_internal_wall",
+        "AP_near_wall_1m",
+        "RP_near_wall_1m"
+      ],
+      "geometry": [
+        "RX_x",
+        "RX_y",
+        "AP_x",
+        "AP_y",
+        "dx",
+        "dy",
+        "distance"
+      ],
+      "geometry_path_obstruction": [
+        "RX_x",
+        "RX_y",
+        "AP_x",
+        "AP_y",
+        "dx",
+        "dy",
+        "distance",
+        "wall_cross_count_total",
+        "wall_cross_count_internal",
+        "wall_cross_count_external",
+        "obstructed_path"
+      ],
+      "prevalence": []
+    },
+    "scenario_coordinate_blocks": {
+      "apartment": [
+        "batch1",
+        "apartment"
+      ],
+      "building": [
+        "batch1",
+        "floor"
+      ],
+      "corridor": [
+        "batch2",
+        "corridor"
+      ],
+      "lecture_theatre": [
+        "batch2",
+        "lecture theatre"
+      ],
+      "office": [
+        "batch1",
+        "office"
+      ],
+      "office2": [
+        "batch2",
+        "office"
+      ]
+    },
+    "scientific_status": "approved_fixed_protocol",
+    "scope": {
+      "allowed_splits": [
+        "train",
+        "validation"
+      ],
+      "official_test_access_allowed": false,
+      "positioning_allowed": false,
+      "relocation_allowed": false,
+      "saved_prediction_access_allowed": false
+    },
+    "statistical_unit": {
+      "early_stopping_metric": "trial_weighted_binomial_log_loss",
+      "fitting_likelihood": "grouped_binomial_equivalent_via_empirical_rate_and_n_total_weight",
+      "partition_rule": "all_repetitions_of_an_AP_RP_identity_share_the_frozen_RP_partition",
+      "scientific_evaluation": "identity_normalized_then_identity_macro",
+      "spatial_unit": "scenario_AP_RP_identity"
+    },
+    "structured_model": {
+      "colsample_bytree": 0.9,
+      "early_stopping_rounds": 30,
+      "eval_metric": "logloss",
+      "family": "XGBRegressor_with_binary_logistic_likelihood",
+      "learning_rate": 0.03,
+      "max_depth": 6,
+      "n_estimators": 700,
+      "n_jobs": -1,
+      "objective": "binary:logistic",
+      "sample_weight": "n_total_binomial_trials",
+      "subsample": 0.9
+    },
+    "targets": {
+      "RSS": {
+        "sentinel_dBm": -200.0,
+        "usable_rule": "finite_and_greater_than_minus_200_dBm"
+      },
+      "RTT": {
+        "raw_no_measurement_sentinel_mm": 100000.0,
+        "usable_rule": "finite_and_strictly_positive_and_less_than_100000_mm"
+      }
+    }
+  },
+  "feature_reproduction_max_abs_difference": {
+    "AP_dist_nearest_external_wall": 8.881784197001252e-16,
+    "AP_dist_nearest_internal_wall": 2.220446049250313e-16,
+    "AP_dist_nearest_wall": 5.551115123125783e-17,
+    "AP_near_wall_1m": 0.0,
+    "AP_x": 0.0,
+    "AP_y": 0.0,
+    "RP_dist_nearest_external_wall": 8.881784197001252e-16,
+    "RP_dist_nearest_internal_wall": 8.881784197001252e-16,
+    "RP_dist_nearest_wall": 4.440892098500626e-16,
+    "RP_near_wall_1m": 0.0,
+    "RX_x": 0.0,
+    "RX_y": 0.0,
+    "distance": 7.105427357601002e-15,
+    "dx": 7.105427357601002e-15,
+    "dy": 8.881784197001252e-16,
+    "obstructed_path": 0.0,
+    "wall_cross_count_external": 0.0,
+    "wall_cross_count_internal": 0.0,
+    "wall_cross_count_total": 0.0
+  },
+  "image_branch": {
+    "bank_shape": [
+      7872,
+      3,
+      40,
+      40
+    ],
+    "generator_inputs": [
+      "scenario",
+      "AP_x",
+      "AP_y",
+      "RX_x",
+      "RX_y",
+      "vector_floorplan"
+    ],
+    "radio_or_AP_identity_input": false,
+    "status": "available_secondary_different_model_family"
+  },
+  "n_active_AP_RP_geometries": 7872,
+  "n_train_RPs": 719,
+  "n_unavailable_APs": 1,
+  "n_validation_RPs": 127,
+  "protected_code_sha256": {
+    "availability_helpers": "d0c09c877f5a7fd7b4f4dcdee80d79e2262527fefe62fda76e0c4e1d1a047a28",
+    "config": "4c71cb021a83cc4d3c6df5a648ea4d69acfd2afaea1fb24e0fb233554475de20",
+    "cp8a_feature_generator": "f0dba1fbe20d5c6cc085bd06776881fff5553ae73c3bc16157dde340173fafb0",
+    "reference_lams_generator": "c1b78fc823d45fe581c38232667927e169b536575b2d7729ed7ade405c301329",
+    "reference_lams_trainer": "992d78c917d6dc0c72046322a2d6086ac1295f038b9be6baa58cd66f53890373",
+    "reference_xgb_trainer": "3d7bcac38846506386fc512bf23be92946af9d040d417ec27052064a2cbdb3c5",
+    "runner": "4d9cda8d98c3f990b292a5a960b952504867495547b9a78a8ab760114197390d"
+  },
+  "run_signature": "6899d423ea937894d9e4bba5e9c870c6525cb79778593f1975ae13aae7cc17d2"
+}

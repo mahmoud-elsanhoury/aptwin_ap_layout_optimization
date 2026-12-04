@@ -1,0 +1,3535 @@
+{
+  "layouts": [
+    {
+      "Best AP layout": [
+        28,
+        34,
+        64,
+        80
+      ],
+      "Development RMSE (m)": 1.2569220585320675,
+      "Environment": "apartment",
+      "Method": "Original",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/apartment/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        28,
+        34,
+        80
+      ],
+      "Development RMSE (m)": 0.9862731335069164,
+      "Environment": "apartment",
+      "Method": "One-swap",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/apartment/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        7,
+        12,
+        26,
+        80
+      ],
+      "Development RMSE (m)": 0.9352943441527284,
+      "Environment": "apartment",
+      "Method": "Local",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/apartment/RSS/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        24,
+        42,
+        80
+      ],
+      "Development RMSE (m)": 0.9126950448523096,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/apartment/RSS/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        28,
+        31,
+        50
+      ],
+      "Development RMSE (m)": 0.9083917162788762,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/apartment/RSS/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        37,
+        46,
+        57
+      ],
+      "Development RMSE (m)": 0.9267014137272492,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/apartment/RSS/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        24,
+        42,
+        80
+      ],
+      "Development RMSE (m)": 0.9126950448523096,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/apartment/RSS/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        3,
+        12,
+        37,
+        50
+      ],
+      "Development RMSE (m)": 0.9252203267661304,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/apartment/RSS/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        28,
+        31,
+        50
+      ],
+      "Development RMSE (m)": 0.9083917162788762,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/apartment/RSS/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        18,
+        21,
+        45
+      ],
+      "Development RMSE (m)": 0.9331272853219142,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/apartment/RSS/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        28,
+        31,
+        50
+      ],
+      "Development RMSE (m)": 0.9083917162788762,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/apartment/RSS/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        37,
+        50,
+        81
+      ],
+      "Development RMSE (m)": 0.9470555874468436,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/apartment/RSS/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        28,
+        31,
+        50
+      ],
+      "Development RMSE (m)": 0.9083917162788762,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/apartment/RSS/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        34,
+        64,
+        80
+      ],
+      "Development RMSE (m)": 0.7936588711276981,
+      "Environment": "apartment",
+      "Method": "Original",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/apartment/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        34,
+        60,
+        64
+      ],
+      "Development RMSE (m)": 0.6227558581751186,
+      "Environment": "apartment",
+      "Method": "One-swap",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/apartment/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        60,
+        63,
+        64,
+        76
+      ],
+      "Development RMSE (m)": 0.4082539175137992,
+      "Environment": "apartment",
+      "Method": "Local",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/apartment/RTT/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        44,
+        47,
+        56,
+        72
+      ],
+      "Development RMSE (m)": 0.3996160260873234,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/apartment/RTT/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        30,
+        45,
+        63,
+        64
+      ],
+      "Development RMSE (m)": 0.4152272169987087,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/apartment/RTT/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        40,
+        56,
+        63,
+        67
+      ],
+      "Development RMSE (m)": 0.3984899398839012,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/apartment/RTT/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        63,
+        66
+      ],
+      "Development RMSE (m)": 0.3983920433973189,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/apartment/RTT/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        44,
+        47,
+        56,
+        73
+      ],
+      "Development RMSE (m)": 0.3943078629120407,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/apartment/RTT/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        63,
+        66
+      ],
+      "Development RMSE (m)": 0.3983920433973189,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/apartment/RTT/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        44,
+        56,
+        63,
+        66
+      ],
+      "Development RMSE (m)": 0.4045838692625025,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/apartment/RTT/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        63,
+        66
+      ],
+      "Development RMSE (m)": 0.3983920433973189,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/apartment/RTT/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        40,
+        56,
+        60,
+        72
+      ],
+      "Development RMSE (m)": 0.3961749096091349,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/apartment/RTT/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        66,
+        68
+      ],
+      "Development RMSE (m)": 0.4175780597494452,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/apartment/RTT/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        34,
+        64,
+        80
+      ],
+      "Development RMSE (m)": 0.7807324949183175,
+      "Environment": "apartment",
+      "Method": "Original",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/apartment/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        34,
+        60,
+        64
+      ],
+      "Development RMSE (m)": 0.6002931372594029,
+      "Environment": "apartment",
+      "Method": "One-swap",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/apartment/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        60,
+        63,
+        64,
+        76
+      ],
+      "Development RMSE (m)": 0.3979520138813616,
+      "Environment": "apartment",
+      "Method": "Local",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/apartment/hybrid/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        44,
+        47,
+        56,
+        72
+      ],
+      "Development RMSE (m)": 0.3834912980186603,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/apartment/hybrid/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        60,
+        73
+      ],
+      "Development RMSE (m)": 0.37706809240672,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/apartment/hybrid/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        40,
+        56,
+        63,
+        67
+      ],
+      "Development RMSE (m)": 0.3829427103332141,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/apartment/hybrid/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        63,
+        66
+      ],
+      "Development RMSE (m)": 0.3786544016853773,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/apartment/hybrid/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        44,
+        47,
+        56,
+        73
+      ],
+      "Development RMSE (m)": 0.382079290243597,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/apartment/hybrid/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        60,
+        73
+      ],
+      "Development RMSE (m)": 0.37706809240672,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/apartment/hybrid/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        44,
+        56,
+        63,
+        66
+      ],
+      "Development RMSE (m)": 0.3870558310037341,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/apartment/hybrid/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        56,
+        60,
+        73
+      ],
+      "Development RMSE (m)": 0.37706809240672,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/apartment/hybrid/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        40,
+        56,
+        60,
+        72
+      ],
+      "Development RMSE (m)": 0.3667129651575982,
+      "Environment": "apartment",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/apartment/hybrid/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        20,
+        45,
+        63,
+        64
+      ],
+      "Development RMSE (m)": 0.398753137461852,
+      "Environment": "apartment",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/apartment/hybrid/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        43,
+        83,
+        132,
+        165,
+        227,
+        278,
+        302,
+        351,
+        372,
+        445,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 30.830854836953907,
+      "Environment": "building",
+      "Method": "Original",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/building/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        43,
+        83,
+        132,
+        165,
+        227,
+        302,
+        351,
+        372,
+        379,
+        445,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 22.75792129917428,
+      "Environment": "building",
+      "Method": "One-swap",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/building/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        92,
+        153,
+        160,
+        168,
+        178,
+        195,
+        200,
+        227,
+        351,
+        372,
+        379,
+        382,
+        390
+      ],
+      "Development RMSE (m)": 11.858585683873464,
+      "Environment": "building",
+      "Method": "Local",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/building/RSS/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        3,
+        11,
+        15,
+        50,
+        55,
+        61,
+        69,
+        95,
+        118,
+        130,
+        414,
+        469,
+        479
+      ],
+      "Development RMSE (m)": 8.521095604133576,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/building/RSS/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        42,
+        43,
+        77,
+        83,
+        84,
+        101,
+        391,
+        394,
+        399,
+        480,
+        485,
+        495
+      ],
+      "Development RMSE (m)": 9.088903927491728,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/building/RSS/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        23,
+        33,
+        76,
+        82,
+        94,
+        106,
+        108,
+        120,
+        130,
+        427,
+        437,
+        459,
+        474
+      ],
+      "Development RMSE (m)": 8.579690462678368,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/building/RSS/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        39,
+        43,
+        72,
+        92,
+        95,
+        302,
+        351,
+        362,
+        418,
+        477,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 9.44250833829766,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/building/RSS/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        24,
+        59,
+        65,
+        123,
+        126,
+        407,
+        458,
+        477,
+        480,
+        484,
+        485
+      ],
+      "Development RMSE (m)": 10.088469204212982,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/building/RSS/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        17,
+        43,
+        45,
+        48,
+        80,
+        83,
+        302,
+        364,
+        430,
+        431,
+        477,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 7.693000470286459,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/building/RSS/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        18,
+        34,
+        356,
+        363,
+        397,
+        401,
+        403,
+        414,
+        441,
+        446,
+        459,
+        463,
+        464
+      ],
+      "Development RMSE (m)": 8.894331808629328,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/building/RSS/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        25,
+        35,
+        45,
+        46,
+        51,
+        54,
+        302,
+        351,
+        405,
+        424,
+        482,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 7.236619523749973,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/building/RSS/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        2,
+        16,
+        44,
+        57,
+        73,
+        87,
+        362,
+        414,
+        444,
+        453,
+        458,
+        494
+      ],
+      "Development RMSE (m)": 10.252713262922194,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/building/RSS/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        29,
+        43,
+        64,
+        83,
+        87,
+        302,
+        334,
+        336,
+        351,
+        456,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 8.201630002254282,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/building/RSS/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        43,
+        83,
+        132,
+        165,
+        227,
+        278,
+        302,
+        351,
+        372,
+        445,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 1.8087724699669407,
+      "Environment": "building",
+      "Method": "Original",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/building/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        43,
+        83,
+        95,
+        132,
+        165,
+        227,
+        278,
+        351,
+        372,
+        445,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 1.4311780627915176,
+      "Environment": "building",
+      "Method": "One-swap",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/building/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        46,
+        69,
+        87,
+        132,
+        164,
+        227,
+        278,
+        290,
+        372,
+        432,
+        455,
+        491
+      ],
+      "Development RMSE (m)": 0.6236010185586081,
+      "Environment": "building",
+      "Method": "Local",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/building/RTT/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        22,
+        58,
+        109,
+        139,
+        195,
+        234,
+        330,
+        338,
+        343,
+        371,
+        409,
+        476,
+        488
+      ],
+      "Development RMSE (m)": 0.9305610865623336,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/building/RTT/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        16,
+        62,
+        65,
+        91,
+        138,
+        179,
+        232,
+        278,
+        292,
+        372,
+        418,
+        494
+      ],
+      "Development RMSE (m)": 1.0405852953535737,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/building/RTT/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        53,
+        68,
+        103,
+        143,
+        210,
+        218,
+        291,
+        295,
+        359,
+        388,
+        408,
+        454,
+        487
+      ],
+      "Development RMSE (m)": 0.9611134637945776,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/building/RTT/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        41,
+        43,
+        93,
+        115,
+        197,
+        227,
+        278,
+        311,
+        364,
+        379,
+        440,
+        495
+      ],
+      "Development RMSE (m)": 1.0802380712698885,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/building/RTT/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        35,
+        41,
+        120,
+        196,
+        210,
+        222,
+        249,
+        323,
+        324,
+        403,
+        412,
+        476,
+        493
+      ],
+      "Development RMSE (m)": 0.9890716912963288,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/building/RTT/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        43,
+        57,
+        107,
+        132,
+        207,
+        210,
+        278,
+        287,
+        307,
+        372,
+        427,
+        449
+      ],
+      "Development RMSE (m)": 1.01311971656914,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/building/RTT/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        37,
+        100,
+        168,
+        225,
+        276,
+        278,
+        347,
+        359,
+        388,
+        410,
+        456,
+        483
+      ],
+      "Development RMSE (m)": 0.8855862767855592,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/building/RTT/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        83,
+        85,
+        118,
+        158,
+        160,
+        232,
+        278,
+        372,
+        374,
+        443,
+        452,
+        494
+      ],
+      "Development RMSE (m)": 0.974368989117482,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/building/RTT/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        5,
+        23,
+        75,
+        90,
+        134,
+        201,
+        234,
+        307,
+        328,
+        340,
+        438,
+        464,
+        473
+      ],
+      "Development RMSE (m)": 0.9733529112280154,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/building/RTT/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        63,
+        83,
+        101,
+        106,
+        165,
+        227,
+        232,
+        278,
+        372,
+        429,
+        465,
+        494
+      ],
+      "Development RMSE (m)": 1.075251989541448,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/building/RTT/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        43,
+        83,
+        132,
+        165,
+        227,
+        278,
+        302,
+        351,
+        372,
+        445,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 1.9141046694058592,
+      "Environment": "building",
+      "Method": "Original",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/building/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        43,
+        83,
+        132,
+        165,
+        227,
+        278,
+        284,
+        351,
+        372,
+        445,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 1.6124613246392754,
+      "Environment": "building",
+      "Method": "One-swap",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/building/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        46,
+        98,
+        132,
+        168,
+        227,
+        278,
+        284,
+        327,
+        389,
+        409,
+        442,
+        494,
+        495
+      ],
+      "Development RMSE (m)": 0.9448577283803254,
+      "Environment": "building",
+      "Method": "Local",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/building/hybrid/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        22,
+        58,
+        109,
+        139,
+        195,
+        234,
+        330,
+        338,
+        343,
+        371,
+        409,
+        476,
+        488
+      ],
+      "Development RMSE (m)": 1.1908960619184044,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/building/hybrid/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        67,
+        83,
+        84,
+        132,
+        168,
+        227,
+        333,
+        372,
+        392,
+        423,
+        491,
+        495
+      ],
+      "Development RMSE (m)": 1.2962703959238375,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/building/hybrid/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        17,
+        35,
+        90,
+        95,
+        124,
+        176,
+        231,
+        290,
+        294,
+        339,
+        379,
+        398,
+        407
+      ],
+      "Development RMSE (m)": 1.1706985882559595,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/building/hybrid/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        43,
+        61,
+        94,
+        132,
+        157,
+        159,
+        165,
+        278,
+        299,
+        372,
+        398,
+        467,
+        472
+      ],
+      "Development RMSE (m)": 1.262013466340399,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/building/hybrid/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        9,
+        32,
+        110,
+        164,
+        205,
+        227,
+        296,
+        333,
+        392,
+        406,
+        410,
+        479,
+        481
+      ],
+      "Development RMSE (m)": 1.2217136179346637,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/building/hybrid/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        63,
+        101,
+        160,
+        221,
+        227,
+        295,
+        300,
+        338,
+        351,
+        416,
+        445,
+        481
+      ],
+      "Development RMSE (m)": 1.2375712151305045,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/building/hybrid/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        37,
+        42,
+        106,
+        163,
+        179,
+        197,
+        295,
+        319,
+        324,
+        384,
+        390,
+        443,
+        460
+      ],
+      "Development RMSE (m)": 1.1611230816957951,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/building/hybrid/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        43,
+        83,
+        132,
+        155,
+        227,
+        234,
+        278,
+        359,
+        372,
+        382,
+        435,
+        490,
+        495
+      ],
+      "Development RMSE (m)": 1.2846273737396388,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/building/hybrid/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        16,
+        22,
+        94,
+        168,
+        215,
+        226,
+        328,
+        352,
+        363,
+        424,
+        434,
+        438,
+        477
+      ],
+      "Development RMSE (m)": 1.2440693130350864,
+      "Environment": "building",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/building/hybrid/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        35,
+        79,
+        132,
+        178,
+        207,
+        218,
+        227,
+        292,
+        348,
+        401,
+        485,
+        494
+      ],
+      "Development RMSE (m)": 1.2563275131118508,
+      "Environment": "building",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/building/hybrid/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        27,
+        60,
+        76
+      ],
+      "Development RMSE (m)": 2.112972565185003,
+      "Environment": "corridor",
+      "Method": "Original",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/corridor/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        27,
+        39,
+        60
+      ],
+      "Development RMSE (m)": 1.977217174490967,
+      "Environment": "corridor",
+      "Method": "One-swap",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/corridor/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        27,
+        39,
+        53,
+        84
+      ],
+      "Development RMSE (m)": 1.9229441712421824,
+      "Environment": "corridor",
+      "Method": "Local",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/corridor/RSS/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        2,
+        4,
+        75,
+        84
+      ],
+      "Development RMSE (m)": 1.9226682140256257,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/corridor/RSS/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        26,
+        43,
+        84
+      ],
+      "Development RMSE (m)": 1.9227318999755725,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/corridor/RSS/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        31,
+        72,
+        83
+      ],
+      "Development RMSE (m)": 1.92147902217356,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/corridor/RSS/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        53,
+        72,
+        83
+      ],
+      "Development RMSE (m)": 1.922689442909996,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/corridor/RSS/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        30,
+        38,
+        84
+      ],
+      "Development RMSE (m)": 1.923156419079035,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/corridor/RSS/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        5,
+        75,
+        84
+      ],
+      "Development RMSE (m)": 1.922795583816142,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/corridor/RSS/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        31,
+        72,
+        83
+      ],
+      "Development RMSE (m)": 1.92147902217356,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/corridor/RSS/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        26,
+        43,
+        84
+      ],
+      "Development RMSE (m)": 1.9227318999755725,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/corridor/RSS/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        32,
+        43,
+        84
+      ],
+      "Development RMSE (m)": 1.922710671559976,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/corridor/RSS/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        26,
+        44,
+        84
+      ],
+      "Development RMSE (m)": 1.9227318999755725,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/corridor/RSS/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        27,
+        60,
+        76
+      ],
+      "Development RMSE (m)": 3.762002453538809,
+      "Environment": "corridor",
+      "Method": "Original",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/corridor/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        27,
+        54,
+        60,
+        76
+      ],
+      "Development RMSE (m)": 2.094524651717705,
+      "Environment": "corridor",
+      "Method": "One-swap",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/corridor/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        36,
+        54,
+        71,
+        72
+      ],
+      "Development RMSE (m)": 0.510896532913692,
+      "Environment": "corridor",
+      "Method": "Local",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/corridor/RTT/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        36,
+        50,
+        54
+      ],
+      "Development RMSE (m)": 0.5466619752975527,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/corridor/RTT/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        32,
+        34,
+        49,
+        67
+      ],
+      "Development RMSE (m)": 0.6246306870094483,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/corridor/RTT/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        32,
+        39,
+        49,
+        71
+      ],
+      "Development RMSE (m)": 0.5764241830774309,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/corridor/RTT/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        32,
+        34,
+        50,
+        65
+      ],
+      "Development RMSE (m)": 0.6176282264305943,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/corridor/RTT/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        32,
+        50,
+        53,
+        71
+      ],
+      "Development RMSE (m)": 0.5930895878821074,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/corridor/RTT/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        25,
+        47,
+        69,
+        73
+      ],
+      "Development RMSE (m)": 0.6448115024937356,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/corridor/RTT/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        25,
+        50,
+        70,
+        78
+      ],
+      "Development RMSE (m)": 0.5843865198038196,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/corridor/RTT/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        33,
+        38,
+        49,
+        67
+      ],
+      "Development RMSE (m)": 0.5945814760226943,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/corridor/RTT/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        33,
+        50,
+        54
+      ],
+      "Development RMSE (m)": 0.5286622013670897,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/corridor/RTT/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        34,
+        50,
+        65
+      ],
+      "Development RMSE (m)": 0.6128608943806872,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/corridor/RTT/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        27,
+        60,
+        76
+      ],
+      "Development RMSE (m)": 3.6182737570534576,
+      "Environment": "corridor",
+      "Method": "Original",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/corridor/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        27,
+        54,
+        60,
+        76
+      ],
+      "Development RMSE (m)": 1.9940118033511225,
+      "Environment": "corridor",
+      "Method": "One-swap",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/corridor/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        36,
+        54,
+        71,
+        72
+      ],
+      "Development RMSE (m)": 0.4911906870259692,
+      "Environment": "corridor",
+      "Method": "Local",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/corridor/hybrid/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        36,
+        50,
+        54
+      ],
+      "Development RMSE (m)": 0.4693393315675865,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/corridor/hybrid/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        33,
+        38,
+        50,
+        54
+      ],
+      "Development RMSE (m)": 0.5081070314004236,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/corridor/hybrid/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        25,
+        33,
+        49,
+        54
+      ],
+      "Development RMSE (m)": 0.5073879159495438,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/corridor/hybrid/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        50,
+        68,
+        73
+      ],
+      "Development RMSE (m)": 0.5168499132241626,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/corridor/hybrid/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        34,
+        50,
+        65
+      ],
+      "Development RMSE (m)": 0.5399473062903015,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/corridor/hybrid/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        26,
+        51,
+        53,
+        54
+      ],
+      "Development RMSE (m)": 0.592936681617977,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/corridor/hybrid/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        25,
+        33,
+        50,
+        67
+      ],
+      "Development RMSE (m)": 0.5288233313798651,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/corridor/hybrid/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        25,
+        36,
+        50,
+        65
+      ],
+      "Development RMSE (m)": 0.5375588822474212,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/corridor/hybrid/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        33,
+        50,
+        54
+      ],
+      "Development RMSE (m)": 0.4486110938001624,
+      "Environment": "corridor",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/corridor/hybrid/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        50,
+        54,
+        66
+      ],
+      "Development RMSE (m)": 0.5802070886075266,
+      "Environment": "corridor",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/corridor/hybrid/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        13,
+        44,
+        91,
+        92
+      ],
+      "Development RMSE (m)": 1.2664697304836356,
+      "Environment": "lecture_theatre",
+      "Method": "Original",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        13,
+        24,
+        44,
+        91
+      ],
+      "Development RMSE (m)": 1.1273954089685063,
+      "Environment": "lecture_theatre",
+      "Method": "One-swap",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        15,
+        24,
+        44,
+        91
+      ],
+      "Development RMSE (m)": 1.0890924887169098,
+      "Environment": "lecture_theatre",
+      "Method": "Local",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/RSS/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        14,
+        36,
+        38,
+        44,
+        46
+      ],
+      "Development RMSE (m)": 1.010960343597379,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/lecture_theatre/RSS/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        14,
+        25,
+        37,
+        43,
+        46
+      ],
+      "Development RMSE (m)": 1.017332780556371,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/lecture_theatre/RSS/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        23,
+        36,
+        37,
+        66,
+        91
+      ],
+      "Development RMSE (m)": 1.046796213656302,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/lecture_theatre/RSS/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        14,
+        25,
+        36,
+        44
+      ],
+      "Development RMSE (m)": 1.018869588365085,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/lecture_theatre/RSS/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        14,
+        24,
+        26,
+        36,
+        43
+      ],
+      "Development RMSE (m)": 1.0408003200049702,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/lecture_theatre/RSS/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        14,
+        26,
+        36,
+        44
+      ],
+      "Development RMSE (m)": 1.019136622726469,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/lecture_theatre/RSS/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        34,
+        36,
+        37,
+        78
+      ],
+      "Development RMSE (m)": 1.0512059805791834,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/lecture_theatre/RSS/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        14,
+        26,
+        36,
+        44
+      ],
+      "Development RMSE (m)": 1.019136622726469,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/lecture_theatre/RSS/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        7,
+        26,
+        49,
+        66,
+        89
+      ],
+      "Development RMSE (m)": 1.0437373975775903,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/lecture_theatre/RSS/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        25,
+        26,
+        36,
+        75,
+        91
+      ],
+      "Development RMSE (m)": 1.0322025851889478,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/lecture_theatre/RSS/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        13,
+        44,
+        91,
+        92
+      ],
+      "Development RMSE (m)": 0.6700875088463719,
+      "Environment": "lecture_theatre",
+      "Method": "Original",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        44,
+        62,
+        91,
+        92
+      ],
+      "Development RMSE (m)": 0.3808047267413627,
+      "Environment": "lecture_theatre",
+      "Method": "One-swap",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        47,
+        62,
+        67,
+        92
+      ],
+      "Development RMSE (m)": 0.2306436066470396,
+      "Environment": "lecture_theatre",
+      "Method": "Local",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/RTT/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        10,
+        28,
+        68,
+        80,
+        92
+      ],
+      "Development RMSE (m)": 0.2075284119185266,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/lecture_theatre/RTT/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        7,
+        44,
+        84,
+        85,
+        92
+      ],
+      "Development RMSE (m)": 0.2696348101291043,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/lecture_theatre/RTT/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        9,
+        48,
+        55,
+        87,
+        92
+      ],
+      "Development RMSE (m)": 0.2790285868989755,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/lecture_theatre/RTT/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        10,
+        28,
+        67,
+        84,
+        92
+      ],
+      "Development RMSE (m)": 0.2304530294989003,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/lecture_theatre/RTT/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        68,
+        71,
+        84,
+        92
+      ],
+      "Development RMSE (m)": 0.2591232935579929,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/lecture_theatre/RTT/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        7,
+        10,
+        44,
+        85,
+        92
+      ],
+      "Development RMSE (m)": 0.256561691775221,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/lecture_theatre/RTT/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        9,
+        25,
+        28,
+        62,
+        92
+      ],
+      "Development RMSE (m)": 0.2623362975503268,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/lecture_theatre/RTT/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        9,
+        12,
+        62,
+        68,
+        92
+      ],
+      "Development RMSE (m)": 0.2678791956575586,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/lecture_theatre/RTT/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        48,
+        55,
+        85,
+        92
+      ],
+      "Development RMSE (m)": 0.2472727622016674,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/lecture_theatre/RTT/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        48,
+        58,
+        72,
+        92
+      ],
+      "Development RMSE (m)": 0.2243833795907402,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/lecture_theatre/RTT/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        13,
+        44,
+        91,
+        92
+      ],
+      "Development RMSE (m)": 0.6284173797278207,
+      "Environment": "lecture_theatre",
+      "Method": "Original",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        13,
+        44,
+        62,
+        91,
+        92
+      ],
+      "Development RMSE (m)": 0.3735232269835034,
+      "Environment": "lecture_theatre",
+      "Method": "One-swap",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        47,
+        62,
+        68,
+        92
+      ],
+      "Development RMSE (m)": 0.2180146884183477,
+      "Environment": "lecture_theatre",
+      "Method": "Local",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/lecture_theatre/hybrid/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        10,
+        28,
+        68,
+        80,
+        92
+      ],
+      "Development RMSE (m)": 0.1834081451457521,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/lecture_theatre/hybrid/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        10,
+        13,
+        39,
+        67,
+        92
+      ],
+      "Development RMSE (m)": 0.240014381727671,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/lecture_theatre/hybrid/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        9,
+        48,
+        55,
+        87,
+        92
+      ],
+      "Development RMSE (m)": 0.2772124506755253,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/lecture_theatre/hybrid/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        48,
+        58,
+        71,
+        92
+      ],
+      "Development RMSE (m)": 0.2538017492035436,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/lecture_theatre/hybrid/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        68,
+        71,
+        84,
+        92
+      ],
+      "Development RMSE (m)": 0.2325452578401985,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/lecture_theatre/hybrid/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        10,
+        44,
+        80,
+        92
+      ],
+      "Development RMSE (m)": 0.2625078202972227,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/lecture_theatre/hybrid/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        9,
+        25,
+        28,
+        62,
+        92
+      ],
+      "Development RMSE (m)": 0.239511379712381,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/lecture_theatre/hybrid/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        13,
+        62,
+        67,
+        92
+      ],
+      "Development RMSE (m)": 0.2340178204801613,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/lecture_theatre/hybrid/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        10,
+        27,
+        28,
+        79,
+        92
+      ],
+      "Development RMSE (m)": 0.230966444332501,
+      "Environment": "lecture_theatre",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/lecture_theatre/hybrid/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        9,
+        28,
+        68,
+        87,
+        92
+      ],
+      "Development RMSE (m)": 0.2211421260169696,
+      "Environment": "lecture_theatre",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/lecture_theatre/hybrid/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        16,
+        30
+      ],
+      "Development RMSE (m)": 1.2311929625818658,
+      "Environment": "office",
+      "Method": "Original",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/office/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        11,
+        16
+      ],
+      "Development RMSE (m)": 1.2311929625818658,
+      "Environment": "office",
+      "Method": "One-swap",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/office/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        11,
+        16
+      ],
+      "Development RMSE (m)": 1.2311929625818658,
+      "Environment": "office",
+      "Method": "Local",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/office/RSS/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "Exact",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/office/RSS/exact/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/office/RSS/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        6,
+        7,
+        28
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/office/RSS/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/office/RSS/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/office/RSS/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/office/RSS/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/office/RSS/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/office/RSS/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/office/RSS/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/office/RSS/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        14,
+        15
+      ],
+      "Development RMSE (m)": 1.2311929625818656,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/office/RSS/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        16,
+        30
+      ],
+      "Development RMSE (m)": 0.770731546089866,
+      "Environment": "office",
+      "Method": "Original",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/office/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        11,
+        15,
+        30
+      ],
+      "Development RMSE (m)": 0.6020080575939744,
+      "Environment": "office",
+      "Method": "One-swap",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/office/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        13,
+        30
+      ],
+      "Development RMSE (m)": 0.4680334966923569,
+      "Environment": "office",
+      "Method": "Local",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/office/hybrid/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "Exact",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/office/hybrid/exact/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/office/hybrid/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/office/hybrid/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/office/hybrid/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/office/hybrid/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/office/hybrid/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/office/hybrid/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/office/hybrid/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        2,
+        7,
+        13
+      ],
+      "Development RMSE (m)": 0.4623760461501458,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/office/hybrid/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        0,
+        6,
+        15
+      ],
+      "Development RMSE (m)": 0.4093425319313221,
+      "Environment": "office",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/office/hybrid/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        13,
+        30
+      ],
+      "Development RMSE (m)": 0.4680334966923569,
+      "Environment": "office",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/office/hybrid/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        39,
+        48,
+        59,
+        76
+      ],
+      "Development RMSE (m)": 1.6587584489119367,
+      "Environment": "office2",
+      "Method": "Original",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/office2/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        33,
+        39,
+        59,
+        76
+      ],
+      "Development RMSE (m)": 1.5754494013856906,
+      "Environment": "office2",
+      "Method": "One-swap",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/office2/RSS/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        4,
+        33,
+        39,
+        59,
+        75
+      ],
+      "Development RMSE (m)": 1.535082926697035,
+      "Environment": "office2",
+      "Method": "Local",
+      "Positioning method": "RSS",
+      "Seed": null,
+      "Source file": "results/office2/RSS/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        5,
+        25,
+        33,
+        39,
+        79
+      ],
+      "Development RMSE (m)": 1.5347837712491603,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/office2/RSS/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        19,
+        32,
+        39,
+        59,
+        83
+      ],
+      "Development RMSE (m)": 1.5119085114314212,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 11,
+      "Source file": "results/office2/RSS/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        34,
+        40,
+        55,
+        64,
+        78
+      ],
+      "Development RMSE (m)": 1.5278536365417588,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/office2/RSS/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        39,
+        59,
+        75,
+        81
+      ],
+      "Development RMSE (m)": 1.5227358568694436,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 22,
+      "Source file": "results/office2/RSS/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        19,
+        26,
+        34,
+        70,
+        83
+      ],
+      "Development RMSE (m)": 1.5314225746151244,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/office2/RSS/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        24,
+        39,
+        59,
+        75,
+        81
+      ],
+      "Development RMSE (m)": 1.5227358568694436,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 33,
+      "Source file": "results/office2/RSS/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        30,
+        39,
+        46,
+        47,
+        82
+      ],
+      "Development RMSE (m)": 1.5315558315993978,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/office2/RSS/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        5,
+        24,
+        39,
+        59,
+        82
+      ],
+      "Development RMSE (m)": 1.5255979088841976,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 44,
+      "Source file": "results/office2/RSS/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        16,
+        23,
+        40,
+        59,
+        78
+      ],
+      "Development RMSE (m)": 1.5276365632531042,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/office2/RSS/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        2,
+        24,
+        39,
+        64,
+        82
+      ],
+      "Development RMSE (m)": 1.5213615008690506,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RSS",
+      "Seed": 55,
+      "Source file": "results/office2/RSS/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        39,
+        48,
+        59,
+        76
+      ],
+      "Development RMSE (m)": 0.6111264207524869,
+      "Environment": "office2",
+      "Method": "Original",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/office2/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        28,
+        39,
+        48,
+        59
+      ],
+      "Development RMSE (m)": 0.3167570505711835,
+      "Environment": "office2",
+      "Method": "One-swap",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/office2/RTT/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        60,
+        64
+      ],
+      "Development RMSE (m)": 0.1848594935447123,
+      "Environment": "office2",
+      "Method": "Local",
+      "Positioning method": "RTT",
+      "Seed": null,
+      "Source file": "results/office2/RTT/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        41,
+        43,
+        48,
+        59,
+        70
+      ],
+      "Development RMSE (m)": 0.2219115812708463,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/office2/RTT/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        60,
+        64
+      ],
+      "Development RMSE (m)": 0.1848594935447123,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 11,
+      "Source file": "results/office2/RTT/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        31,
+        39,
+        52,
+        59,
+        67
+      ],
+      "Development RMSE (m)": 0.1893151807204196,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/office2/RTT/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        60,
+        64
+      ],
+      "Development RMSE (m)": 0.1848594935447123,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 22,
+      "Source file": "results/office2/RTT/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        29,
+        45,
+        48,
+        64,
+        70
+      ],
+      "Development RMSE (m)": 0.1929852113226011,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/office2/RTT/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        49,
+        64
+      ],
+      "Development RMSE (m)": 0.1852563089987035,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 33,
+      "Source file": "results/office2/RTT/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        39,
+        48,
+        50,
+        59
+      ],
+      "Development RMSE (m)": 0.1992525466089065,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/office2/RTT/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        60,
+        64
+      ],
+      "Development RMSE (m)": 0.1848594935447123,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 44,
+      "Source file": "results/office2/RTT/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        43,
+        47,
+        48,
+        59
+      ],
+      "Development RMSE (m)": 0.2333405314869104,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/office2/RTT/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        40,
+        45,
+        48,
+        59,
+        73
+      ],
+      "Development RMSE (m)": 0.1831376192895781,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "RTT",
+      "Seed": 55,
+      "Source file": "results/office2/RTT/ppo_seed_55/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        39,
+        48,
+        59,
+        76
+      ],
+      "Development RMSE (m)": 0.5829149308442128,
+      "Environment": "office2",
+      "Method": "Original",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/office2/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        8,
+        28,
+        39,
+        48,
+        59
+      ],
+      "Development RMSE (m)": 0.3100194349710674,
+      "Environment": "office2",
+      "Method": "One-swap",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/office2/hybrid/one_swap/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        54,
+        64
+      ],
+      "Development RMSE (m)": 0.171375517251709,
+      "Environment": "office2",
+      "Method": "Local",
+      "Positioning method": "hybrid",
+      "Seed": null,
+      "Source file": "results/office2/hybrid/local/result.json"
+    },
+    {
+      "Best AP layout": [
+        41,
+        43,
+        48,
+        59,
+        70
+      ],
+      "Development RMSE (m)": 0.2197510868169941,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/office2/hybrid/random_seed_11/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        54,
+        64
+      ],
+      "Development RMSE (m)": 0.171375517251709,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 11,
+      "Source file": "results/office2/hybrid/ppo_seed_11/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        31,
+        39,
+        52,
+        59,
+        67
+      ],
+      "Development RMSE (m)": 0.199910611375959,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/office2/hybrid/random_seed_22/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        60,
+        64
+      ],
+      "Development RMSE (m)": 0.1852883291920821,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 22,
+      "Source file": "results/office2/hybrid/ppo_seed_22/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        29,
+        45,
+        48,
+        64,
+        70
+      ],
+      "Development RMSE (m)": 0.1969715533141633,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/office2/hybrid/random_seed_33/result.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        39,
+        48,
+        56,
+        64
+      ],
+      "Development RMSE (m)": 0.1836147426069046,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 33,
+      "Source file": "results/office2/hybrid/ppo_seed_33/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        12,
+        39,
+        48,
+        50,
+        59
+      ],
+      "Development RMSE (m)": 0.2077695988083016,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/office2/hybrid/random_seed_44/result.json"
+    },
+    {
+      "Best AP layout": [
+        40,
+        45,
+        48,
+        59,
+        73
+      ],
+      "Development RMSE (m)": 0.1770967055370538,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 44,
+      "Source file": "results/office2/hybrid/ppo_seed_44/run_status.json"
+    },
+    {
+      "Best AP layout": [
+        28,
+        43,
+        47,
+        48,
+        59
+      ],
+      "Development RMSE (m)": 0.2216738090132808,
+      "Environment": "office2",
+      "Method": "Random",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/office2/hybrid/random_seed_55/result.json"
+    },
+    {
+      "Best AP layout": [
+        40,
+        46,
+        48,
+        59,
+        73
+      ],
+      "Development RMSE (m)": 0.18099946772592,
+      "Environment": "office2",
+      "Method": "PPO",
+      "Positioning method": "hybrid",
+      "Seed": 55,
+      "Source file": "results/office2/hybrid/ppo_seed_55/run_status.json"
+    }
+  ],
+  "scientific_rule": "No model, parameter, seed, method, or AP layout may change after test access.",
+  "source_evaluation_manifest": "e003_evaluation/evaluation_manifest.json",
+  "source_evaluation_manifest_sha256": "710a375b5806049e045971418cece69795c1b5f3582cbd62d491b7eef2162ff3",
+  "source_fixed_work_completion": "e003_outputs/campaign/cpu_fixed_work_v1/COMPLETE.json",
+  "source_fixed_work_completion_sha256": "89a391c35b20a20c44391b11bc9cddd3ffb2549acbff07a1997d5422042a5b81",
+  "source_results_all_runs": "e003_evaluation/results_all_runs.csv",
+  "source_results_all_runs_sha256": "b2615afbf81e9612c1b2e5b4250c82a0173788cd6588d4750646fabb5eb264bf",
+  "status": "FROZEN_BEFORE_TEST_ACCESS"
+}

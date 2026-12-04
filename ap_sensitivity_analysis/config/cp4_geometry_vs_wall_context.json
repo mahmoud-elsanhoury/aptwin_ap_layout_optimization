@@ -1,0 +1,27 @@
+{
+  "checkpoint": 4,
+  "scope": "fixed_geometry_only_vs_wall_context_ap_sensitivity_fidelity",
+  "frozen_cp3_config_sha256": "e9ec12b8df849d7c4706d80df3d07ea83a992ee4f4d85a701b4d6fd0c986d572",
+  "frozen_cp3_sensitivity_module_sha256": "e898ebdb987d34acdbb7ff7a57c210189e788e397824621ec6ff0b334abf0264",
+  "frozen_cp3_runner_sha256": "1e8098322e5d31fd7b2b3c5bb13647328dec399dcae1ea7a5305beef8cfa45ee",
+  "measured_cp3_sensitivity_sha256": "a1b7e57267cbeea8575619de401cec336b56edde400cf294384f6f8a3d591973",
+  "wall_context_cp3_sensitivity_sha256": "e00f538aa5bc6d2f4f50c93702a21046df2939abcba6952e6c8dc3e689e2e263",
+  "wall_context_cp3_rank_agreement_sha256": "ab8adf65d56f50a4b8d411b19e58449c27e098a41d411b88825361e7382174bd",
+  "geometry_only_prediction": "output_csvs/predictions/xgb_geom_only_seed22_geometry_test_predictions.csv",
+  "geometry_only_prediction_sha256": "d67e282570923ca3bf525d206b9cad07a7f20a17d38324e2b84d79233573842c",
+  "wall_context_prediction": "output_csvs/predictions/xgb_wall_context_seed22_geometry_test_predictions.csv",
+  "wall_context_prediction_sha256": "b892fe522bf5d94ca3f1cc4c86fde15dd56cada4c13f3a99eee666487f25b4f8",
+  "branches": [
+    "RSS",
+    "RTT",
+    "HYBRID"
+  ],
+  "comparison_metrics": [
+    "Spearman correlation of per-AP delta_RMSE",
+    "exact agreement of the highest-sensitivity AP set"
+  ],
+  "tie_handling": "preserve exact highest-sensitivity ties as AP sets; agreement requires equal sets",
+  "undefined_handling": "preserve undefined Spearman and highest-AP cases without replacement",
+  "selection_retraining_or_calibration": false,
+  "link_domain": "geometry-only and wall-context artifacts must have exactly the same official-test coordinate-link keys and measured truth"
+}

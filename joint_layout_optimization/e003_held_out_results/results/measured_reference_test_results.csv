@@ -1,0 +1,18 @@
+Environment,Positioning method,Method,Test RMSE (m),Valid,Test positions,Successful positions,Failures
+apartment,RSS,Measured Original,1.7372413765166579,True,29,29,{}
+apartment,RTT,Measured Original,1.2556204953378522,True,29,29,{}
+apartment,hybrid,Measured Original,1.2312911130236122,True,29,29,{}
+building,RSS,Measured Original,34.82473365566728,True,159,159,{}
+building,RTT,Measured Original,2.1600194383080726,True,159,159,{}
+building,hybrid,Measured Original,2.3059417456013738,True,159,159,{}
+corridor,RSS,Measured Original,2.111754575977655,True,29,29,{}
+corridor,RTT,Measured Original,3.7154622732117395,True,29,29,{}
+corridor,hybrid,Measured Original,3.5816509764802196,True,29,29,{}
+lecture_theatre,RSS,Measured Original,3.0496068666004024,True,32,32,{}
+lecture_theatre,RTT,Measured Original,0.8000317266135725,True,32,32,{}
+lecture_theatre,hybrid,Measured Original,0.7616837132067725,True,32,32,{}
+office,RSS,Measured Original,1.1383422807522123,True,9,9,{}
+office,hybrid,Measured Original,0.7430873740557596,True,9,9,{}
+office2,RSS,Measured Original,1.6801000582088406,True,27,27,{}
+office2,RTT,Measured Original,1.281213392358042,True,27,27,{}
+office2,hybrid,Measured Original,1.2185928781499875,True,27,27,{}

@@ -1,0 +1,255 @@
+scenario,scenario_display,candidate_id,candidate_x_m,candidate_y_m,scale_m_per_grid_unit,selected_AP_id,is_selected_candidate,original_x_m,original_y_m,selected_x_m,selected_y_m,n_candidates,heldout_test_delta_vs_measured_m,heldout_test_delta_vs_twin_origin_m,outcome_note
+apartment,Apartment,apartment_C0001,0.0,0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0002,0.48,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0003,0.48,0.96,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0004,0.96,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0005,0.96,0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0006,1.44,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0007,1.44,0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0008,1.44,0.96,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0009,1.92,-0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0010,1.92,0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0011,1.92,0.96,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0012,1.92,1.44,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0013,1.92,2.4,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0014,1.92,2.88,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0015,1.92,3.36,0.48,5,True,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0016,2.4,-0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0017,2.4,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0018,2.4,0.96,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0019,2.4,1.44,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0020,2.4,1.92,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0021,2.4,2.88,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0022,2.4,3.36,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0023,2.88,-0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0024,2.88,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0025,2.88,3.36,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0026,2.88,3.84,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0027,2.88,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0028,2.88,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0029,3.36,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0030,3.36,2.88,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0031,3.36,3.84,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0032,3.36,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0033,3.36,4.8,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0034,3.84,-0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0035,3.84,2.88,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0036,3.84,3.36,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0037,3.84,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0038,3.84,4.8,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0039,3.84,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0040,4.32,-0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0041,4.32,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0042,4.32,4.8,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0043,4.32,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0044,4.8,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0045,4.8,0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0046,4.8,1.44,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0047,4.8,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0048,4.8,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0049,5.279999999999999,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0050,5.279999999999999,0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0051,5.279999999999999,0.96,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0052,5.279999999999999,1.92,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0053,5.279999999999999,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0054,5.279999999999999,4.8,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0055,5.76,1.44,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0056,5.76,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0057,5.76,4.8,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0058,5.76,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0059,6.24,1.44,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0060,6.24,3.84,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0061,6.24,4.8,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0062,6.24,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0063,6.72,1.44,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0064,6.72,3.84,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0065,6.72,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0066,6.72,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0067,7.199999999999999,0.0,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0068,7.199999999999999,0.48,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0069,7.199999999999999,0.96,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0070,7.199999999999999,3.84,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0071,7.199999999999999,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0072,7.68,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0073,7.68,5.279999999999999,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0074,8.16,2.88,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0075,8.16,3.36,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0076,8.16,3.84,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0077,8.16,4.8,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0078,8.64,2.4,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0079,8.64,3.36,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0080,8.64,3.84,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+apartment,Apartment,apartment_C0081,8.64,4.32,0.48,5,False,6.4319999999999995,2.88,1.92,3.36,81,-0.4819728808626694,-0.2590467381417433,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0001,0.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0002,0.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0003,1.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0004,1.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0005,1.7999999999999998,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0006,1.7999999999999998,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0007,2.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0008,3.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0009,3.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0010,3.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0011,4.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0012,4.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0013,4.8,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0014,5.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0015,6.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0016,6.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0017,6.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0018,6.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0019,7.199999999999999,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0020,7.8,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0021,8.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0022,8.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0023,9.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0024,9.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0025,9.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0026,10.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0027,10.8,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0028,10.8,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0029,11.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0030,11.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0031,12.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0032,12.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0033,13.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0034,13.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0035,13.8,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0036,13.8,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0037,14.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0038,15.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0039,15.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0040,15.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0041,16.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0042,16.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0043,16.8,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0044,17.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0045,18.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0046,18.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0047,18.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0048,18.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0049,19.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0050,19.8,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0051,20.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0052,20.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0053,21.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0054,21.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0055,21.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0056,22.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0057,22.8,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0058,22.8,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0059,23.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0060,23.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0061,24.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0062,24.6,0.0,0.6,4,True,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0063,25.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0064,25.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0065,25.8,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0066,25.8,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0067,26.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0068,27.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0069,27.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0070,27.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0071,28.2,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0072,28.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0073,28.8,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0074,29.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0075,30.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0076,30.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0077,30.6,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0078,30.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0079,31.2,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0080,31.8,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0081,32.4,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0082,32.4,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0083,33.0,0.0,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0084,33.0,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+corridor,Corridor,corridor_C0085,33.6,0.6,0.6,4,False,22.8,5.3999999999999995,24.6,0.0,85,-1.237872688890611,-0.591902781655837,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0001,0.0,0.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0002,0.0,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0003,0.0,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0004,0.6,0.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0005,0.6,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0006,0.6,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0007,0.6,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0008,1.2,0.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0009,1.2,0.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0010,1.2,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0011,1.2,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0012,1.7999999999999998,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0013,3.0,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0014,3.6,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0015,3.6,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0016,4.2,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0017,4.2,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0018,4.2,3.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0019,4.8,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0020,4.8,3.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0021,4.8,4.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0022,4.8,9.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0023,4.8,10.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0024,4.8,10.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0025,4.8,11.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0026,4.8,12.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0027,5.4,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0028,5.4,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0029,5.4,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0030,5.4,3.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0031,5.4,4.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0032,5.4,4.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0033,5.4,9.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0034,5.4,9.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0035,5.4,10.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0036,5.4,11.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0037,5.4,12.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0038,6.0,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0039,6.0,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0040,6.0,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0041,6.0,4.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0042,6.0,4.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0043,6.0,9.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0044,6.0,9.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0045,6.0,12.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0046,6.0,13.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0047,6.6,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0048,6.6,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0049,6.6,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0050,6.6,3.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0051,6.6,4.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0052,6.6,5.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0053,6.6,6.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0054,6.6,7.199999999999999,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0055,6.6,7.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0056,6.6,8.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0057,6.6,12.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0058,6.6,13.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0059,7.199999999999999,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0060,7.199999999999999,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0061,7.199999999999999,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0062,7.199999999999999,3.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0063,7.199999999999999,4.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0064,7.199999999999999,5.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0065,7.199999999999999,6.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0066,7.199999999999999,6.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0067,7.199999999999999,7.8,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0068,7.199999999999999,8.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0069,7.8,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0070,7.8,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0071,7.8,2.4,0.6,1,True,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0072,7.8,3.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0073,7.8,4.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0074,8.4,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0075,8.4,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0076,8.4,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0077,8.4,4.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0078,9.0,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0079,9.0,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0080,9.0,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0081,9.0,3.6,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0082,9.6,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0083,9.6,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0084,9.6,3.0,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0085,10.2,1.2,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0086,10.2,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0087,10.2,2.4,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls
+lecture_theatre,Lecture Theatre,lecture_theatre_C0088,10.8,1.7999999999999998,0.6,1,False,1.7999999999999998,5.3999999999999995,7.8,2.4,88,-0.13740244954945,-0.1026104895323642,Held-out test: favorable relative to both controls

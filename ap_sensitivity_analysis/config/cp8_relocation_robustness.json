@@ -1,0 +1,162 @@
+{
+  "checkpoint": "8_robustness",
+  "experiment": "robustness_of_frozen_validation_selected_relocations",
+  "scientific_status": "approved_fixed_protocol",
+  "scope": {
+    "allowed_splits": [
+      "train",
+      "validation"
+    ],
+    "official_test_access_allowed": false,
+    "saved_official_test_prediction_access_allowed": false,
+    "model_training_allowed": false,
+    "candidate_or_AP_reselection_allowed": false
+  },
+  "precision": {
+    "confidence": 0.95,
+    "two_sided_normal_quantile": 1.96,
+    "maximum_worst_case_half_width": 0.01,
+    "bernoulli_worst_case_variance": 0.25,
+    "fixed_repetitions_per_scenario_and_seed": 9604,
+    "adaptive_extension_or_stopping": false,
+    "primary_frequency_event": "complete_frozen_RP_population_success_and_relocated_RMSE_strictly_lower_than_measured_original_layout"
+  },
+  "random_number_generation": {
+    "library": "numpy",
+    "bit_generator": "PCG64DXSM",
+    "protocol_label": "AP-Twin|CP8|relocation_robustness|v1",
+    "protocol_label_sha256": "c767ab37232be4497b3bce9b5138ecc58683f3cb19ea1ee7d9122809a09eef37",
+    "base_entropy_first_128_sha256_bits_big_endian": 265054650398103545882818145119140113605,
+    "scenario_order": [
+      "apartment",
+      "building",
+      "corridor",
+      "lecture_theatre",
+      "office2"
+    ],
+    "model_seed_order": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "cell_seed_sequence_spawn_key": [
+      "scenario_index",
+      "model_seed_index"
+    ],
+    "independent_cell_substreams": {
+      "reference_RSS": 0,
+      "paired_query_RSS_RTT": 1
+    },
+    "sampling": "empirical_residual_resampling_with_replacement",
+    "execution_order_independent": true
+  },
+  "residuals": {
+    "sign": "measured_minus_predicted",
+    "perturbation": "frozen_relocated_prediction_plus_measured_minus_predicted_residual",
+    "pooling": "scenario_specific_AP_specific_and_model_seed_specific",
+    "query_sampling_unit": "paired_RSS_RTT_residual_when_both_modalities_share_the_AP_RP_identity",
+    "reference_sampling_unit": "RSS_residual_from_training_reference_RP_side",
+    "centering_clipping_scaling_bias_removal_or_repair": false
+  },
+  "positioning": {
+    "configuration_path": "outputs/cp1/frozen_positioning_config.json",
+    "branch": "HYBRID",
+    "comparison_population_path": "outputs/cp8_relocation_validation_selection/frozen_comparison_population.csv",
+    "comparison_population_may_shrink": false,
+    "CP0_RSS_validity": "finite_and_strictly_greater_than_minus_200_dBm",
+    "CP0_RTT_sentinel_validity": "finite_and_strictly_less_than_100_m",
+    "CP0_RTT_solver_validity": "strictly_positive_metres",
+    "failure_penalty_or_imputation": "none"
+  },
+  "evaluation": {
+    "primary_baseline": "measured_original_layout",
+    "twin_origin_role": "fixed_model_bias_reference_only",
+    "RMSE_change_sign": "relocated_minus_measured_original_layout",
+    "RMSE_change_defined_only_for_complete_population_success": true,
+    "distribution_summaries": [
+      "mean",
+      "sample_standard_deviation",
+      "median",
+      "P2.5",
+      "P97.5"
+    ],
+    "model_seed_summary": "retain_each_seed_then_report_mean_and_sample_standard_deviation_across_fixed_seed_results",
+    "different_model_seeds_are_independent_measurement_error_samples": false,
+    "threshold_or_acceptance_score": "none"
+  },
+  "frozen_relocations": [
+    {
+      "scenario": "apartment",
+      "selected_AP_id": 5,
+      "candidate_id": "apartment_C0015",
+      "candidate_x_grid": 4.0,
+      "candidate_y_grid": 7.0,
+      "candidate_x_m": 1.92,
+      "candidate_y_m": 3.36
+    },
+    {
+      "scenario": "building",
+      "selected_AP_id": 6,
+      "candidate_id": "building_C0160",
+      "candidate_x_grid": 42.0,
+      "candidate_y_grid": 12.0,
+      "candidate_x_m": 25.2,
+      "candidate_y_m": 7.2
+    },
+    {
+      "scenario": "corridor",
+      "selected_AP_id": 4,
+      "candidate_id": "corridor_C0062",
+      "candidate_x_grid": 41.0,
+      "candidate_y_grid": 0.0,
+      "candidate_x_m": 24.6,
+      "candidate_y_m": 0.0
+    },
+    {
+      "scenario": "lecture_theatre",
+      "selected_AP_id": 1,
+      "candidate_id": "lecture_theatre_C0071",
+      "candidate_x_grid": 13.0,
+      "candidate_y_grid": 4.0,
+      "candidate_x_m": 7.8,
+      "candidate_y_m": 2.4
+    },
+    {
+      "scenario": "office2",
+      "selected_AP_id": 5,
+      "candidate_id": "office2_C0059",
+      "candidate_x_grid": 20.0,
+      "candidate_y_grid": 3.0,
+      "candidate_x_m": 12.0,
+      "candidate_y_m": 1.8
+    }
+  ],
+  "protected_sha256": {
+    "checkpoint_reports/CP_8_relocation_validation_selection.md": "a464c3ab0c65c534ab07e33c292411e37fdc8ea0049abc85e88ffb9a22174c2e",
+    "checkpoint_reports/CP_8A_relocation_compatible_model_validation.md": "f8379f1012cbd0e52050b86fec0377897249c7355f6d85fc05412a207b3f85b0",
+    "outputs/cp8_relocation_validation_selection/frozen_validation_decisions.json": "b935ace4d797f034007374d4c2a921be13036671a14bf3f105ea381d5beffe07",
+    "outputs/cp8_relocation_validation_selection/frozen_comparison_population.csv": "d1b00e61ebe0a5e52d5d1adc9a38df9b92bcc6c0bfb708eff6a2e73de8601b77",
+    "outputs/cp8_relocation_validation_selection/frozen_observed_link_domains.csv": "e2fa2a638611ba465587c22b6de7c27697090c8d4a85722dbe298bcc4114fee8",
+    "outputs/cp8_relocation_validation_selection/frozen_model_inventory.csv": "d6aceb7d000bf91044503e4543269aae0fb25eb418b80c2b518000e184ceaf1f",
+    "outputs/cp8_relocation_validation_selection/candidate_metrics_per_seed.csv": "aad8ee32ab7b9ba8ac09afbc55922bef14c352fd99abb75a54a4029950a49eae",
+    "outputs/cp8_relocation_validation_selection/control_metrics_summary.csv": "b6d610756df6ef91e6caf22033cb7f1c2bfa915f45394c7ec1ef4a36971a1a1c",
+    "outputs/cp8_relocation_validation_selection/run_manifest.json": "89dfce22946576ff20599c305e77d742c1d9a080ee0f2d40494dc96bd7c876ea",
+    "outputs/cp8a/heldout_validation_residuals.csv": "bc730cab56ba1f43e0a14666b5162d6d8e4c80966c3405f4117bbcf5151a463d",
+    "outputs/cp8a/synthesized_observed_links.csv": "40861e518b9aff66dbd9f9b0fe033e8860b71872c02eeef2514f606302b2ab34",
+    "outputs/cp8a/training_runs.csv": "d475b5ac99c3d840133d2aabb9afaf57027e143790ccd35a3f7b933bd58dc14b",
+    "outputs/cp8a/run_manifest.json": "d182a193316fb6bde434b3f121d24d3d93e6b9e32b1e1ef7d8a7ebbfd55389fb",
+    "outputs/cp1/frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "positioning/data_preparation.py": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b",
+    "positioning/rss_knn.py": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3",
+    "positioning/rtt_multilateration.py": "3ebcb2cb59c2c941a7209e99129cf323b94f60d1d7fa431b41157567f560b186",
+    "positioning/hybrid_fusion.py": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1",
+    "positioning/unseen_ap_validation.py": "be7b93d0e7e6f0aa33d8da0b8f8f21af7c281fd879ee00a399e5458b6f02e0c3",
+    "positioning/heldout_map_synthesis.py": "b594b2bd65937038ba4ae47f4675b59d28af95e874648ab477d6d2f05477170a",
+    "positioning/relocation_compatible_validation.py": "f0dba1fbe20d5c6cc085bd06776881fff5553ae73c3bc16157dde340173fafb0",
+    "planning/relocation_validation_selection.py": "64d763e5b91911571c8b36fd35343764c1c0fc914a1dec58ae7d25f3285bcc97",
+    "reference_vector_floorplans.json": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184"
+  },
+  "output_directory": "outputs/cp8_relocation_robustness"
+}

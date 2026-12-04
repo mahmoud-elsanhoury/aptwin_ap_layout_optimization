@@ -1,0 +1,32 @@
+{
+  "comparison": "permitted_geometry_validation_only",
+  "historical_sources": [
+    {
+      "path": "xgb_wall_context_seed11_val_metrics.csv",
+      "sha256": "895168cf9bc9b63bc66abfe7aaa5716025549938ddc2a86edd8ac46b9b5dcad2"
+    },
+    {
+      "path": "xgb_wall_context_seed22_val_metrics.csv",
+      "sha256": "804ba99446c5d509c49826ecde8a3a54ff37c8dd13840cb749faaaa5e71b3315"
+    },
+    {
+      "path": "xgb_wall_context_seed33_val_metrics.csv",
+      "sha256": "9c4205083d5d3e2aa63dcf3aead5ff0a975e572606b044ee5f0c83e7c7ab815d"
+    },
+    {
+      "path": "xgb_wall_context_seed44_val_metrics.csv",
+      "sha256": "a9300e94f6117dda9ffdd5f3a8331c335cdb19951191ac031da60ba80abfc507"
+    },
+    {
+      "path": "xgb_wall_context_seed55_val_metrics.csv",
+      "sha256": "96228b3608fe1e6fd7bf04a19963fdf749a8031086041346ec4e6371eddf0ff8"
+    }
+  ],
+  "numerical_acceptance_tolerance": null,
+  "output": {
+    "path": "paper1_development_reproduction.csv",
+    "sha256": "4541f5519167519f89e352e6d4c3043ebfda6130c0a8a80bc00a169247bb57f3"
+  },
+  "paper1_official_test_reproduction": "DEFERRED_PROTECTED_DIAGNOSTIC",
+  "status": "COMPLETE"
+}

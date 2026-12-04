@@ -1,0 +1,22 @@
+{
+  "metadata_verified_utc_date": "2026-08-21",
+  "records": [
+    {
+      "title": "WiFi RTT RSS dataset for indoor positioning",
+      "creators": ["Xu Feng", "Khuong An Nguyen", "Zhiyuan Luo"],
+      "doi": "10.5281/zenodo.11558192",
+      "access_right": "open",
+      "license_id": "cc-by-4.0",
+      "scenarios_used": ["apartment", "building", "office"]
+    },
+    {
+      "title": "WiFi RSS & RTT dataset with different LOS conditions for indoor positioning",
+      "creators": ["Xu Feng", "Khuong An Nguyen", "Zhiyuan Luo"],
+      "doi": "10.5281/zenodo.11558792",
+      "concept_doi": "10.5281/zenodo.11558791",
+      "access_right": "open",
+      "license_id": "cc-by-4.0",
+      "scenarios_used": ["corridor", "lecture_theatre", "office2"]
+    }
+  ]
+}

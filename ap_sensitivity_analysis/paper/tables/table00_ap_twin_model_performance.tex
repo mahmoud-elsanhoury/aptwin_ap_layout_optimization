@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\caption{Geometry-level AP-Twin prediction results from the previous AP-Twin development study, reproduced here to establish the learned radio model used in this decision study. Values are macroaveraged across scenarios and reported as mean $\pm$ sample standard deviation across five fixed seeds; lower values are better. RSS is in dB and RTT is in meters.}
+\label{tab:ap_twin_model_performance}
+\small
+\setlength{\tabcolsep}{5.0pt}
+\begin{tabular}{llccc}
+\toprule
+Target & Model & Macroaveraged RMSE & Macroaveraged MAE & Macroaveraged $P_{95}$ \\
+\midrule
+RSS (dB) & Hybrid CNN-LAMS & 4.097 $\pm$ 0.126 & 3.296 $\pm$ 0.081 & 7.819 $\pm$ 0.194 \\
+ & GraphSAGE & 3.941 $\pm$ 0.028 & 3.143 $\pm$ 0.014 & 7.579 $\pm$ 0.118 \\
+ & Gaussian MLP & 3.812 $\pm$ 0.068 & 3.007 $\pm$ 0.058 & 7.357 $\pm$ 0.152 \\
+ & Random Forest & 4.470 $\pm$ 0.016 & 3.489 $\pm$ 0.012 & 8.789 $\pm$ 0.049 \\
+ & XGB-WallContext & 3.594 $\pm$ 0.013 & 2.844 $\pm$ 0.017 & 6.761 $\pm$ 0.053 \\
+\midrule
+RTT (m) & Hybrid CNN-LAMS & 1.102 $\pm$ 0.034 & 0.814 $\pm$ 0.028 & 1.969 $\pm$ 0.065 \\
+ & GraphSAGE & 1.077 $\pm$ 0.018 & 0.809 $\pm$ 0.023 & 1.969 $\pm$ 0.048 \\
+ & Gaussian MLP & 0.930 $\pm$ 0.014 & 0.657 $\pm$ 0.010 & 1.740 $\pm$ 0.052 \\
+ & Random Forest & 1.191 $\pm$ 0.002 & 0.855 $\pm$ 0.001 & 2.209 $\pm$ 0.014 \\
+ & XGB-WallContext & 0.928 $\pm$ 0.002 & 0.652 $\pm$ 0.003 & 1.673 $\pm$ 0.023 \\
+\bottomrule
+\end{tabular}
+\vspace{1mm}
+\begin{minipage}{0.98\textwidth}\scriptsize The hybrid CNN--LAMS evaluation contains 1,640 AP--RP geometries; the other rows contain 1,641. These are results from the previous AP-Twin study, not newly selected models or results from the present decision experiments.\end{minipage}
+\end{table*}

@@ -1,0 +1,97 @@
+{
+  "checkpoint": 7,
+  "experiment": "heldout_AP_RSS_reference_and_query_map_synthesis",
+  "scientific_status": "approved_fixed_protocol",
+  "scope": {
+    "allowed_splits": [
+      "train",
+      "validation"
+    ],
+    "official_test_access_allowed": false,
+    "model_training_allowed": false,
+    "link_visibility_inference_allowed": false
+  },
+  "sources": {
+    "cp6_models": "outputs/cp6/models",
+    "cp6_training_provenance": "outputs/cp6/training_runs.csv",
+    "cp6_validation_residuals": "outputs/cp6/heldout_link_residuals.csv",
+    "cp6_RTT_position_estimates": "outputs/cp6/positioning_estimates_per_seed.csv",
+    "cp1_positioning_config": "outputs/cp1/frozen_positioning_config.json"
+  },
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "conditions": {
+    "A_removed": "heldout_AP_absent_from_reference_and_query",
+    "B_measured": "heldout_AP_measured_in_reference_and_query",
+    "C_twin": "heldout_AP_predicted_by_its_CP6_model_in_reference_and_query"
+  },
+  "condition_C": {
+    "unchanged_AP_source": "measured",
+    "heldout_AP_source": "CP6_frozen_model_prediction_only",
+    "structural_link_domain": "same_observed_heldout_AP_links_as_condition_B",
+    "RSS_validity": "finite_and_greater_than_minus_200_dBm",
+    "clipping": false,
+    "imputation": false
+  },
+  "positioning": {
+    "branches": [
+      "RSS",
+      "HYBRID"
+    ],
+    "RSS_method": "frozen_CP1_unweighted_KNN_k21_common_AP_RMSE",
+    "hybrid_method": "frozen_CP1_late_fusion_alpha_0.033663064739976226",
+    "hybrid_RTT_source": "saved_CP6_RTT_A_B_C_position_estimates",
+    "standalone_RTT_rerun": false,
+    "failure_penalty": "none"
+  },
+  "comparison": {
+    "contribution": "RMSE_A_removed_minus_RMSE_present",
+    "per_AP_population": "A_B_C_triple_success_intersection",
+    "cross_AP_population": "same_RPs_successful_for_A_B_C_for_every_AP_within_scenario_seed_branch",
+    "rank_statistic": "Spearman_on_fixed_population_contributions_when_defined",
+    "multi_seed_summary": "mean_and_sample_standard_deviation_over_defined_fixed_seeds"
+  },
+  "features": [
+    "RX_x",
+    "RX_y",
+    "AP_x",
+    "AP_y",
+    "dx",
+    "dy",
+    "distance",
+    "LOS_flag",
+    "LOS_known",
+    "wall_cross_count_total",
+    "wall_cross_count_internal",
+    "wall_cross_count_external",
+    "obstructed_path",
+    "AP_dist_nearest_wall",
+    "AP_dist_nearest_external_wall",
+    "AP_dist_nearest_internal_wall",
+    "RP_dist_nearest_wall",
+    "RP_dist_nearest_external_wall",
+    "RP_dist_nearest_internal_wall",
+    "AP_near_wall_1m",
+    "RP_near_wall_1m"
+  ],
+  "protected_sha256": {
+    "config/cp6_unseen_ap_validation.json": "7e06f25e8bcff5ece38d0d303fd2ef940d8b95e6f6800560081bb0d96562bd12",
+    "outputs/cp6/run_manifest.json": "194ea6b8486c6509b15e9552bcfd5d6ef9f0d0c57136f7fe15800bcfab83e666",
+    "outputs/cp6/training_runs.csv": "25a9b9eb00b4ecae5a18b020378909543e0ff221476ec553e7d3b155b63c1acb",
+    "outputs/cp6/heldout_link_residuals.csv": "883df6cc191d43bc73439fbc1cf16e17ae910cd7a878dfce6ff8b41a0f16c3ec",
+    "outputs/cp6/positioning_estimates_per_seed.csv": "5e188e2045916834e659261e7f40d2cd4019aca3d396601cd021a92e18b3f2d7",
+    "outputs/cp1/frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "positioning/data_preparation.py": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b",
+    "positioning/rss_knn.py": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3",
+    "positioning/hybrid_fusion.py": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1",
+    "positioning/metrics.py": "7a3103c53ed7c88bcfa219cc1ea26fd192930ac4d9d5966c97a03b8573496654",
+    "positioning/unseen_ap_validation.py": "be7b93d0e7e6f0aa33d8da0b8f8f21af7c281fd879ee00a399e5458b6f02e0c3",
+    "experiments/run_cp6_unseen_ap_validation.py": "64755a51a64ee379b7919e5e7bed1c59e46a552f33a87ab5508cbacfee2d30ce"
+  },
+  "output_directory": "outputs/cp7"
+}

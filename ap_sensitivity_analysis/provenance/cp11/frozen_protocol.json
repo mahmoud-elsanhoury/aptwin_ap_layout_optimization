@@ -1,0 +1,334 @@
+{
+  "checkpoint": "11",
+  "config": {
+    "checkpoint": "11",
+    "conditional_magnitude": {
+      "RSS": "arithmetic_mean_over_every_repetition_with_usable_RSS_irrespective_of_RTT",
+      "RTT": "arithmetic_mean_metres_over_every_repetition_with_usable_RTT_irrespective_of_RSS",
+      "evaluation": {
+        "constant_baseline": "unweighted_mean_conditional_target_from_authorized_fitting_geometries_of_each_heldout_experiment",
+        "gate": "finite_predictions_and_multi_seed_mean_scenario_macro_RMSE_strictly_lower_than_the_fitting_side_constant_baseline_for_each_modality",
+        "metrics": [
+          "RMSE",
+          "MAE",
+          "P95_absolute_error"
+        ]
+      },
+      "features": "same_19_feature_full_wall_context_schema_as_joint_availability",
+      "identity_without_usable_observation": "no_conditional_target",
+      "model": {
+        "colsample_bytree": 0.9,
+        "early_stopping_rounds": 30,
+        "eval_metric": "rmse",
+        "family": "XGBRegressor",
+        "learning_rate": 0.03,
+        "max_depth": 6,
+        "n_estimators": 700,
+        "n_jobs": -1,
+        "objective": "reg:squarederror",
+        "sample_weighting": "none_geometry_identity_level",
+        "subsample": 0.9
+      }
+    },
+    "experiment": "probabilistic_link_aware_stress_test_of_frozen_CP8_relocations",
+    "frozen_relocations": [
+      {
+        "origin_x_grid": 13.4,
+        "origin_y_grid": 6.0,
+        "relocated_x_grid": 4.0,
+        "relocated_y_grid": 7.0,
+        "scenario": "apartment",
+        "selected_AP_id": 5
+      },
+      {
+        "origin_x_grid": 72.8,
+        "origin_y_grid": 19.0,
+        "relocated_x_grid": 42.0,
+        "relocated_y_grid": 12.0,
+        "scenario": "building",
+        "selected_AP_id": 6
+      },
+      {
+        "origin_x_grid": 38.0,
+        "origin_y_grid": 9.0,
+        "relocated_x_grid": 41.0,
+        "relocated_y_grid": 0.0,
+        "scenario": "corridor",
+        "selected_AP_id": 4
+      },
+      {
+        "origin_x_grid": 3.0,
+        "origin_y_grid": 9.0,
+        "relocated_x_grid": 13.0,
+        "relocated_y_grid": 4.0,
+        "scenario": "lecture_theatre",
+        "selected_AP_id": 1
+      },
+      {
+        "origin_x_grid": 25.0,
+        "origin_y_grid": 5.0,
+        "relocated_x_grid": 20.0,
+        "relocated_y_grid": 3.0,
+        "scenario": "office2",
+        "selected_AP_id": 5
+      }
+    ],
+    "heldout_protocol": {
+      "evaluation": "heldout_AP_validation_identities_only",
+      "intervention": "remove_all_heldout_AP_identities_from_fit_and_early_stopping",
+      "learned_preprocessing": "none",
+      "scope": "scenario_and_AP_id_raw",
+      "seed_role": "fixed_repetitions_not_tuning_or_coupling",
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ]
+    },
+    "joint_availability": {
+      "evaluation": {
+        "baseline": "heldout_experiment_fitting_side_joint_state_prevalence",
+        "gate": "finite_normalized_probabilities_and_multi_seed_mean_scenario_macro_log_loss_strictly_lower_than_prevalence_baseline",
+        "primary_metric": "identity_macro_multiclass_log_loss"
+      },
+      "features": [
+        "RX_x",
+        "RX_y",
+        "AP_x",
+        "AP_y",
+        "dx",
+        "dy",
+        "distance",
+        "wall_cross_count_total",
+        "wall_cross_count_internal",
+        "wall_cross_count_external",
+        "obstructed_path",
+        "AP_dist_nearest_wall",
+        "AP_dist_nearest_external_wall",
+        "AP_dist_nearest_internal_wall",
+        "RP_dist_nearest_wall",
+        "RP_dist_nearest_external_wall",
+        "RP_dist_nearest_internal_wall",
+        "AP_near_wall_1m",
+        "RP_near_wall_1m"
+      ],
+      "likelihood": "grouped_multinomial_using_one_positive_count_weighted_row_per_supported_state_and_AP_RP_identity",
+      "model": {
+        "colsample_bytree": 0.9,
+        "early_stopping_rounds": 30,
+        "eval_metric": "mlogloss",
+        "family": "XGBClassifier",
+        "learning_rate": 0.03,
+        "max_depth": 6,
+        "n_estimators": 700,
+        "n_jobs": -1,
+        "objective": "multi:softprob",
+        "subsample": 0.9
+      },
+      "probability_smoothing_pseudocount_clipping_or_class_balancing": false,
+      "raw_validity": {
+        "RSS": "finite_and_strictly_greater_than_minus_200_dBm",
+        "RTT": "finite_and_strictly_positive_and_less_than_100000_mm"
+      },
+      "states": [
+        {
+          "RSS_usable": false,
+          "RTT_usable": false,
+          "code": 0,
+          "name": "neither"
+        },
+        {
+          "RSS_usable": true,
+          "RTT_usable": false,
+          "code": 1,
+          "name": "RSS_only"
+        },
+        {
+          "RSS_usable": false,
+          "RTT_usable": true,
+          "code": 2,
+          "name": "RTT_only"
+        },
+        {
+          "RSS_usable": true,
+          "RTT_usable": true,
+          "code": 3,
+          "name": "both"
+        }
+      ],
+      "structural_zero_rule": "a globally absent state is retained in audits and predictions with probability exactly_zero_only_when_the_complete_authorized_paired_raw_data_prove_zero_occurrences"
+    },
+    "monte_carlo": {
+      "RSS_magnitude_seed_order": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "RTT_magnitude_seed_order": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "adaptive_extension_stopping_or_replacement": false,
+      "availability_seed_order": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "base_entropy_first_128_sha256_bits_big_endian": "240180527192295338075713830269187239206",
+      "bernoulli_worst_case_variance": 0.25,
+      "bit_generator": "PCG64DXSM",
+      "cell_spawn_key": [
+        "scenario_index",
+        "availability_seed_index",
+        "RSS_magnitude_seed_index",
+        "RTT_magnitude_seed_index"
+      ],
+      "confidence": 0.95,
+      "fixed_repetitions_per_scenario_and_model_combination": 9604,
+      "independent_cell_substreams": {
+        "query_joint_state_uniforms": 1,
+        "reference_joint_state_uniforms": 0
+      },
+      "maximum_worst_case_half_width": 0.01,
+      "primary_event": "complete_validation_population_success_under_twin_origin_and_relocation_and_relocation_RMSE_strictly_lower_than_twin_origin_RMSE",
+      "protocol_label": "AP-Twin|CP11|link_aware_relocation|v1",
+      "protocol_label_sha256": "b4b116418ed7fa5a1042397f495fad264b1365633c22e85cf7cec1036e810de0",
+      "scenario_order": [
+        "apartment",
+        "building",
+        "corridor",
+        "lecture_theatre",
+        "office2"
+      ],
+      "two_sided_normal_quantile": 1.96
+    },
+    "output_directory": "outputs/cp11",
+    "propagation": {
+      "average_predictions_before_propagation": false,
+      "common_random_numbers": "same_uniform_draw_per_corresponding_AP_RP_identity_between_twin_origin_and_relocation_with_condition_specific_inverse_CDF",
+      "conditions": [
+        "measured_original",
+        "link_aware_twin_origin",
+        "link_aware_frozen_relocation"
+      ],
+      "cross_RP_dependence": "conditionally_independent_AP_RP_identities_given_predicted_probabilities",
+      "failure_penalty_imputation_or_population_shrinkage": false,
+      "historical_selected_AP_link_restriction": false,
+      "invalid_sampled_usable_magnitude": "omit_modality_and_record_event_without_repair",
+      "model_combinations": "complete_Cartesian_product_of_joint_availability_RSS_magnitude_and_RTT_magnitude_seed_sets",
+      "out_of_observation_support": "allow_model_prediction_and_record_event",
+      "positioning_branch": "frozen_CP1_HYBRID",
+      "selected_AP_link_domain": "every_authorized_training_reference_and_validation_query_RP_with_generatable_features",
+      "unchanged_APs": "measured_geometry_level",
+      "validation_population": "frozen_CP8_complete_validation_RP_population"
+    },
+    "scientific_status": "approved_fixed_protocol",
+    "scope": {
+      "AP_or_candidate_reselection_allowed": false,
+      "allowed_splits": [
+        "train",
+        "validation"
+      ],
+      "official_test_access_allowed": false,
+      "positioning_retuning_allowed": false,
+      "saved_official_test_prediction_access_allowed": false
+    },
+    "source_protocol": {
+      "cp10_config": "config/cp10_floorplan_link_availability.json",
+      "cp10_frozen_protocol": "outputs/cp10/frozen_protocol.json",
+      "cp1_positioning": "outputs/cp1/frozen_positioning_config.json",
+      "cp8_frozen_decisions": "outputs/cp8_relocation_validation_selection/frozen_validation_decisions.json",
+      "cp8_frozen_population": "outputs/cp8_relocation_validation_selection/frozen_comparison_population.csv"
+    }
+  },
+  "fixed_model_combinations_per_scenario": 125,
+  "fixed_repetitions_per_model_combination": 9604,
+  "frozen_population_counts": {
+    "apartment": 16,
+    "building": 72,
+    "corridor": 10,
+    "lecture_theatre": 6,
+    "office2": 16
+  },
+  "joint_state_support": [
+    {
+      "globally_supported": true,
+      "n_AP_RP_identities_with_state": 4436,
+      "n_repetitions": 385042,
+      "state": "neither",
+      "state_code": 0
+    },
+    {
+      "globally_supported": true,
+      "n_AP_RP_identities_with_state": 152,
+      "n_repetitions": 3398,
+      "state": "RSS_only",
+      "state_code": 1
+    },
+    {
+      "globally_supported": false,
+      "n_AP_RP_identities_with_state": 0,
+      "n_repetitions": 0,
+      "state": "RTT_only",
+      "state_code": 2
+    },
+    {
+      "globally_supported": true,
+      "n_AP_RP_identities_with_state": 4875,
+      "n_repetitions": 490200,
+      "state": "both",
+      "state_code": 3
+    }
+  ],
+  "n_active_coordinate_APs": 34,
+  "official_test_artifacts_accessed": false,
+  "protected_dependency_sha256": {
+    "${APTWIN_SOURCE_ROOT}\\ap_locations\\Floor+office+apartment_AP_coords.txt": "795394fdf955f60dd818fcaf171af3cb4e9c26fc10478dcb66003a660cf4098a",
+    "${APTWIN_SOURCE_ROOT}\\ap_locations\\lecture theatre+office+corridor_AP_position.txt": "80145de8d6f0d4734206c41e99cee4a9c33c75b4cea95217de2de1fb0da518ea",
+    "${APTWIN_SOURCE_ROOT}\\data\\first_batch\\database_apartment_train.csv": "7319414fbb6aea66c27d06df6638c0eaceca7eabe84591103444140da644d63a",
+    "${APTWIN_SOURCE_ROOT}\\data\\first_batch\\database_building_train.csv": "6db4850991f904fbae01941a87f8f99e0526ff03b0b2251cb3af93f7927a02d2",
+    "${APTWIN_SOURCE_ROOT}\\data\\first_batch\\database_office_train.csv": "27e1bf4eb1fb99a5655ebc7689df39d3514c223c8b0d12192db3e895685aed61",
+    "${APTWIN_SOURCE_ROOT}\\data\\second_batch\\database_corridor_train.csv": "230f45cbef8858978a50655aa67d015a0b53c0991d04929e0428101bd2a4f195",
+    "${APTWIN_SOURCE_ROOT}\\data\\second_batch\\database_lecture_theatre_train.csv": "872d3fdae5d28ac4ddfbcee5588184939eaba57cd66f3e60b5d14df8d12d80f4",
+    "${APTWIN_SOURCE_ROOT}\\data\\second_batch\\database_office2_train.csv": "d18a4ce754da0d56493ccb20dc479f7f71e9d801ac3dc548455cbb462e3498d5",
+    "${APTWIN_SOURCE_ROOT}\\floorplan_images\\corrected\\vector_floorplans_with_internal_walls.json": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184",
+    "${APTWIN_SOURCE_ROOT}\\output_csvs\\processed_features\\dead_ap_report.csv": "9ac7b101326a01bdfadcb62da99f1e9b6241c9a28f0c6755a37721e8d111ec74",
+    "${APTWIN_SOURCE_ROOT}\\output_csvs\\processed_features\\row_train.csv": "08bde3b3ebaf0dcaf011ee13a97ae1b388119e969688a894cae7ed09bd1c5d05",
+    "${APTWIN_SOURCE_ROOT}\\output_csvs\\processed_features\\row_val.csv": "5176bccb259ad84c8eddf53b50c1bdcaddc5a879a666e71b855021436bebd64e",
+    "availability\\link_availability.py": "d0c09c877f5a7fd7b4f4dcdee80d79e2262527fefe62fda76e0c4e1d1a047a28",
+    "availability\\link_aware_relocation.py": "caac4f336cf352d35c4c13b4e9e5790407d9bde7879aa2fba5ce29be804738b7",
+    "checkpoint_reports\\CP_10_floorplan_link_availability.md": "31e9632f865640d45e275ae371b308d0810484b2e94c2fea809457824cf7b582",
+    "checkpoint_reports\\CP_8_relocation_robustness.md": "4d875a8785c40b9a779865b70c6609ca436068029e9b04696fcd647289752595",
+    "checkpoint_reports\\CP_8_relocation_validation_selection.md": "a464c3ab0c65c534ab07e33c292411e37fdc8ea0049abc85e88ffb9a22174c2e",
+    "config\\cp10_floorplan_link_availability.json": "4c71cb021a83cc4d3c6df5a648ea4d69acfd2afaea1fb24e0fb233554475de20",
+    "config\\cp11_link_aware_relocation.json": "c2736ef249fa7fdac0c4cb6aed1131cc928d151b874ecc5e508a65103c059073",
+    "config\\cp8_relocation_robustness.json": "779324353ed56d44d4e2d5d52027f0098a1bea9c6b4f8a44ed4fb5864b4f1551",
+    "experiments\\run_cp11_link_aware_relocation.py": "56c1ebdfed93d190b14b43c4442f44b133b2cdeb0234531f4f4d0a81670c92b8",
+    "outputs\\cp10\\frozen_protocol.json": "1f3849a1c06cd02346ffba7e676ee9c4527bb791f07eccb0496603036350491f",
+    "outputs\\cp1\\frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "outputs\\cp8_relocation_validation_selection\\frozen_comparison_population.csv": "d1b00e61ebe0a5e52d5d1adc9a38df9b92bcc6c0bfb708eff6a2e73de8601b77",
+    "outputs\\cp8_relocation_validation_selection\\frozen_validation_decisions.json": "b935ace4d797f034007374d4c2a921be13036671a14bf3f105ea381d5beffe07",
+    "planning\\relocation_robustness.py": "06a997f71ffe6a3082361ba495f91c55ed0ae4143cd2e87627ce2b52deafc68f",
+    "positioning\\data_preparation.py": "1662a5539a0959d1c1b492cccdc16f31edf5d84509076584038349904010f91b",
+    "positioning\\hybrid_fusion.py": "4c90ac8d019839739aa6abf53bb8e62e1fad574b45f9dd2e3ab7276e6b8724d1",
+    "positioning\\relocation_compatible_validation.py": "f0dba1fbe20d5c6cc085bd06776881fff5553ae73c3bc16157dde340173fafb0",
+    "positioning\\rss_knn.py": "43280571477c3cc673a7994501a38a26792d84700bb4d5378c259a3a69fdfbb3",
+    "positioning\\rtt_multilateration.py": "3ebcb2cb59c2c941a7209e99129cf323b94f60d1d7fa431b41157567f560b186"
+  },
+  "saved_official_test_predictions_accessed": false,
+  "status": "frozen_before_model_training_or_positioning_outcomes",
+  "supported_joint_state_codes": [
+    0,
+    1,
+    3
+  ]
+}

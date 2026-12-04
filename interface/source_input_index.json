@@ -1,0 +1,119 @@
+{
+  "commit": "8d5b92f31dbbb7a09acb2d14bae29af9bf76964a",
+  "repository": "https://github.com/mahmoud-elsanhoury/aptwin_wifi_rss_rtt.git",
+  "public_files": [
+    {
+      "path": "ap_locations/Floor+office+apartment_AP_coords.txt",
+      "sha256": "033da99a964d8eca83bc4ce42d38c1a68556ef5c0e1e6aa43f7786ca7bffe554",
+      "historical_sha256": "795394fdf955f60dd818fcaf171af3cb4e9c26fc10478dcb66003a660cf4098a",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "ap_locations/lecture theatre+office+corridor_AP_position.txt",
+      "sha256": "282088bda2ee46ad8f2d28409f9de06cd757ed61c1a0ed97878adadc304b76ca",
+      "historical_sha256": "80145de8d6f0d4734206c41e99cee4a9c33c75b4cea95217de2de1fb0da518ea",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "data/first_batch/database_apartment_train.csv",
+      "sha256": "3ae10ad76ffe9ea843b6d8d9129658ccc2e93859a1890fc27aa9e9137366e994",
+      "historical_sha256": "7319414fbb6aea66c27d06df6638c0eaceca7eabe84591103444140da644d63a",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "data/first_batch/database_building_train.csv",
+      "sha256": "ea690bb576fd05f00919d609ede6395653e28b6bde1bffc1c65debb5efa3c371",
+      "historical_sha256": "6db4850991f904fbae01941a87f8f99e0526ff03b0b2251cb3af93f7927a02d2",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "data/first_batch/database_office_train.csv",
+      "sha256": "cd91ae4b7dd4645addbb77414172c720ee82a3a65d9b834a43c28424f31fb862",
+      "historical_sha256": "27e1bf4eb1fb99a5655ebc7689df39d3514c223c8b0d12192db3e895685aed61",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "data/second_batch/database_corridor_train.csv",
+      "sha256": "88d84c9a9ec32bc972b833fa7b15bf96805793508a759131ae5827b31890e66c",
+      "historical_sha256": "230f45cbef8858978a50655aa67d015a0b53c0991d04929e0428101bd2a4f195",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "data/second_batch/database_lecture_theatre_train.csv",
+      "sha256": "6db962ee3914a0b49763a7acece7d21401946199aa7e2bc768c4024026c34a18",
+      "historical_sha256": "872d3fdae5d28ac4ddfbcee5588184939eaba57cd66f3e60b5d14df8d12d80f4",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "data/second_batch/database_office2_train.csv",
+      "sha256": "a904232ca584c00d91ea84fa00e7d663ce5d410a7d571c7303425a2782d8ac14",
+      "historical_sha256": "d18a4ce754da0d56493ccb20dc479f7f71e9d801ac3dc548455cbb462e3498d5",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "floorplan_images/corrected/vector_floorplans_with_internal_walls.json",
+      "sha256": "86a33f152ec3405fdeeda5600e8bd4fc226497d53bef9a144f6a1920fdbc5016",
+      "historical_sha256": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184",
+      "relationship": "same text after BOM and line-ending normalization (Roihu audit)"
+    },
+    {
+      "path": "training/train_xgboost.py",
+      "sha256": "3d7bcac38846506386fc512bf23be92946af9d040d417ec27052064a2cbdb3c5",
+      "historical_sha256": "3d7bcac38846506386fc512bf23be92946af9d040d417ec27052064a2cbdb3c5",
+      "relationship": "byte-identical (Roihu audit)"
+    },
+    {
+      "path": "training/common_training.py",
+      "sha256": "d562289009605c711c96812e9a0481fc36a246d779652c47195032e918a468a4",
+      "historical_sha256": "d562289009605c711c96812e9a0481fc36a246d779652c47195032e918a468a4",
+      "relationship": "byte-identical (Roihu audit)"
+    },
+    {
+      "path": "data/build_dataset.py",
+      "sha256": "c63392bd6ace17be98f150f4ae0aae7916fe31a87b8147e2e40c0723451a35ca",
+      "historical_sha256": "c63392bd6ace17be98f150f4ae0aae7916fe31a87b8147e2e40c0723451a35ca",
+      "relationship": "byte-identical (Roihu audit)"
+    }
+  ],
+  "bundle_sha256": "ddb7deeb63aa3c063dc1adc8b1287aff7e6afe8b164215bfdbca87da747f5fc3",
+  "bundle_files": {
+    "frozen/E003_CONTRACT.md": "e4765afcdf2be6a65ea3e39ba29d01bde0189e70522ac4a0c109730c63cbe8c8",
+    "frozen/data_split_policy.md": "d6f31119307273f7ad0a2db527ed47a04505bcfd41d0f42786591250c7ec0b9f",
+    "frozen/model_and_availability_policy.md": "1af5ee4330a614890fcf73ce2dfd8e03031d9a5e54c9ae93e58f42df336efcd9",
+    "frozen/provenance/AP_TWIN_DIRECT_REUSE_INTERFACE_AUDIT.md": "a4eb286dc72ada1f8a00723214acf118551d2a4540244880df8c868b433857c4",
+    "frozen/provenance/AP_TWIN_REUSE_GATE.md": "e82db37dc4b3c228f0555497960e57dc4a744d99868dc816ee9fad34db7b93e9",
+    "frozen/provenance/AP_TWIN_UPSTREAM_ARTIFACT_MANIFEST.json": "8cc5b0854615c35ed452ef9a0709ebd2272dd574fa54c7c7139c2b229b00cb00",
+    "frozen/provenance/E003_PROSPECTIVE_METHOD_EXECUTION_DECISION.md": "8d594a19392f19a516daefcf6e64e535da833768df026efee2b8c6bdc7cda4c3",
+    "frozen/provenance/PAPER1_XGB_WALL_CONTEXT_REFERENCE.json": "b3969f553241e91bf4a274dbe925425cba144b442709b574411cfc6e9308db90",
+    "frozen/provenance/PRE_GATE2_PROTECTED_ACCESS_DEVIATION.md": "8b0824904f88348d73ba31fea0ce42cafa0b09a5944455a928f86f08a5c539d5",
+    "frozen/scientific_plan.md": "247e5cb452ddb52ce877b74db41795ffc2d1495b488d5dcdd2d3436f88cdcc42",
+    "frozen/uncertainty_plan.md": "5cefdb3e9bdd71742f7e27b5eb9529058e0f0cb8d1f23bea28d731b2fe5055ae",
+    "inputs/upstream_snapshot/ap_locations/Floor+office+apartment_AP_coords.txt": "795394fdf955f60dd818fcaf171af3cb4e9c26fc10478dcb66003a660cf4098a",
+    "inputs/upstream_snapshot/ap_locations/lecture theatre+office+corridor_AP_position.txt": "80145de8d6f0d4734206c41e99cee4a9c33c75b4cea95217de2de1fb0da518ea",
+    "inputs/upstream_snapshot/ap_sensitivity_analysis/config/cp11_link_aware_relocation.json": "c2736ef249fa7fdac0c4cb6aed1131cc928d151b874ecc5e508a65103c059073",
+    "inputs/upstream_snapshot/ap_sensitivity_analysis/config/cp8a_relocation_compatible_model_validation.json": "1eb48420020fe39e356ad805d59472f6ef24609916a42a98580ebf2d77af1b3a",
+    "inputs/upstream_snapshot/ap_sensitivity_analysis/outputs/cp1/frozen_positioning_config.json": "19b0fe2e9377cd822ae8c002becd0d8b9263e1a100c86090ed448d74327c21be",
+    "inputs/upstream_snapshot/data/first_batch/database_apartment_train.csv": "7319414fbb6aea66c27d06df6638c0eaceca7eabe84591103444140da644d63a",
+    "inputs/upstream_snapshot/data/first_batch/database_building_train.csv": "6db4850991f904fbae01941a87f8f99e0526ff03b0b2251cb3af93f7927a02d2",
+    "inputs/upstream_snapshot/data/first_batch/database_office_train.csv": "27e1bf4eb1fb99a5655ebc7689df39d3514c223c8b0d12192db3e895685aed61",
+    "inputs/upstream_snapshot/data/second_batch/database_corridor_train.csv": "230f45cbef8858978a50655aa67d015a0b53c0991d04929e0428101bd2a4f195",
+    "inputs/upstream_snapshot/data/second_batch/database_lecture_theatre_train.csv": "872d3fdae5d28ac4ddfbcee5588184939eaba57cd66f3e60b5d14df8d12d80f4",
+    "inputs/upstream_snapshot/data/second_batch/database_office2_train.csv": "d18a4ce754da0d56493ccb20dc479f7f71e9d801ac3dc548455cbb462e3498d5",
+    "inputs/upstream_snapshot/floorplan_images/corrected/vector_floorplans_with_internal_walls.json": "f0c7473bffbb8c0cba3964ac0e623c3281ccec1be4c8b200b3ed06ff16d5f184",
+    "inputs/upstream_snapshot/output_csvs/processed_features/geometry_train.csv": "6507dd912f4dc5d010d100c7419303ec4653d4368c09a213d44d3a2236872889",
+    "inputs/upstream_snapshot/output_csvs/processed_features/geometry_train_wall_context.csv": "817adc768a28433c33cfe1258e9c3a31e9cc3c4b341c7be1d0939a720fb1a386",
+    "inputs/upstream_snapshot/output_csvs/processed_features/geometry_val.csv": "065a7b339d8afa045e1b4b7b17ffd5484bd6ae8cc6f55d43c60bc12644f73f83",
+    "inputs/upstream_snapshot/output_csvs/processed_features/geometry_val_wall_context.csv": "731632530c4c208958410a5f63cdf2abc47d370b9e7c05d8fd54be7d4d47c166",
+    "inputs/upstream_snapshot/results/tables/xgb_wall_context_seed11_val_metrics.csv": "895168cf9bc9b63bc66abfe7aaa5716025549938ddc2a86edd8ac46b9b5dcad2",
+    "inputs/upstream_snapshot/results/tables/xgb_wall_context_seed22_val_metrics.csv": "804ba99446c5d509c49826ecde8a3a54ff37c8dd13840cb749faaaa5e71b3315",
+    "inputs/upstream_snapshot/results/tables/xgb_wall_context_seed33_val_metrics.csv": "9c4205083d5d3e2aa63dcf3aead5ff0a975e572606b044ee5f0c83e7c7ab815d",
+    "inputs/upstream_snapshot/results/tables/xgb_wall_context_seed44_val_metrics.csv": "a9300e94f6117dda9ffdd5f3a8331c335cdb19951191ac031da60ba80abfc507",
+    "inputs/upstream_snapshot/results/tables/xgb_wall_context_seed55_val_metrics.csv": "96228b3608fe1e6fd7bf04a19963fdf749a8031086041346ec4e6371eddf0ff8",
+    "inputs/upstream_snapshot/results/tables/xgboost_multiseed_validation_metrics.csv": "c5589c0b921c6bece5b9ff9ee2b4515937cd146ddd4346ac64c08b68d9e7fadb"
+  },
+  "private_registry_sha256": "ce99a99a7e0fd269c0c0e30d71354262f7dd15b19a394c4ea2acfd3a707061f4",
+  "private_entry_sha256": [
+    "6937cdf3cb992484dd82ebf83dcd0796c2821641e132322077f41dd0adc512c2"
+  ],
+  "exact_source_note": "The public index excludes a private source path. Byte-exact source verification requires the separately preserved original registry; public archive and saved-results verification does not."
+}
